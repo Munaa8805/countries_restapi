@@ -1,0 +1,41 @@
+import { z } from 'zod';
+import { PAGINATION } from '../constants/index.js';
+
+/** A 24-character hex MongoDB ObjectId string. */
+export const objectId = z.string().regex(/^[a-f\d]{24}$/i, 'Invalid id');
+
+/** Route params containing a single `:id`. */
+export const idParamSchema = z.object({ id: objectId });
+
+/** Query-string boolean: "true"/"false" parsed into a real boolean. */
+export const booleanQuery = z.enum(['true', 'false']).transform((value) => value === 'true');
+
+/** Shared query fields for paginated list endpoints (page, limit, sort, search). */
+export const paginationQuery = {
+  page: z.coerce.number().int().min(1).default(PAGINATION.DEFAULT_PAGE),
+  limit: z.coerce.number().int().min(1).max(PAGINATION.MAX_LIMIT).default(PAGINATION.DEFAULT_LIMIT),
+  sort: z.string().trim().max(200).optional(),
+  search: z.string().trim().min(1).max(100).optional(),
+};
+
+/** Email address, trimmed and lowercased before validation. */
+export const email = z.string().trim().toLowerCase().pipe(z.email('Email is invalid').max(254));
+
+/** bcrypt only uses the first 72 bytes, so cap the length there. */
+export const password = z
+  .string()
+  .min(8, 'Password must be at least 8 characters')
+  .max(72, 'Password must be at most 72 characters')
+  .regex(/[A-Za-z]/, 'Password must contain a letter')
+  .regex(/\d/, 'Password must contain a number');
+
+/** A person's display name (2-80 characters). */
+export const personName = z.string().trim().min(2).max(80);
+
+/**
+ * Wraps an object schema so that an empty object is rejected (for PATCH bodies).
+ * @param {import('zod').ZodObject} schema - Object schema to wrap.
+ * @returns {import('zod').ZodType}
+ */
+export const nonEmpty = (schema) =>
+  schema.refine((value) => Object.keys(value).length > 0, { message: 'At least one field must be provided' });

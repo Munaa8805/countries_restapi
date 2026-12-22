@@ -1,0 +1,52 @@
+/** User roles, from most to least privileged. */
+export const ROLES = Object.freeze({
+  ADMIN: 'admin',
+  MANAGER: 'manager',
+  USER: 'user',
+});
+
+/** All role values as an array, for schema enums. */
+export const ROLE_VALUES = Object.freeze(Object.values(ROLES));
+
+/** Allowed values for a country's `region` field. */
+export const REGIONS = Object.freeze(['Africa', 'Americas', 'Antarctic', 'Asia', 'Europe', 'Oceania']);
+
+/** Allowed values for a country's `continents` field. */
+export const CONTINENTS = Object.freeze([
+  'Africa',
+  'Antarctica',
+  'Asia',
+  'Europe',
+  'North America',
+  'Oceania',
+  'South America',
+]);
+
+/** Default and maximum values for paginated list endpoints. */
+export const PAGINATION = Object.freeze({
+  DEFAULT_PAGE: 1,
+  DEFAULT_LIMIT: 20,
+  MAX_LIMIT: 100,
+});
+
+/** MIME types accepted for image uploads. */
+export const ALLOWED_IMAGE_MIME_TYPES = Object.freeze(['image/jpeg', 'image/png', 'image/webp', 'image/gif']);
+
+/** Name of the httpOnly cookie that holds the refresh token. */
+export const REFRESH_TOKEN_COOKIE = 'refreshToken';
+
+/** HTTP status codes used by the API. */
+export const HTTP_STATUS = Object.freeze({
+  OK: 200,
+  CREATED: 201,
+  NO_CONTENT: 204,
+  BAD_REQUEST: 400,
+  UNAUTHORIZED: 401,
+  FORBIDDEN: 403,
+  NOT_FOUND: 404,
+  CONFLICT: 409,
+  PAYLOAD_TOO_LARGE: 413,
+  UNPROCESSABLE_ENTITY: 422,
+  TOO_MANY_REQUESTS: 429,
+  INTERNAL_SERVER_ERROR: 500,
+});

@@ -1,0 +1,74 @@
+import path from 'node:path';
+import cookieParser from 'cookie-parser';
+import cors from 'cors';
+import express from 'express';
+import helmet from 'helmet';
+import morgan from 'morgan';
+import swaggerUi from 'swagger-ui-express';
+import { config } from './config/environment.js';
+import { openApiSpec } from './docs/openapi.js';
+import { errorHandler, notFoundHandler } from './middleware/error.middleware.js';
+import { apiLimiter } from './middleware/rateLimit.middleware.js';
+import { sanitizeRequest } from './middleware/sanitize.middleware.js';
+import routes from './routes/index.js';
+import { storageProviderName } from './services/storage/index.js';
+import { ApiError } from './utils/ApiError.js';
+import { httpLogStream } from './utils/logger.js';
+
+/**
+ * Builds the Express application with security, parsing, docs, routes and
+ * error handling middleware. Kept separate from server.js so tests can use it
+ * without opening a port.
+ * @returns {import('express').Express} The configured app.
+ */
+export function createApp() {
+  // The Express application instance being configured.
+  const app = express();
+
+  app.disable('x-powered-by');
+  if (config.trustProxy) app.set('trust proxy', config.trustProxy);
+
+  app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
+  app.use(
+    cors({
+      /**
+       * Decides whether a request's Origin may access the API.
+       * @param {string|undefined} origin - The request's Origin header.
+       * @param {Function} callback - Called with (error, allowed).
+       */
+      origin: (origin, callback) => {
+        // Allow non-browser clients (mobile apps, curl) that send no Origin header.
+        if (!origin || config.cors.origins.includes(origin)) return callback(null, true);
+        return callback(ApiError.forbidden(`Origin ${origin} is not allowed by CORS`));
+      },
+      credentials: true,
+    }),
+  );
+
+  // HTTP request logging (disabled during tests).
+  if (!config.isTest) app.use(morgan(config.isProduction ? 'combined' : 'dev', { stream: httpLogStream }));
+
+  // Body parsers with a size cap, cookie parsing and Mongo operator stripping.
+  app.use(express.json({ limit: '100kb' }));
+  app.use(express.urlencoded({ extended: false, limit: '100kb' }));
+  app.use(cookieParser());
+  app.use(sanitizeRequest);
+
+  // Serve uploaded files from disk when the local storage provider is active.
+  if (storageProviderName === 'local') {
+    app.use('/uploads', express.static(path.resolve(config.upload.dir), { maxAge: '7d', dotfiles: 'deny' }));
+  }
+
+  // OpenAPI spec as raw JSON plus the Swagger UI.
+  app.get('/api-docs.json', (_req, res) => res.json(openApiSpec));
+  app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(openApiSpec, { customSiteTitle: 'Country REST API Docs' }));
+
+  // All versioned API routes, behind the general rate limiter.
+  app.use(config.apiPrefix, apiLimiter, routes);
+
+  // 404 for unknown routes, then the central error handler (must be last).
+  app.use(notFoundHandler);
+  app.use(errorHandler);
+
+  return app;
+}

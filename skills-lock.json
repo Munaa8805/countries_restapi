@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "node": {
+      "computedHash": "2a73b7a395adc5be80546f385668e322ac0f98296e6ea25ab6ef62620fe16851",
+      "source": "rust-axum-kit.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://rust-axum-kit.surge.sh/",
+      "wellKnownDigest": "sha256:36f2baaf88a438b63c12577bf67d7fad8ed3ecd0634554dcec213e32b2186dfb"
+    }
+  },
+  "version": 2
+}

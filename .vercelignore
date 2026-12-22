@@ -1,0 +1,18 @@
+# Secrets: never upload (environment variables are set in the Vercel project instead)
+.env
+.env.*
+!.env.example
+*credentials*
+
+# Not needed at runtime
+node_modules
+uploads
+tests
+coverage
+postman
+logs
+*.log
+.agents
+.claude
+.DS_Store
+.vercel
