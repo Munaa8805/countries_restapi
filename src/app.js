@@ -6,6 +6,7 @@ import helmet from 'helmet';
 import morgan from 'morgan';
 import swaggerUi from 'swagger-ui-express';
 import { config } from './config/environment.js';
+import { connectDatabase } from './config/database.js';
 import { openApiSpec } from './docs/openapi.js';
 import { errorHandler, notFoundHandler } from './middleware/error.middleware.js';
 import { apiLimiter } from './middleware/rateLimit.middleware.js';
@@ -71,4 +72,30 @@ export function createApp() {
   app.use(errorHandler);
 
   return app;
+}
+
+// App instance and MongoDB connection shared by every request in a Vercel function instance.
+let vercelApp;
+let databaseReady;
+
+/**
+ * Vercel entry point (Vercel uses this file's default export as the function).
+ * Creates the app and opens the database connection on the first request, then
+ * reuses both. Nothing runs at import time, so tests and src/server.js are unaffected.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
+ */
+export default async function vercelHandler(req, res) {
+  vercelApp ??= createApp();
+  databaseReady ??= connectDatabase().catch((error) => {
+    // Allow the next request to retry instead of caching the failure.
+    databaseReady = undefined;
+    throw error;
+  });
+  try {
+    await databaseReady;
+  } catch {
+    // The /health route reports the database as down; other routes fail via Mongoose.
+  }
+  return vercelApp(req, res);
 }
