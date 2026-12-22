@@ -53,14 +53,19 @@ describe('application-level behaviour', () => {
     expect(blocked.status).toBe(403);
   });
 
-  it('serves the OpenAPI document and Swagger UI', async () => {
+  it('serves the OpenAPI document and the documentation page', async () => {
     const spec = await request(app).get('/api-docs.json');
     expect(spec.status).toBe(200);
     expect(spec.body.openapi).toBe('3.0.3');
     expect(Object.keys(spec.body.paths)).toEqual(expect.arrayContaining(['/auth/login', '/users', '/countries/{id}']));
 
-    const ui = await request(app).get('/api-docs/');
-    expect(ui.status).toBe(200);
-    expect(ui.text).toMatch(/swagger-ui/i);
+    const page = await request(app).get('/api-docs');
+    expect(page.status).toBe(200);
+    expect(page.headers['content-type']).toMatch(/html/);
+    expect(page.text).toMatch(/Country REST API/);
+
+    const root = await request(app).get('/');
+    expect(root.status).toBe(302);
+    expect(root.headers.location).toBe('/api-docs');
   });
 });

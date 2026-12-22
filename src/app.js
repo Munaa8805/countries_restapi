@@ -1,10 +1,10 @@
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import cookieParser from 'cookie-parser';
 import cors from 'cors';
 import express from 'express';
 import helmet from 'helmet';
 import morgan from 'morgan';
-import swaggerUi from 'swagger-ui-express';
 import { config } from './config/environment.js';
 import { connectDatabase } from './config/database.js';
 import { openApiSpec } from './docs/openapi.js';
@@ -15,6 +15,10 @@ import routes from './routes/index.js';
 import { storageProviderName } from './services/storage/index.js';
 import { ApiError } from './utils/ApiError.js';
 import { httpLogStream } from './utils/logger.js';
+
+// Documentation page, read once at startup. The URL relative to this module lets
+// Vercel's bundler see the file and include it in the deployment.
+const docsPage = readFileSync(new URL('./docs/index.html', import.meta.url), 'utf8');
 
 /**
  * Builds the Express application with security, parsing, docs, routes and
@@ -60,9 +64,11 @@ export function createApp() {
     app.use('/uploads', express.static(path.resolve(config.upload.dir), { maxAge: '7d', dotfiles: 'deny' }));
   }
 
-  // OpenAPI spec as raw JSON plus the Swagger UI.
+  // OpenAPI spec as raw JSON, plus the human-readable documentation page.
   app.get('/api-docs.json', (_req, res) => res.json(openApiSpec));
-  app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(openApiSpec, { customSiteTitle: 'Country REST API Docs' }));
+  app.get('/api-docs', (_req, res) => res.type('html').send(docsPage));
+  // The root URL has no API of its own, so send visitors to the documentation.
+  app.get('/', (_req, res) => res.redirect('/api-docs'));
 
   // All versioned API routes, behind the general rate limiter.
   app.use(config.apiPrefix, apiLimiter, routes);

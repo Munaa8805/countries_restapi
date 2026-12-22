@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Country REST API documentation</title>
+  <meta name="description" content="Reference for the Country REST API: countries, search and filters, authentication, users and image uploads.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+  <style>
+    :root {
+      --sea: #e4eef0;
+      --paper: #f8faf9;
+      --ink: #14283d;
+      --depth: #2d5c6e;
+      --shoal: #c9dade;
+      --get: #2e6b4f;
+      --post: #2d5c8a;
+      --put: #8a5f0e;
+      --delete: #a23b2a;
+      --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+      --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+      --code: "IBM Plex Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    body {
+      margin: 0;
+      background: var(--sea);
+      color: var(--ink);
+      font: 400 1rem/1.6 var(--body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--depth); text-underline-offset: 0.2em; }
+    a:hover { color: var(--ink); }
+    :focus-visible { outline: 3px solid var(--post); outline-offset: 2px; border-radius: 2px; }
+
+    code, pre { font-family: var(--code); font-size: 0.875rem; }
+    p code, li code, td code {
+      background: var(--shoal);
+      padding: 0.1em 0.35em;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+
+    .skip-link {
+      position: absolute; left: 1rem; top: -3rem;
+      background: var(--ink); color: var(--paper); padding: 0.5rem 1rem; border-radius: 4px;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* ---------- Hero: the graticule is the page's one decorative element ---------- */
+    .hero {
+      background-color: var(--ink);
+      background-image:
+        repeating-linear-gradient(0deg, rgb(228 238 240 / 0.07) 0 1px, transparent 1px 64px),
+        repeating-linear-gradient(90deg, rgb(228 238 240 / 0.07) 0 1px, transparent 1px 64px),
+        radial-gradient(ellipse at 85% 30%, rgb(45 92 110 / 0.55), transparent 60%);
+      color: var(--sea);
+    }
+    .hero-inner {
+      max-width: 76rem; margin: 0 auto; padding: 4.5rem 1.5rem 4rem;
+      display: grid; gap: 3rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: center;
+    }
+    .hero h1 {
+      font: 700 clamp(2.6rem, 6vw, 4.5rem)/0.95 var(--display);
+      letter-spacing: -0.03em;
+      margin: 0 0 1.25rem;
+    }
+    .hero .lede { font-size: 1.15rem; max-width: 34rem; margin: 0 0 1.75rem; color: #c9dade; }
+    .base-url {
+      display: inline-flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;
+      background: rgb(228 238 240 / 0.08); border: 1px solid rgb(228 238 240 / 0.2);
+      padding: 0.6rem 0.9rem; border-radius: 6px; font-size: 0.95rem;
+    }
+    .base-url code { color: #fff; font-size: 0.95rem; }
+    .hero-links { margin: 1.25rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    .hero-links a { color: var(--sea); }
+
+    .sample { border-radius: 10px; overflow: hidden; border: 1px solid rgb(228 238 240 / 0.18); background: #0f2032; }
+    .sample-request {
+      display: flex; gap: 0.75rem; align-items: center;
+      padding: 0.85rem 1.1rem; border-bottom: 1px solid rgb(228 238 240 / 0.12);
+      font-family: var(--code); font-size: 0.95rem; color: #fff;
+    }
+    .sample-request .status { margin-left: auto; color: #8fd1ad; font-size: 0.85rem; }
+    .sample pre { margin: 0; padding: 1.1rem; color: #c9dade; overflow-x: auto; line-height: 1.55; font-size: 0.82rem; }
+    .sample .k { color: #9cc3d0; }
+    .sample .s { color: #e8d9a8; }
+    .sample .n { color: #b5e0c6; }
+
+    /* ---------- Layout ---------- */
+    .layout {
+      max-width: 76rem; margin: 0 auto; padding: 3rem 1.5rem 5rem;
+      display: grid; gap: 3rem; grid-template-columns: 13rem minmax(0, 1fr);
+    }
+    .toc { position: sticky; top: 1.5rem; align-self: start; font-size: 0.95rem; }
+    .toc h2 { font: 600 0.95rem/1.3 var(--body); color: var(--depth); margin: 0 0 0.75rem; }
+    .toc ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--shoal); }
+    .toc a { display: block; padding: 0.3rem 0 0.3rem 1rem; margin-left: -2px; border-left: 2px solid transparent; color: var(--ink); text-decoration: none; }
+    .toc a:hover { border-left-color: var(--depth); color: var(--depth); }
+
+    main { max-width: 52rem; }
+    section + section { margin-top: 4rem; }
+    h2.section-title {
+      font: 700 clamp(1.7rem, 3vw, 2.2rem)/1.1 var(--display);
+      letter-spacing: -0.02em; margin: 0 0 0.75rem;
+    }
+    h3 { font: 600 1.1rem/1.3 var(--body); margin: 2rem 0 0.5rem; }
+    main p, main li { max-width: 42rem; }
+    .intro { color: var(--depth); font-size: 1.05rem; margin-top: 0; }
+
+    .panel { background: var(--paper); border: 1px solid var(--shoal); border-radius: 8px; padding: 1.25rem 1.4rem; }
+    .panel pre { margin: 0; overflow-x: auto; line-height: 1.55; }
+    .panel + .panel { margin-top: 1rem; }
+
+    /* ---------- Endpoint list ---------- */
+    .endpoints { list-style: none; margin: 1.25rem 0 0; padding: 0; background: var(--paper); border: 1px solid var(--shoal); border-radius: 8px; }
+    .endpoints > li { border-top: 1px solid var(--shoal); max-width: none; }
+    .endpoints > li:first-child { border-top: 0; }
+    .endpoint, .endpoints summary {
+      display: grid; grid-template-columns: 4.5rem minmax(0, 15rem) minmax(0, 1fr) auto;
+      gap: 0.5rem 1rem; align-items: baseline; padding: 0.85rem 1.1rem;
+    }
+    .endpoints summary { cursor: pointer; list-style: none; }
+    .endpoints summary::-webkit-details-marker { display: none; }
+    .endpoints summary:hover { background: #eef4f5; }
+    .endpoints details[open] summary { background: #eef4f5; }
+    .path { font-family: var(--code); font-size: 0.9rem; word-break: break-all; }
+    .what { font-size: 0.95rem; }
+    .who { font-size: 0.85rem; color: var(--depth); white-space: nowrap; }
+    .more { color: var(--depth); font-size: 0.85rem; text-decoration: underline; text-underline-offset: 0.2em; }
+    details[open] .more { display: none; }
+    .detail { padding: 0.25rem 1.1rem 1.25rem 6.6rem; font-size: 0.95rem; }
+
+    .method {
+      font: 600 0.75rem/1 var(--code); letter-spacing: 0.02em;
+      padding: 0.3rem 0; border-radius: 4px; text-align: center; color: #fff;
+    }
+    .get { background: var(--get); }
+    .post { background: var(--post); }
+    .put, .patch { background: var(--put); }
+    .delete { background: var(--delete); }
+
+    table { border-collapse: collapse; width: 100%; font-size: 0.9rem; margin: 0.75rem 0; }
+    th, td { text-align: left; padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid var(--shoal); vertical-align: top; }
+    th { font-weight: 600; color: var(--depth); }
+    td:first-child { white-space: nowrap; }
+
+    .roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+    .roles h3 { margin: 0 0 0.35rem; }
+    .roles p { margin: 0; font-size: 0.95rem; }
+
+    footer { border-top: 1px solid var(--shoal); padding: 2rem 1.5rem; text-align: center; color: var(--depth); font-size: 0.9rem; }
+
+    /* ---------- Small screens ---------- */
+    @media (max-width: 960px) {
+      .hero-inner { grid-template-columns: 1fr; padding-top: 3rem; }
+      .layout { grid-template-columns: 1fr; gap: 2rem; }
+      .toc { position: static; }
+      .toc ol { display: flex; flex-wrap: wrap; gap: 0.25rem 0; border-left: 0; }
+      .toc a { border-left: 0; padding: 0.25rem 1rem 0.25rem 0; }
+    }
+    @media (max-width: 640px) {
+      .endpoint, .endpoints summary { grid-template-columns: 4.5rem minmax(0, 1fr); }
+      .what, .who { grid-column: 2; }
+      .more { grid-column: 2; }
+      .detail { padding-left: 1.1rem; }
+      .roles { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the reference</a>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>Country REST API</h1>
+        <p class="lede">Look up every country's capital, population, area, languages, currencies, borders and flag. Search and filter the list, or sign in to manage the data and its images.</p>
+        <div class="base-url">Base URL <code>/api/v1</code></div>
+        <p class="hero-links">
+          <a href="#countries">Browse country endpoints</a>
+          <a href="/api-docs.json">Download the OpenAPI spec</a>
+        </p>
+      </div>
+      <figure class="sample" aria-label="Example request and response">
+        <div class="sample-request"><span class="method get">GET</span>/api/v1/countries/code/MN<span class="status">200 OK</span></div>
+<pre><code>{
+  <span class="k">"success"</span>: <span class="n">true</span>,
+  <span class="k">"message"</span>: <span class="s">"Country retrieved successfully"</span>,
+  <span class="k">"data"</span>: {
+    <span class="k">"name"</span>: <span class="s">"Mongolia"</span>,
+    <span class="k">"code"</span>: <span class="s">"MN"</span>,
+    <span class="k">"capital"</span>: <span class="s">"Ulaanbaatar"</span>,
+    <span class="k">"region"</span>: <span class="s">"Asia"</span>,
+    <span class="k">"population"</span>: <span class="n">3398366</span>,
+    <span class="k">"area"</span>: <span class="n">1564110</span>,
+    <span class="k">"currencies"</span>: [{ <span class="k">"code"</span>: <span class="s">"MNT"</span>, <span class="k">"symbol"</span>: <span class="s">"₮"</span> }],
+    <span class="k">"borders"</span>: [<span class="s">"CHN"</span>, <span class="s">"RUS"</span>],
+    <span class="k">"callingCode"</span>: <span class="s">"+976"</span>
+  },
+  <span class="k">"pagination"</span>: <span class="n">null</span>
+}</code></pre>
+      </figure>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Contents">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#start">Getting started</a></li>
+        <li><a href="#auth-flow">Signing in</a></li>
+        <li><a href="#countries">Countries</a></li>
+        <li><a href="#account">Your account</a></li>
+        <li><a href="#users">Users</a></li>
+        <li><a href="#responses">Responses and errors</a></li>
+        <li><a href="#limits">Limits</a></li>
+      </ol>
+    </nav>
+
+    <main id="main">
+      <section id="start" aria-labelledby="start-title">
+        <h2 class="section-title" id="start-title">Getting started</h2>
+        <p class="intro">Reading countries needs no account. Send a GET request and you get JSON back.</p>
+        <div class="panel">
+<pre><code>curl "/api/v1/countries?region=Asia&amp;sort=-population&amp;limit=5"</code></pre>
+        </div>
+        <p>Every path below is relative to <code>/api/v1</code>. Writing data (creating countries, uploading images, managing users) needs an account with the right role. Check the API is up with <code>GET /api/v1/health</code>.</p>
+      </section>
+
+      <section id="auth-flow" aria-labelledby="auth-title">
+        <h2 class="section-title" id="auth-title">Signing in</h2>
+        <p class="intro">Log in to get an access token, then send it with each request that needs one.</p>
+        <div class="panel">
+<pre><code>Authorization: Bearer &lt;accessToken&gt;</code></pre>
+        </div>
+        <p>Access tokens last 15 minutes. When one expires, call <code>POST /auth/refresh-token</code> to get a new pair. Browsers do this automatically with the <code>refreshToken</code> cookie set at login; mobile apps send <code>{ "refreshToken": "…" }</code> in the body instead.</p>
+        <p>Each refresh token works once. Using an old one again signs out every session that came from the same login, so a stolen token stops working.</p>
+
+        <div class="roles">
+          <div class="panel"><h3>User</h3><p>Reads countries and manages their own profile.</p></div>
+          <div class="panel"><h3>Manager</h3><p>Also creates and edits countries and their images, and can view users.</p></div>
+          <div class="panel"><h3>Admin</h3><p>Everything, including deleting countries and managing users.</p></div>
+        </div>
+      </section>
+
+      <section id="countries" aria-labelledby="countries-title">
+        <h2 class="section-title" id="countries-title">Countries</h2>
+        <p class="intro">Reading is open to everyone. Changes need a manager or admin.</p>
+        <ul class="endpoints">
+          <li>
+            <details>
+              <summary><span class="method get">GET</span><span class="path">/countries</span><span class="what">List, search and filter countries</span><span class="who">Anyone</span></summary>
+              <div class="detail">
+                <p>Results come back a page at a time. Combine any of these query parameters:</p>
+                <table>
+                  <thead><tr><th scope="col">Parameter</th><th scope="col">What it does</th></tr></thead>
+                  <tbody>
+                    <tr><td><code>search</code></td><td>Matches name, official name, capital or code</td></tr>
+                    <tr><td><code>region</code></td><td>Africa, Americas, Antarctic, Asia, Europe or Oceania</td></tr>
+                    <tr><td><code>continent</code></td><td>For example <code>South America</code></td></tr>
+                    <tr><td><code>subregion</code></td><td>Partial match, for example <code>Eastern Asia</code></td></tr>
+                    <tr><td><code>language</code></td><td>Partial match, for example <code>Spanish</code></td></tr>
+                    <tr><td><code>currency</code></td><td>Three-letter code, for example <code>EUR</code></td></tr>
+                    <tr><td><code>border</code></td><td>Countries bordering this alpha-3 code, for example <code>CHN</code></td></tr>
+                    <tr><td><code>independent</code></td><td><code>true</code> or <code>false</code></td></tr>
+                    <tr><td><code>populationMin</code>, <code>populationMax</code></td><td>Population range</td></tr>
+                    <tr><td><code>areaMin</code>, <code>areaMax</code></td><td>Area range in km²</td></tr>
+                    <tr><td><code>sort</code></td><td>Comma-separated; prefix <code>-</code> for descending. Name, code, capital, region, population, area, createdAt, updatedAt</td></tr>
+                    <tr><td><code>fields</code></td><td>Only return these fields, for example <code>name,capital,flag</code></td></tr>
+                    <tr><td><code>page</code>, <code>limit</code></td><td>Page number and size (default 20, maximum 100)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/countries/code/{code}</span><span class="what">Get a country by its two- or three-letter ISO code</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/countries/{id}</span><span class="what">Get a country by id</span><span class="who">Anyone</span></div></li>
+          <li>
+            <details>
+              <summary><span class="method post">POST</span><span class="path">/countries</span><span class="what">Add a country</span><span class="who">Manager, admin</span></summary>
+              <div class="detail">
+                <p>Required: <code>name</code>, <code>code</code> (alpha-2) and <code>region</code>. Optional: <code>officialName</code>, <code>code3</code>, <code>capital</code>, <code>continents</code>, <code>subregion</code>, <code>population</code>, <code>area</code>, <code>languages</code>, <code>currencies</code>, <code>callingCode</code>, <code>timezones</code>, <code>borders</code>, <code>nativeNames</code>, <code>yearlyData</code>, <code>isIndependent</code>. Name and codes must be unique.</p>
+              </div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method put">PUT</span><span class="path">/countries/{id}</span><span class="what">Replace every field of a country (images are kept)</span><span class="who">Manager, admin</span></div></li>
+          <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/countries/{id}</span><span class="what">Change only the fields you send</span><span class="who">Manager, admin</span></div></li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/countries/{id}</span><span class="what">Delete a country and its images</span><span class="who">Admin</span></div></li>
+          <li>
+            <details>
+              <summary><span class="method put">PUT</span><span class="path">/countries/{id}/flag</span><span class="what">Upload or replace the flag</span><span class="who">Manager, admin</span></summary>
+              <div class="detail"><p>Send <code>multipart/form-data</code> with the image in a field named <code>flag</code>. JPEG, PNG, WebP or GIF, up to 5 MB.</p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><span class="method post">POST</span><span class="path">/countries/{id}/images</span><span class="what">Add gallery images</span><span class="who">Manager, admin</span></summary>
+              <div class="detail"><p>Send up to 5 files in a field named <code>images</code>. A country can have at most 10 gallery images.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/countries/{id}/images/{imageId}</span><span class="what">Remove one gallery image</span><span class="who">Manager, admin</span></div></li>
+        </ul>
+      </section>
+
+      <section id="account" aria-labelledby="account-title">
+        <h2 class="section-title" id="account-title">Your account</h2>
+        <p class="intro">Create an account, sign in and out, and manage your own profile.</p>
+        <ul class="endpoints">
+          <li>
+            <details>
+              <summary><span class="method post">POST</span><span class="path">/auth/register</span><span class="what">Create an account</span><span class="who">Anyone</span></summary>
+              <div class="detail"><p>Send <code>name</code>, <code>email</code> and <code>password</code>. Passwords need at least 8 characters, including a letter and a number.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/auth/login</span><span class="what">Sign in with email and password</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/auth/refresh-token</span><span class="what">Get a new access token</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/auth/logout</span><span class="what">Sign out this session</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/auth/forgot-password</span><span class="what">Email a password reset link</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/auth/reset-password</span><span class="what">Set a new password with the emailed token</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/auth/verify-email</span><span class="what">Confirm your email with the emailed token</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/auth/resend-verification</span><span class="what">Send the confirmation email again</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/auth/me</span><span class="what">Get your profile</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/auth/me</span><span class="what">Change your name</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/auth/me/avatar</span><span class="what">Upload a profile picture (field <code>avatar</code>)</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/auth/change-password</span><span class="what">Change your password and sign out other sessions</span><span class="who">Signed in</span></div></li>
+        </ul>
+      </section>
+
+      <section id="users" aria-labelledby="users-title">
+        <h2 class="section-title" id="users-title">Users</h2>
+        <p class="intro">Admins manage accounts; managers can look them up.</p>
+        <ul class="endpoints">
+          <li>
+            <details>
+              <summary><span class="method get">GET</span><span class="path">/users</span><span class="what">List users</span><span class="who">Manager, admin</span></summary>
+              <div class="detail"><p>Filter with <code>role</code> and <code>isActive</code>, search name or email with <code>search</code>, and page with <code>page</code> and <code>limit</code>.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/users</span><span class="what">Create a user with any role</span><span class="who">Admin</span></div></li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/users/{id}</span><span class="what">Get a user</span><span class="who">Manager, admin</span></div></li>
+          <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/users/{id}</span><span class="what">Change a user's details, role or status</span><span class="who">Admin</span></div></li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/users/{id}</span><span class="what">Delete a user</span><span class="who">Admin</span></div></li>
+        </ul>
+        <p>Admins can't change their own role, deactivate themselves or delete their own account. Changing someone's role or deactivating them signs them out everywhere.</p>
+      </section>
+
+      <section id="responses" aria-labelledby="responses-title">
+        <h2 class="section-title" id="responses-title">Responses and errors</h2>
+        <p class="intro">Every response has the same shape, so you can check <code>success</code> first.</p>
+        <div class="panel">
+<pre><code>{ "success": true, "message": "…", "data": { … }, "pagination": { "page": 1, "limit": 20, "total": 250, "totalPages": 13, "hasNextPage": true, "hasPrevPage": false } }</code></pre>
+        </div>
+        <div class="panel">
+<pre><code>{ "success": false, "message": "Validation failed", "errors": [{ "field": "body.email", "message": "Email is invalid" }] }</code></pre>
+        </div>
+        <table>
+          <thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead>
+          <tbody>
+            <tr><td><code>400</code></td><td>The request is malformed, for example invalid JSON or an unsupported file</td></tr>
+            <tr><td><code>401</code></td><td>The token is missing, expired or invalid. Refresh it or sign in again</td></tr>
+            <tr><td><code>403</code></td><td>Your role isn't allowed to do this</td></tr>
+            <tr><td><code>404</code></td><td>The country, user or route doesn't exist</td></tr>
+            <tr><td><code>409</code></td><td>A name, code or email is already taken</td></tr>
+            <tr><td><code>413</code></td><td>The file or body is too large</td></tr>
+            <tr><td><code>422</code></td><td>One or more fields failed validation; see <code>errors</code></td></tr>
+            <tr><td><code>429</code></td><td>Too many requests. Wait and try again</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="limits" aria-labelledby="limits-title">
+        <h2 class="section-title" id="limits-title">Limits</h2>
+        <ul>
+          <li>300 requests per 15 minutes per IP address.</li>
+          <li>20 attempts per 15 minutes on sign-in, registration and password endpoints.</li>
+          <li>Images: JPEG, PNG, WebP or GIF, up to 5 MB each and 5 per upload.</li>
+          <li>Request bodies: up to 100 KB of JSON.</li>
+        </ul>
+        <p>For every request and response schema, import <a href="/api-docs.json">the OpenAPI spec</a> into Postman, Insomnia or your code generator.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer>Country REST API, version 1.0.0</footer>
+</body>
+</html>
