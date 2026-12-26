@@ -16,6 +16,12 @@ const nativeName = z.object({
   common: z.string().trim().max(200).optional(),
 });
 
+// A tourist destination entry in a country body.
+const touristDestination = z.object({
+  name: z.string().trim().min(1).max(150),
+  description: z.string().trim().max(1000).optional(),
+});
+
 // Validation rules for every editable country field (mirrors the Country model).
 const countryFields = {
   name: z.string().trim().min(2).max(100),
@@ -35,6 +41,7 @@ const countryFields = {
   borders: z.array(z.string().trim().toUpperCase().regex(/^[A-Z]{3}$/, 'borders must be ISO alpha-3 codes')).max(30).optional(),
   nativeNames: z.array(nativeName).max(30).optional(),
   yearlyData: z.record(z.string().regex(/^\d{4}$/, 'yearlyData keys must be years'), z.number().min(0)).optional(),
+  touristDestinations: z.array(touristDestination).max(50).optional(),
   isIndependent: z.boolean().optional(),
 };
 

@@ -89,6 +89,10 @@ export function toCountryDocument(raw, code) {
       common: names.common?.trim(),
     })),
     yearlyData: toYearlyData(raw.yearlyData),
+    // Left undefined when the source has none, so re-seeding does not wipe destinations added through the API.
+    touristDestinations: raw.touristDestinations?.map(({ name, description }) =>
+      withoutUndefined({ name: name?.trim(), description: description?.trim() || undefined }),
+    ),
     isIndependent: typeof raw.independent === 'boolean' ? raw.independent : undefined,
     flag: raw.flags?.png ? withoutUndefined({ url: raw.flags.png, svg: raw.flags.svg || undefined, alt: raw.flags.alt || undefined }) : null,
   });

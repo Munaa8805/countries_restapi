@@ -55,6 +55,9 @@ const countryExample = {
   borders: ['CHN', 'RUS'],
   nativeNames: [{ language: 'mon', official: 'Монгол улс', common: 'Монгол улс' }],
   yearlyData: { 2024: 23586, 2025: 25804 },
+  touristDestinations: [
+    { name: 'Gobi Desert', description: 'A vast region of dunes, dramatic cliffs and fossil sites, offering camel journeys and nomadic cultural experiences.' },
+  ],
   isIndependent: true,
 };
 
@@ -134,6 +137,16 @@ export const openApiSpec = {
             additionalProperties: { type: 'number' },
             description: 'Numeric value per year (keys are 4-digit years)',
             example: { 2024: 23586, 2025: 25804 },
+          },
+          touristDestinations: {
+            type: 'array',
+            maxItems: 50,
+            description: 'Notable places to visit',
+            items: {
+              type: 'object',
+              required: ['name'],
+              properties: { name: { type: 'string', maxLength: 150, example: 'Gobi Desert' }, description: { type: 'string', maxLength: 1000 } },
+            },
           },
           isIndependent: { type: 'boolean' },
         },

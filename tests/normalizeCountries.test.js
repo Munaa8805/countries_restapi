@@ -15,6 +15,7 @@ const source = (overrides = {}) => ({
   population: 3544835,
   continents: ['Asia'],
   yearlyData: { 2024: 23586, 2025: 25804 },
+  touristDestinations: [{ name: ' Gobi Desert ', description: 'Dunes and cliffs.' }],
   ...overrides,
 });
 
@@ -37,6 +38,7 @@ describe('normalizeCountries', () => {
         borders: ['CHN', 'RUS'],
         nativeNames: [{ language: 'mon', official: 'Монгол улс', common: 'Монгол улс' }],
         yearlyData: { 2024: 23586, 2025: 25804 },
+        touristDestinations: [{ name: 'Gobi Desert', description: 'Dunes and cliffs.' }],
         isIndependent: true,
         flag: { url: 'https://flagcdn.com/w320/mn.png', svg: 'https://flagcdn.com/mn.svg', alt: 'Flag of Mongolia' },
       },
@@ -81,6 +83,7 @@ describe('normalizeCountries', () => {
     expect(skipped).toEqual([]);
     expect(countries).toHaveLength(data.length - 3);
     expect(new Set(countries.map((c) => c.code)).size).toBe(countries.length);
+    expect(countries.filter((c) => !c.touristDestinations?.length)).toEqual([]);
     const failures = [];
     for (const doc of countries) {
       await new Country(doc).validate().catch((error) => failures.push(`${doc.name}: ${error.message}`));

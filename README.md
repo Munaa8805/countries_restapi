@@ -75,7 +75,7 @@ Default seed admin: `admin@example.com` / `Admin12345` (override with `SEED_ADMI
 | `continents[0]` | `region` (North/South America → `Americas`, Antarctica → `Antarctic`); the full list is kept in `continents` |
 | `capital[]` | `capital` (multiple capitals joined: `"Pretoria, Bloemfontein, Cape Town"`) |
 | `currencies{}` / `languages{}` | `currencies[{code,name,symbol}]` / `languages[]` |
-| `borders`, `area`, `population`, `independent`, `yearlyData` | the same fields (`independent` → `isIndependent`) |
+| `borders`, `area`, `population`, `independent`, `yearlyData`, `touristDestinations` | the same fields (`independent` → `isIndependent`) |
 | `_id` | kept for newly inserted countries |
 
 The three incomplete rows (*Democratic Republic of the Congo*, *Czech Republic*, *Federated States of Micronesia*) are duplicates of complete records with the same official name. Their `yearlyData` is merged into those records, so **250 countries** are imported.

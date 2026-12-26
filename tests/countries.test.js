@@ -180,6 +180,7 @@ describe('country writes', () => {
           borders: ['chn', 'rus'],
           nativeNames: [{ language: 'mon', common: 'Монгол улс' }],
           yearlyData: { 2024: 23586, 2025: 25804 },
+          touristDestinations: [{ name: 'Gobi Desert', description: 'Dunes and cliffs.' }],
         }),
       );
     expect(res.status).toBe(201);
@@ -188,7 +189,17 @@ describe('country writes', () => {
       borders: ['CHN', 'RUS'],
       nativeNames: [{ language: 'mon', common: 'Монгол улс' }],
       yearlyData: { 2024: 23586, 2025: 25804 },
+      touristDestinations: [{ name: 'Gobi Desert', description: 'Dunes and cliffs.' }],
     });
+
+    // The field can be selected, is updatable with PATCH, and requires a name.
+    const url = `${api}/${res.body.data._id}`;
+    const listed = await request(app).get(`${api}?fields=name,touristDestinations`);
+    expect(listed.body.data[0].touristDestinations).toEqual([{ name: 'Gobi Desert', description: 'Dunes and cliffs.' }]);
+    const patched = await request(app).patch(url).set(bearer(accessToken)).send({ touristDestinations: [{ name: 'Khövsgöl Lake' }] });
+    expect(patched.body.data.touristDestinations).toEqual([{ name: 'Khövsgöl Lake' }]);
+    const unnamed = await request(app).patch(url).set(bearer(accessToken)).send({ touristDestinations: [{ description: 'No name' }] });
+    expect(unnamed.status).toBe(422);
 
     const bad = await request(app)
       .post(api)

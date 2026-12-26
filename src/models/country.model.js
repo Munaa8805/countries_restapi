@@ -28,6 +28,17 @@ const nativeNameSchema = new mongoose.Schema(
   { _id: false },
 );
 
+/** A notable place to visit, e.g. { name: 'Gobi Desert', description: '...' }. */
+const touristDestinationSchema = new mongoose.Schema(
+  {
+    // Name of the place.
+    name: { type: String, required: true, trim: true, maxlength: 150 },
+    // Short description for visitors.
+    description: { type: String, trim: true, maxlength: 1000 },
+  },
+  { _id: false },
+);
+
 /**
  * Flag image. Either an external URL (png + svg, e.g. from flagcdn.com) or an
  * uploaded image, which also has a publicId so it can be deleted from storage.
@@ -97,6 +108,8 @@ const countrySchema = new mongoose.Schema(
     nativeNames: [nativeNameSchema],
     /** Numeric value per year, e.g. { "2024": 23586 }. */
     yearlyData: { type: Map, of: { type: Number, min: 0 } },
+    // Notable places to visit.
+    touristDestinations: [touristDestinationSchema],
     // Whether the country is sovereign.
     isIndependent: { type: Boolean, default: true },
     // Flag image.

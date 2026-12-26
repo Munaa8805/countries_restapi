@@ -45,6 +45,20 @@
       "population": 15040,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Aitutaki Lagoon",
+          "description": "Aitutaki is famous for its clear turquoise lagoon, coral reefs and small tropical islets. Visitors enjoy boat trips, snorkeling and peaceful beaches."
+        },
+        {
+          "name": "Muri Beach",
+          "description": "A sheltered lagoon beach on Rarotonga, popular for swimming, kayaking and paddling out to nearby islets."
+        },
+        {
+          "name": "Te Rua Manga (The Needle)",
+          "description": "A distinctive rock pinnacle in the centre of Rarotonga, reached by the cross-island hiking trail."
+        }
       ]
     },
     {
@@ -98,7 +112,21 @@
         "2023": 22750,
         "2024": 25758,
         "2025": 30094
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Mount Nimba Strict Nature Reserve",
+          "description": "This protected mountain landscape is known for rich biodiversity, unusual plants and wildlife, and scenic highland habitats."
+        },
+        {
+          "name": "Fouta Djallon",
+          "description": "A highland region of plateaus, canyons and waterfalls that is popular for trekking and village visits."
+        },
+        {
+          "name": "Îles de Los",
+          "description": "A group of forested islands off Conakry with sandy beaches and a relaxed atmosphere."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9579",
@@ -135,6 +163,20 @@
       "population": 1692,
       "continents": [
         "Asia"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Christmas Island National Park",
+          "description": "The park protects rainforest, dramatic coastlines and the island’s famous red crab migration."
+        },
+        {
+          "name": "The Blowholes",
+          "description": "A stretch of rugged coast where ocean swells force spray through holes in the limestone."
+        },
+        {
+          "name": "Flying Fish Cove",
+          "description": "The island’s main settlement bay, with a small beach and accessible coral reef for snorkeling."
+        }
       ]
     },
     {
@@ -185,7 +227,21 @@
         "2023": 9081,
         "2024": 9776,
         "2025": 10023
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Koutammakou",
+          "description": "This UNESCO-listed cultural landscape is home to traditional Batammariba communities and distinctive fortified mud-tower houses."
+        },
+        {
+          "name": "Lomé Grand Market",
+          "description": "A busy central market in the capital known for textiles, food and everyday local trade."
+        },
+        {
+          "name": "Lake Togo",
+          "description": "A calm lagoon near the coast used for boating, with the historic town of Togoville on its shore."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca957b",
@@ -231,7 +287,21 @@
         "2023": 757335,
         "2024": 782441,
         "2025": 804889
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Taroko National Park",
+          "description": "The park is renowned for its marble-walled gorge, mountain scenery, rivers and hiking trails. Check current access conditions before visiting."
+        },
+        {
+          "name": "Taipei 101",
+          "description": "A landmark skyscraper in the capital with observation decks overlooking the city."
+        },
+        {
+          "name": "Sun Moon Lake",
+          "description": "Taiwan’s largest lake, surrounded by forested mountains, temples and cycling paths."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca957c",
@@ -287,7 +357,21 @@
         "2023": 15187,
         "2024": 17491,
         "2025": 19849
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Issyk-Kul Lake",
+          "description": "A vast alpine lake surrounded by mountains, known for beaches, hiking, traditional villages and spectacular scenery."
+        },
+        {
+          "name": "Ala Archa National Park",
+          "description": "An alpine park close to Bishkek with gorges, glaciers and hiking routes."
+        },
+        {
+          "name": "Song-Kul Lake",
+          "description": "A high mountain lake where herders set up yurts on the summer pastures."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca957d",
@@ -337,7 +421,21 @@
         "2023": 3445,
         "2024": 4458,
         "2025": 4506
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Central Suriname Nature Reserve",
+          "description": "A vast rainforest reserve featuring tropical ecosystems, rivers, waterfalls and exceptional wildlife diversity."
+        },
+        {
+          "name": "Historic Inner City of Paramaribo",
+          "description": "A UNESCO-listed centre known for its Dutch colonial wooden architecture."
+        },
+        {
+          "name": "Brownsberg Nature Park",
+          "description": "A forested plateau with waterfalls, wildlife and views over the Brokopondo Reservoir."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca957e",
@@ -385,7 +483,21 @@
         "2023": 120794,
         "2024": 124613,
         "2025": 127828
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Punta Cana",
+          "description": "A popular Caribbean resort region with white-sand beaches, palm trees, clear water and opportunities for snorkeling and boating."
+        },
+        {
+          "name": "Colonial City of Santo Domingo",
+          "description": "A UNESCO-listed historic district with some of the oldest European buildings in the Americas."
+        },
+        {
+          "name": "Samaná Peninsula",
+          "description": "A green peninsula with beaches and waterfalls, known for seasonal humpback whale watching."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca957f",
@@ -436,7 +548,21 @@
         "2023": 104436,
         "2024": 112575,
         "2025": 121177
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Tikal National Park",
+          "description": "An ancient Maya city set within tropical rainforest, with monumental temples, plazas and abundant wildlife."
+        },
+        {
+          "name": "Antigua Guatemala",
+          "description": "A former colonial capital with cobbled streets, church ruins and views of nearby volcanoes."
+        },
+        {
+          "name": "Lake Atitlán",
+          "description": "A deep highland lake ringed by volcanoes and Maya villages."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9580",
@@ -490,7 +616,21 @@
         "2023": 247789,
         "2024": 264913,
         "2025": 268885
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Tassili n’Ajjer",
+          "description": "A Saharan plateau celebrated for dramatic sandstone formations and prehistoric rock art."
+        },
+        {
+          "name": "Casbah of Algiers",
+          "description": "A UNESCO-listed old quarter of narrow streets, historic mosques and Ottoman-era houses."
+        },
+        {
+          "name": "Timgad",
+          "description": "The well-preserved ruins of a Roman town founded under Emperor Trajan."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9581",
@@ -544,7 +684,21 @@
         "2023": 178763,
         "2024": 190426,
         "2025": 205742
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Saint Sophia Cathedral, Kyiv",
+          "description": "A historic cathedral complex known for its medieval architecture, mosaics and frescoes. Check current travel and safety guidance."
+        },
+        {
+          "name": "Lviv Old Town",
+          "description": "A UNESCO-listed historic centre with a market square, churches and varied European architecture."
+        },
+        {
+          "name": "Kyiv Pechersk Lavra",
+          "description": "A historic Orthodox monastery complex known for its golden domes and cave system."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9582",
@@ -590,7 +744,21 @@
         "2023": 1056,
         "2024": 1117,
         "2025": 1129
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Brimstone Hill Fortress National Park",
+          "description": "A remarkably preserved hilltop fortress offering panoramic views and insight into Caribbean colonial history."
+        },
+        {
+          "name": "St. Kitts Scenic Railway",
+          "description": "A narrow-gauge line once used to carry sugar cane that now offers sightseeing trips around the island."
+        },
+        {
+          "name": "Pinney’s Beach",
+          "description": "A long sandy beach on Nevis with views of Nevis Peak."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9583",
@@ -642,7 +810,21 @@
         "2023": 84416,
         "2024": 92506,
         "2025": 98951
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Plitvice Lakes National Park",
+          "description": "A series of turquoise lakes, waterfalls and forest trails connected by wooden walkways."
+        },
+        {
+          "name": "Dubrovnik Old Town",
+          "description": "A walled medieval city on the Adriatic with stone streets and sea-facing ramparts."
+        },
+        {
+          "name": "Diocletian’s Palace, Split",
+          "description": "A Roman emperor’s palace that forms the living heart of the city of Split."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9584",
@@ -701,7 +883,21 @@
         "2023": 12339,
         "2024": 12544,
         "2025": 12684
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Monte Alén National Park",
+          "description": "A rainforest park with rich biodiversity, forested hills and opportunities for guided nature experiences."
+        },
+        {
+          "name": "Pico Basilé",
+          "description": "The country’s highest mountain, a volcano on Bioko Island with forested slopes."
+        },
+        {
+          "name": "Malabo Cathedral",
+          "description": "A neo-Gothic cathedral and one of the capital’s best-known landmarks."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9585",
@@ -754,7 +950,21 @@
         "2023": 83382,
         "2024": 87688,
         "2025": 91675
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Panama Canal",
+          "description": "This engineering landmark connects the Atlantic and Pacific oceans; visitor centers explain its history and operation."
+        },
+        {
+          "name": "Casco Viejo",
+          "description": "Panama City’s historic quarter, with restored colonial buildings, plazas and churches."
+        },
+        {
+          "name": "Bocas del Toro",
+          "description": "A Caribbean archipelago known for beaches, coral reefs and rainforest."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9586",
@@ -815,7 +1025,21 @@
         "2023": 644968,
         "2024": 664965,
         "2025": 684864
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Grand-Place, Brussels",
+          "description": "A celebrated historic square surrounded by ornate guildhalls and the city’s impressive Gothic town hall."
+        },
+        {
+          "name": "Historic Centre of Bruges",
+          "description": "A UNESCO-listed medieval centre of canals, brick houses and market squares."
+        },
+        {
+          "name": "Atomium",
+          "description": "A Brussels landmark built for the 1958 World’s Fair in the form of an enlarged iron crystal."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9587",
@@ -845,6 +1069,20 @@
       "population": 0,
       "continents": [
         "Antarctica"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Bouvet Island Nature Reserve",
+          "description": "A remote, uninhabited volcanic island with glaciers and seabird colonies; it is not a conventional visitor destination and access is extremely restricted."
+        },
+        {
+          "name": "Olavtoppen",
+          "description": "The highest point of this remote, almost entirely ice-covered volcanic island, very rarely visited."
+        },
+        {
+          "name": "Nyrøysa",
+          "description": "A rocky terrace on the northwest coast that hosts seabirds, seals and occasional research visits."
+        }
       ]
     },
     {
@@ -906,7 +1144,21 @@
         "2023": 14331,
         "2024": 14251,
         "2025": 14771
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Volcanoes National Park",
+          "description": "A mountainous conservation area known for guided mountain-gorilla trekking and dramatic volcanic landscapes."
+        },
+        {
+          "name": "Nyungwe National Park",
+          "description": "A mountain rainforest known for chimpanzees, many bird species and a canopy walkway."
+        },
+        {
+          "name": "Lake Kivu",
+          "description": "One of Africa’s Great Lakes, with shoreline towns, islands and boat trips."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9589",
@@ -943,6 +1195,20 @@
       "population": 400,
       "continents": [
         "Antarctica"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Kerguelen Islands",
+          "description": "A remote subantarctic archipelago with rugged mountains, glaciers and seabird colonies; visits are highly restricted and usually expedition-based."
+        },
+        {
+          "name": "Crozet Islands",
+          "description": "A remote subantarctic archipelago with large colonies of penguins and other seabirds."
+        },
+        {
+          "name": "Saint-Paul Island",
+          "description": "An uninhabited volcanic island whose sea-flooded crater forms a natural basin."
+        }
       ]
     },
     {
@@ -989,7 +1255,21 @@
         "2023": 2588,
         "2024": 2726,
         "2025": 2786
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Pico do Fogo",
+          "description": "An active volcanic peak rising above a dramatic caldera, with hiking routes and nearby vineyards."
+        },
+        {
+          "name": "Santa Maria Beach",
+          "description": "A long sandy beach on Sal, popular for swimming, diving and wind sports."
+        },
+        {
+          "name": "Cidade Velha",
+          "description": "A UNESCO-listed historic town and one of the earliest European colonial settlements in the tropics."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca958b",
@@ -1037,7 +1317,21 @@
         "2023": 1839058,
         "2024": 1869714,
         "2025": 1790322
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Gyeongbokgung Palace",
+          "description": "Seoul’s grand royal palace offers traditional Korean architecture, courtyards and insight into Joseon-era history."
+        },
+        {
+          "name": "Jeju Island",
+          "description": "A volcanic island with lava tubes, waterfalls and the Hallasan mountain."
+        },
+        {
+          "name": "Bukchon Hanok Village",
+          "description": "A Seoul neighbourhood of traditional wooden houses set along hillside lanes."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca958c",
@@ -1084,6 +1378,20 @@
       "population": 153836,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Two Lovers Point",
+          "description": "A scenic coastal lookout with sweeping views over Tumon Bay and the Pacific Ocean."
+        },
+        {
+          "name": "Tumon Bay",
+          "description": "The island’s main resort area, with a sandy beach and calm waters for snorkeling."
+        },
+        {
+          "name": "War in the Pacific National Historical Park",
+          "description": "A group of sites commemorating the Second World War campaigns in the Pacific."
+        }
       ]
     },
     {
@@ -1133,7 +1441,21 @@
         "2023": 3786,
         "2024": 4038,
         "2025": 4035
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Grandvalira",
+          "description": "A major Pyrenean mountain resort offering skiing in winter and hiking and outdoor activities in warmer months."
+        },
+        {
+          "name": "Madriu-Perafita-Claror Valley",
+          "description": "A UNESCO-listed glacial valley of pastures, forest and traditional mountain huts."
+        },
+        {
+          "name": "Casa de la Vall",
+          "description": "A historic stone house in Andorra la Vella that formerly served as the seat of parliament."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca958e",
@@ -1185,7 +1507,21 @@
         "2023": 30625,
         "2024": 32892,
         "2025": 34728
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Île de Gorée",
+          "description": "A historic island near Dakar with colorful colonial-era buildings and important sites connected to the Atlantic slave trade."
+        },
+        {
+          "name": "Lake Retba (Lac Rose)",
+          "description": "A salty lake near Dakar, known for salt harvesting and for a pink tint that appears in some conditions."
+        },
+        {
+          "name": "Niokolo-Koba National Park",
+          "description": "A large protected savanna and forest area with antelopes, primates and other wildlife."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca958f",
@@ -1234,7 +1570,21 @@
         "2023": 77997,
         "2024": 80961,
         "2025": 79731
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Punta del Este",
+          "description": "A popular seaside resort known for beaches, a lively waterfront, art and summer culture."
+        },
+        {
+          "name": "Colonia del Sacramento",
+          "description": "A UNESCO-listed old quarter of cobbled streets founded by the Portuguese."
+        },
+        {
+          "name": "Ciudad Vieja, Montevideo",
+          "description": "The capital’s historic district, with plazas, museums and the port market."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9590",
@@ -1296,7 +1646,21 @@
         "2023": 14169,
         "2024": 14893,
         "2025": 15281
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Odzala-Kokoua National Park",
+          "description": "A large rainforest reserve known for forest elephants, western lowland gorillas and guided wildlife experiences."
+        },
+        {
+          "name": "Nouabalé-Ndoki National Park",
+          "description": "A remote rainforest park that protects gorillas, chimpanzees and forest elephants."
+        },
+        {
+          "name": "Basilica of Sainte-Anne, Brazzaville",
+          "description": "A striking church in the capital recognised by its green-tiled roof."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9591",
@@ -1391,7 +1755,21 @@
         "2023": 12402,
         "2024": 13370,
         "2025": 14214
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Sossusvlei",
+          "description": "A spectacular desert area featuring towering red dunes, salt pans and striking desert scenery."
+        },
+        {
+          "name": "Etosha National Park",
+          "description": "A wildlife park set around a vast salt pan, with waterholes that attract many animals."
+        },
+        {
+          "name": "Fish River Canyon",
+          "description": "One of Africa’s largest canyons, known for viewpoints and a demanding hiking trail."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9592",
@@ -1452,7 +1830,21 @@
         "2023": 505440,
         "2024": 547387,
         "2025": 564774
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Gardens by the Bay",
+          "description": "A landmark waterfront garden featuring the Supertree structures, conservatories and imaginative landscaped spaces."
+        },
+        {
+          "name": "Marina Bay",
+          "description": "A waterfront district known for its skyline, promenade and evening light displays."
+        },
+        {
+          "name": "Sentosa Island",
+          "description": "A resort island with beaches, attractions and family entertainment."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9593",
@@ -1507,7 +1899,21 @@
         "2023": 295036,
         "2024": 298833,
         "2025": 303945
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Suomenlinna",
+          "description": "A historic sea fortress spread across islands near Helsinki, with museums, walking paths and coastal views."
+        },
+        {
+          "name": "Rovaniemi",
+          "description": "A Lapland city on the Arctic Circle known for winter activities and Santa Claus Village."
+        },
+        {
+          "name": "Lake Saimaa",
+          "description": "Finland’s largest lake, with a maze of islands and the rare Saimaa ringed seal."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9594",
@@ -1558,7 +1964,21 @@
         "2023": 393828,
         "2024": 383109,
         "2025": 347342
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Pyramids of Giza",
+          "description": "The ancient pyramid complex and Great Sphinx are among the world’s most recognizable archaeological landmarks."
+        },
+        {
+          "name": "Karnak Temple, Luxor",
+          "description": "A vast ancient temple complex with monumental columns, obelisks and carved reliefs."
+        },
+        {
+          "name": "Abu Simbel",
+          "description": "Rock-cut temples of Ramesses II, relocated in the 1960s to save them from rising waters."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9595",
@@ -1609,7 +2029,21 @@
         "2023": 275,
         "2024": 306,
         "2025": 333
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Rock Islands Southern Lagoon",
+          "description": "A protected marine landscape of green limestone islands, clear lagoons, coral reefs and renowned snorkeling sites."
+        },
+        {
+          "name": "Jellyfish Lake",
+          "description": "A marine lake known for its large population of golden jellyfish."
+        },
+        {
+          "name": "Ngardmau Waterfall",
+          "description": "A wide waterfall on Babeldaob reached by a forest trail."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9596",
@@ -1651,6 +2085,20 @@
       "population": 49710,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "National Park of American Samoa",
+          "description": "A tropical park protecting rainforest, coral reefs and traditional village landscapes across several islands."
+        },
+        {
+          "name": "Ofu Beach",
+          "description": "A quiet stretch of sand and coral reef on Ofu Island beneath steep green peaks."
+        },
+        {
+          "name": "Pago Pago Harbor",
+          "description": "A deep natural harbour framed by volcanic ridges on Tutuila."
+        }
       ]
     },
     {
@@ -1697,7 +2145,21 @@
         "2023": 2006,
         "2024": 2225,
         "2025": 2373
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Nelson’s Dockyard",
+          "description": "A restored Georgian-era naval dockyard in a beautiful harbor, now home to museums, restaurants and sailing events."
+        },
+        {
+          "name": "Shirley Heights",
+          "description": "A restored military lookout with wide views over English Harbour."
+        },
+        {
+          "name": "Codrington Lagoon",
+          "description": "A lagoon on Barbuda known for its large frigatebird colony."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9598",
@@ -1753,7 +2215,21 @@
         "2023": 2187,
         "2024": 2168,
         "2025": 2198
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Anse Source d’Argent",
+          "description": "A famous beach on La Digue, known for pale sand, granite boulders and shallow turquoise water."
+        },
+        {
+          "name": "Vallée de Mai",
+          "description": "A UNESCO-listed palm forest on Praslin and natural home of the coco de mer."
+        },
+        {
+          "name": "Aldabra Atoll",
+          "description": "A remote UNESCO-listed coral atoll known for its giant tortoises."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9599",
@@ -1802,7 +2278,21 @@
         "2023": 163716,
         "2024": 158568,
         "2025": 153101
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Kuwait Towers",
+          "description": "The city’s iconic waterfront towers offer panoramic views and symbolize modern Kuwait."
+        },
+        {
+          "name": "Souq Al-Mubarakiya",
+          "description": "A traditional market in Kuwait City with food stalls, spices and handicrafts."
+        },
+        {
+          "name": "Failaka Island",
+          "description": "An island with archaeological remains from Bronze Age and Hellenistic settlements."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca959a",
@@ -1853,7 +2343,21 @@
         "2023": 243569,
         "2024": 257067,
         "2025": 267348
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Acropolis of Athens",
+          "description": "An ancient hilltop citadel crowned by the Parthenon, offering a remarkable view into classical Greek history."
+        },
+        {
+          "name": "Santorini",
+          "description": "A volcanic island known for clifftop white villages and views over its caldera."
+        },
+        {
+          "name": "Meteora",
+          "description": "A group of monasteries built on top of towering rock formations."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca959b",
@@ -1908,7 +2412,21 @@
         "2023": 289,
         "2024": 308,
         "2025": 312
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Kiritimati (Christmas Island)",
+          "description": "A remote coral atoll known for lagoons, beaches and world-class saltwater fly-fishing."
+        },
+        {
+          "name": "Phoenix Islands Protected Area",
+          "description": "A remote UNESCO-listed ocean area of atolls, reefs and seabird habitat."
+        },
+        {
+          "name": "Tarawa Atoll",
+          "description": "The country’s main atoll, with lagoon scenery and Second World War relics."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca959c",
@@ -1959,7 +2477,21 @@
         "2023": 33897,
         "2024": 36156,
         "2025": 38736
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Paphos Archaeological Park",
+          "description": "A coastal archaeological site featuring Roman villas, intricate mosaics and remains from several ancient periods."
+        },
+        {
+          "name": "Kourion",
+          "description": "An ancient city site with mosaics and a theatre overlooking the sea."
+        },
+        {
+          "name": "Troodos Mountains",
+          "description": "A forested mountain range with hiking trails, villages and painted Byzantine churches."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca959d",
@@ -2013,7 +2545,21 @@
         "2023": 21184,
         "2024": 22724,
         "2025": 23208
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Djenné Great Mosque",
+          "description": "A celebrated example of Sudano-Sahelian earthen architecture and a major landmark of Mali’s historic city of Djenné."
+        },
+        {
+          "name": "Timbuktu",
+          "description": "A historic centre of trade and Islamic learning, known for its earthen mosques. Check current travel advice before visiting."
+        },
+        {
+          "name": "Bandiagara Escarpment",
+          "description": "A UNESCO-listed cliff landscape with traditional Dogon villages. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca959e",
@@ -2050,6 +2596,20 @@
       "population": 64055,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Horseshoe Bay Beach",
+          "description": "A curved pink-sand beach with clear water and dramatic coastal rock formations."
+        },
+        {
+          "name": "Royal Naval Dockyard",
+          "description": "A former British naval base that now has museums, shops and restaurants."
+        },
+        {
+          "name": "Crystal Cave",
+          "description": "A limestone cave with stalactites above a clear underground pool."
+        }
       ]
     },
     {
@@ -2087,6 +2647,20 @@
       "population": 56542,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Ilulissat Icefjord",
+          "description": "A UNESCO-listed fjord where enormous icebergs drift from one of the world’s most active glaciers."
+        },
+        {
+          "name": "Northeast Greenland National Park",
+          "description": "The world’s largest national park, a remote Arctic landscape of ice, fjords and wildlife."
+        },
+        {
+          "name": "Nuuk Old Harbour",
+          "description": "The historic waterfront of the capital, with colourful houses and the national museum."
+        }
       ]
     },
     {
@@ -2142,7 +2716,21 @@
       "updatedAt": "2026-04-02T17:30:02.195Z",
       "yearlyData": {
         "2020": 1982
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Asmara Modernist Architecture",
+          "description": "The capital is known for its remarkably preserved Italian-era modernist buildings and distinctive urban character."
+        },
+        {
+          "name": "Dahlak Archipelago",
+          "description": "A group of Red Sea islands known for coral reefs and marine life."
+        },
+        {
+          "name": "Massawa Old Town",
+          "description": "A historic port area with Ottoman and Egyptian influenced coral-stone buildings."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95a1",
@@ -2202,7 +2790,21 @@
         "2023": 79138,
         "2024": 80171,
         "2025": 85977
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Serengeti National Park",
+          "description": "A vast savanna ecosystem famous for wildlife viewing and the seasonal migration of wildebeest and other animals."
+        },
+        {
+          "name": "Mount Kilimanjaro",
+          "description": "Africa’s highest mountain, with several multi-day trekking routes to the summit."
+        },
+        {
+          "name": "Stone Town, Zanzibar",
+          "description": "A UNESCO-listed old town of winding lanes, carved doors and Swahili architecture."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95a2",
@@ -2252,7 +2854,21 @@
         "2023": 433008,
         "2024": 459472,
         "2025": 490970
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Hạ Long Bay",
+          "description": "A seascape of limestone islands and emerald water, explored by boat, kayak and coastal viewpoints."
+        },
+        {
+          "name": "Hội An Ancient Town",
+          "description": "A UNESCO-listed trading port known for its lantern-lit streets and preserved merchant houses."
+        },
+        {
+          "name": "Phong Nha-Kẻ Bàng National Park",
+          "description": "A karst landscape with some of the world’s largest caves and underground rivers."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95a3",
@@ -2310,7 +2926,21 @@
         "2023": 18343,
         "2024": 19078,
         "2025": 18792
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Ennedi Plateau",
+          "description": "A remote Saharan landscape of sandstone arches, canyons and ancient rock art, best visited with experienced guides."
+        },
+        {
+          "name": "Lakes of Ounianga",
+          "description": "A UNESCO-listed group of desert lakes in the Sahara with striking colours."
+        },
+        {
+          "name": "Zakouma National Park",
+          "description": "A savanna park known for its elephant herds and large flocks of birds."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95a4",
@@ -2362,7 +2992,21 @@
         "2023": 79630,
         "2024": 87096,
         "2025": 94483
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Taï National Park",
+          "description": "A major West African rainforest reserve known for chimpanzees, forest elephants and exceptional biodiversity."
+        },
+        {
+          "name": "Basilica of Our Lady of Peace, Yamoussoukro",
+          "description": "One of the largest church buildings in the world, known for its dome and stained glass."
+        },
+        {
+          "name": "Grand-Bassam",
+          "description": "A UNESCO-listed former colonial capital with historic buildings and a beachfront."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95a5",
@@ -2413,7 +3057,21 @@
         "2023": 30778,
         "2024": 33775,
         "2025": 35353
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Gergeti Trinity Church",
+          "description": "A striking mountain church near Stepantsminda, set beneath the dramatic peaks of the Caucasus."
+        },
+        {
+          "name": "Old Tbilisi",
+          "description": "The capital’s historic district, with carved balconies, sulphur baths and Narikala Fortress above."
+        },
+        {
+          "name": "Svaneti",
+          "description": "A high Caucasus region known for medieval stone towers and mountain hiking."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95a6",
@@ -2459,6 +3117,20 @@
       "population": 84530,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Castle Rushen",
+          "description": "A well-preserved medieval castle in Castletown, offering exhibits and views into the island’s history."
+        },
+        {
+          "name": "Laxey Wheel",
+          "description": "A large Victorian waterwheel built to pump water from the local mines."
+        },
+        {
+          "name": "Snaefell",
+          "description": "The island’s highest mountain, with a historic electric railway to the summit."
+        }
       ]
     },
     {
@@ -2496,6 +3168,20 @@
       "population": 0,
       "continents": [
         "Antarctica"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Grytviken",
+          "description": "A historic whaling-station settlement with a museum and abundant wildlife nearby; access is generally by expedition cruise."
+        },
+        {
+          "name": "St Andrews Bay",
+          "description": "A broad bay that hosts one of the island’s largest king penguin colonies."
+        },
+        {
+          "name": "Salisbury Plain",
+          "description": "A coastal plain known for its large king penguin colony and glacier backdrop."
+        }
       ]
     },
     {
@@ -2563,7 +3249,21 @@
         "2023": 45464,
         "2024": 48404,
         "2025": 56339
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Salar de Uyuni",
+          "description": "The world’s largest salt flat creates vast white landscapes and, in wet conditions, spectacular mirror-like reflections."
+        },
+        {
+          "name": "Lake Titicaca",
+          "description": "A high-altitude lake shared with Peru, with Isla del Sol and Inca sites."
+        },
+        {
+          "name": "Tiwanaku",
+          "description": "The UNESCO-listed remains of a major pre-Inca ceremonial centre."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95a9",
@@ -2600,6 +3300,20 @@
       "population": 0,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Wake Island",
+          "description": "A remote atoll with restricted access and sensitive natural habitats; it is not a typical public tourist destination."
+        },
+        {
+          "name": "Midway Atoll",
+          "description": "A remote wildlife refuge with vast albatross colonies and Second World War history; public access is restricted."
+        },
+        {
+          "name": "Palmyra Atoll",
+          "description": "A protected tropical atoll with coral reefs and rainforest; visits require permission."
+        }
       ]
     },
     {
@@ -2648,7 +3362,21 @@
         "2023": 407092,
         "2024": 429458,
         "2025": 449940
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Nyhavn, Copenhagen",
+          "description": "A colorful historic harbor lined with cafés, boats and 17th-century waterfront buildings."
+        },
+        {
+          "name": "Tivoli Gardens",
+          "description": "A historic amusement park and garden in central Copenhagen that opened in 1843."
+        },
+        {
+          "name": "Kronborg Castle",
+          "description": "A Renaissance castle in Helsingør, known as the setting of Shakespeare’s Hamlet."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95ab",
@@ -2704,7 +3432,21 @@
         "2023": 77876,
         "2024": 82515,
         "2025": 89054
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Ancient Merv",
+          "description": "The archaeological remains of a major Silk Road oasis city, with monumental ruins spanning several historical eras."
+        },
+        {
+          "name": "Darvaza Gas Crater",
+          "description": "A burning natural gas crater in the Karakum Desert, best known for its glow at night."
+        },
+        {
+          "name": "Kunya-Urgench",
+          "description": "A UNESCO-listed site with mausoleums and a tall medieval minaret."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95ac",
@@ -2758,7 +3500,21 @@
         "2023": 16809,
         "2024": 19866,
         "2025": 21874
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Historic Centre of Agadez",
+          "description": "A historic Saharan trading city known for its distinctive mud-brick architecture and tall mosque minaret."
+        },
+        {
+          "name": "Aïr Mountains",
+          "description": "A Saharan mountain range with oases, rock art and Tuareg communities. Check current travel advice before visiting."
+        },
+        {
+          "name": "W National Park",
+          "description": "A protected savanna park along the Niger River with elephants, antelopes and birds."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95ad",
@@ -2795,6 +3551,20 @@
       "population": 105564,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Nan Madol",
+          "description": "A remarkable archaeological complex of artificial islets and stone structures built across a tidal lagoon."
+        },
+        {
+          "name": "Chuuk Lagoon",
+          "description": "A large lagoon known among divers for its many Second World War shipwrecks."
+        },
+        {
+          "name": "Yap Stone Money Banks",
+          "description": "Village sites displaying the large carved stone discs traditionally used as money on Yap."
+        }
       ]
     },
     {
@@ -2846,6 +3616,20 @@
       "population": 103267,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Mont Orgueil Castle",
+          "description": "A medieval fortress overlooking Gorey Harbour, with historic rooms and views across the coast."
+        },
+        {
+          "name": "Jersey War Tunnels",
+          "description": "An underground wartime complex with exhibits about the German occupation."
+        },
+        {
+          "name": "St Brelade’s Bay",
+          "description": "A sheltered sandy bay popular for swimming and water sports."
+        }
       ]
     },
     {
@@ -2883,6 +3667,20 @@
       "population": 84738,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Seven Mile Beach",
+          "description": "A celebrated stretch of white sand and clear Caribbean water, popular for swimming and water sports."
+        },
+        {
+          "name": "Stingray City",
+          "description": "A shallow sandbar off Grand Cayman where visitors see southern stingrays up close."
+        },
+        {
+          "name": "Cayman Crystal Caves",
+          "description": "Forest-set limestone caves on Grand Cayman with stalactites and stalagmites."
+        }
       ]
     },
     {
@@ -2923,6 +3721,20 @@
       "population": 40900,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Vaduz Castle",
+          "description": "A hilltop royal residence overlooking Vaduz and the Rhine Valley; the exterior and surrounding viewpoints are popular stops."
+        },
+        {
+          "name": "Malbun",
+          "description": "A mountain village known for skiing in winter and hiking in summer."
+        },
+        {
+          "name": "Gutenberg Castle",
+          "description": "A hilltop medieval castle overlooking the village of Balzers."
+        }
       ]
     },
     {
@@ -2983,7 +3795,21 @@
         "2023": 27592,
         "2024": 28795,
         "2025": 28807
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Stari Most, Mostar",
+          "description": "The iconic Ottoman-era stone bridge spans the Neretva River in a picturesque historic district."
+        },
+        {
+          "name": "Baščaršija, Sarajevo",
+          "description": "The capital’s Ottoman-era bazaar, with craft shops, mosques and cafés."
+        },
+        {
+          "name": "Kravica Waterfall",
+          "description": "A wide tufa waterfall on the Trebižat River, popular for summer visits."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95b2",
@@ -3038,7 +3864,21 @@
         "2023": 3056880,
         "2024": 3162023,
         "2025": 3211292
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Eiffel Tower",
+          "description": "Paris’s landmark iron tower offers city views and is one of the world’s best-known monuments."
+        },
+        {
+          "name": "Louvre Museum",
+          "description": "A world-famous Paris museum whose collection includes the Mona Lisa."
+        },
+        {
+          "name": "Mont-Saint-Michel",
+          "description": "A medieval abbey on a tidal island off the coast of Normandy."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95b3",
@@ -3075,6 +3915,20 @@
       "population": 279500,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Bora Bora",
+          "description": "A volcanic island surrounded by a brilliant lagoon and coral reef, known for beaches, snorkeling and mountain scenery."
+        },
+        {
+          "name": "Moorea",
+          "description": "A mountainous island near Tahiti with a lagoon, bays and hiking trails."
+        },
+        {
+          "name": "Taputapuātea Marae",
+          "description": "A UNESCO-listed ceremonial site on Raiatea of great importance in Polynesian culture."
+        }
       ]
     },
     {
@@ -3132,7 +3986,21 @@
         "2023": 261840,
         "2024": 284810,
         "2025": 300538
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Charyn Canyon",
+          "description": "A dramatic canyon landscape with colorful rock formations and walking routes through the Valley of Castles."
+        },
+        {
+          "name": "Big Almaty Lake",
+          "description": "A turquoise mountain reservoir in the Trans-Ili Alatau near Almaty."
+        },
+        {
+          "name": "Baiterek Tower",
+          "description": "A landmark observation tower in the centre of Astana."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95b5",
@@ -3183,7 +4051,21 @@
         "2023": 109764,
         "2024": 115946,
         "2025": 113343
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Kalandula Falls",
+          "description": "One of Africa’s largest waterfalls, surrounded by lush scenery and dramatic viewpoints."
+        },
+        {
+          "name": "Tundavala Gap",
+          "description": "A dramatic escarpment viewpoint near Lubango overlooking the plains far below."
+        },
+        {
+          "name": "Mussulo Peninsula",
+          "description": "A long sandspit near Luanda with beaches and calm lagoon waters."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95b6",
@@ -3239,7 +4121,21 @@
         "2023": 253436,
         "2024": 257728,
         "2025": 248666
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Milford Sound",
+          "description": "A spectacular fiord with steep cliffs, waterfalls and boat cruises through a dramatic alpine landscape."
+        },
+        {
+          "name": "Tongariro National Park",
+          "description": "A volcanic park with sacred Māori sites and the Tongariro Alpine Crossing."
+        },
+        {
+          "name": "Rotorua",
+          "description": "A geothermal area known for geysers, mud pools and Māori cultural experiences."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95b7",
@@ -3290,7 +4186,21 @@
         "2023": 117902,
         "2024": 120978,
         "2025": 122522
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "El Yunque National Forest",
+          "description": "A tropical rainforest with waterfalls, hiking trails and lush mountain scenery."
+        },
+        {
+          "name": "Old San Juan",
+          "description": "A historic district with colourful streets and Spanish colonial fortifications."
+        },
+        {
+          "name": "Mosquito Bay, Vieques",
+          "description": "A bay known for its exceptionally bright bioluminescent water."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95b8",
@@ -3344,7 +4254,21 @@
         "2023": 1067583,
         "2024": 1085358,
         "2025": 1083749
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "AlUla and Hegra",
+          "description": "A desert heritage region featuring monumental Nabataean tombs, sandstone formations and ancient settlements."
+        },
+        {
+          "name": "Diriyah (At-Turaif District)",
+          "description": "A UNESCO-listed mud-brick district near Riyadh and an early seat of the Saudi state."
+        },
+        {
+          "name": "Historic Jeddah (Al-Balad)",
+          "description": "A UNESCO-listed old quarter known for its coral-stone houses and wooden balconies."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95b9",
@@ -3396,7 +4320,21 @@
         "2023": 7532,
         "2024": 8023,
         "2025": 8562
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Bay of Kotor",
+          "description": "A beautiful Adriatic inlet surrounded by steep mountains and historic towns such as Kotor and Perast."
+        },
+        {
+          "name": "Durmitor National Park",
+          "description": "A mountain park with glacial lakes, hiking routes and the Tara River Canyon."
+        },
+        {
+          "name": "Sveti Stefan",
+          "description": "A small fortified islet linked to the Adriatic coast by a narrow causeway."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95ba",
@@ -3501,7 +4439,21 @@
         "2023": 380592,
         "2024": 400191,
         "2025": 410338
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Table Mountain",
+          "description": "A landmark above Cape Town, offering hiking routes, a cableway and sweeping views of the city and coast."
+        },
+        {
+          "name": "Kruger National Park",
+          "description": "One of Africa’s largest game reserves and home to the Big Five."
+        },
+        {
+          "name": "Robben Island",
+          "description": "A former prison island where Nelson Mandela was held, now a museum and UNESCO site."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95bb",
@@ -3556,7 +4508,21 @@
         "2022": 374850,
         "2023": 337754,
         "2024": 373078
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Hunza Valley",
+          "description": "A high mountain valley known for dramatic Karakoram scenery, historic forts, orchards and traditional villages."
+        },
+        {
+          "name": "Badshahi Mosque, Lahore",
+          "description": "A grand Mughal-era mosque built in red sandstone beside Lahore Fort."
+        },
+        {
+          "name": "Mohenjo-daro",
+          "description": "The UNESCO-listed remains of a major Indus Valley Civilisation city."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95bc",
@@ -3606,7 +4572,21 @@
         "2022": 74584,
         "2023": 83723,
         "2024": 98964
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Sigiriya",
+          "description": "An ancient rock fortress rising above the surrounding plains, with frescoes, gardens and panoramic views."
+        },
+        {
+          "name": "Temple of the Sacred Tooth Relic, Kandy",
+          "description": "An important Buddhist temple that houses a relic of the Buddha’s tooth."
+        },
+        {
+          "name": "Yala National Park",
+          "description": "A wildlife park known for leopards, elephants and coastal scenery."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95bd",
@@ -3664,7 +4644,21 @@
         "2023": 49283,
         "2024": 52784,
         "2025": 56011
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Mount Cameroon",
+          "description": "An active volcano and West Africa’s highest mountain, popular for guided hikes and distinctive highland ecosystems."
+        },
+        {
+          "name": "Waza National Park",
+          "description": "A savanna park in the north known for giraffes, antelopes and birds. Check current travel advice before visiting."
+        },
+        {
+          "name": "Lobé Falls",
+          "description": "Waterfalls near Kribi that flow almost directly into the Atlantic Ocean."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95be",
@@ -3715,6 +4709,20 @@
       "population": 64781,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Castle Cornet",
+          "description": "A historic coastal fortress guarding St Peter Port, with museums, gardens and harbor views."
+        },
+        {
+          "name": "Hauteville House",
+          "description": "The former home of writer Victor Hugo in St Peter Port, now a museum."
+        },
+        {
+          "name": "The Little Chapel",
+          "description": "A tiny chapel decorated with shells, pebbles and pieces of broken china."
+        }
       ]
     },
     {
@@ -3765,7 +4773,21 @@
         "2023": 4390,
         "2024": 4818,
         "2025": 5166
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Sapo National Park",
+          "description": "Liberia’s largest protected rainforest area, known for forest elephants, chimpanzees and rare biodiversity."
+        },
+        {
+          "name": "Robertsport",
+          "description": "A small coastal town known for its beaches and surf breaks."
+        },
+        {
+          "name": "Providence Island, Monrovia",
+          "description": "A historic site where freed African Americans first settled in 1822."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95c0",
@@ -3814,7 +4836,21 @@
         "2023": 514130,
         "2024": 537079,
         "2025": 548598
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Burj Khalifa",
+          "description": "The world’s tallest building offers observation decks with sweeping views across Dubai."
+        },
+        {
+          "name": "Sheikh Zayed Grand Mosque",
+          "description": "A vast white marble mosque in Abu Dhabi known for its domes and courtyard."
+        },
+        {
+          "name": "Al Fahidi Historical Neighbourhood",
+          "description": "A preserved Dubai district of wind-tower houses, museums and galleries."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95c1",
@@ -3881,7 +4917,21 @@
         "2023": 894867,
         "2024": 936738,
         "2025": 947125
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Matterhorn",
+          "description": "An instantly recognizable Alpine peak near Zermatt, surrounded by hiking routes, ski areas and scenic rail journeys."
+        },
+        {
+          "name": "Jungfraujoch",
+          "description": "A high Alpine saddle reached by railway, with views over the Aletsch Glacier."
+        },
+        {
+          "name": "Château de Chillon",
+          "description": "A medieval castle on the shore of Lake Geneva near Montreux."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95c2",
@@ -3935,7 +4985,21 @@
         "2023": 214098,
         "2024": 223060,
         "2025": 237070
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Hungarian Parliament Building",
+          "description": "A grand Gothic Revival landmark on the Danube in Budapest, especially striking from the riverfront."
+        },
+        {
+          "name": "Buda Castle",
+          "description": "A historic palace complex above the Danube that houses major museums."
+        },
+        {
+          "name": "Lake Balaton",
+          "description": "Central Europe’s largest lake, popular for swimming, sailing and nearby vineyards."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95c3",
@@ -3988,7 +5052,21 @@
         "2023": 43958,
         "2024": 42159,
         "2025": 47484
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Leptis Magna",
+          "description": "An exceptionally preserved Roman city with monumental ruins along the Mediterranean coast; check official travel advice before any visit."
+        },
+        {
+          "name": "Sabratha",
+          "description": "A UNESCO-listed Roman site with a restored theatre near the Mediterranean. Check current travel advice before visiting."
+        },
+        {
+          "name": "Old Town of Ghadames",
+          "description": "A UNESCO-listed oasis town of covered lanes and mud-brick houses. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95c4",
@@ -4044,7 +5122,21 @@
         "2023": 1158,
         "2024": 1206,
         "2025": 1267
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Mount Yasur",
+          "description": "An accessible active volcano on Tanna Island, famous for dramatic crater views when conditions permit."
+        },
+        {
+          "name": "Champagne Beach",
+          "description": "A white-sand beach on Espiritu Santo known for its clear water."
+        },
+        {
+          "name": "SS President Coolidge",
+          "description": "A large Second World War shipwreck off Espiritu Santo that is popular with divers."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95c5",
@@ -4081,6 +5173,20 @@
       "population": 11620,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Lake Lalolalo",
+          "description": "A deep volcanic crater lake surrounded by lush forest on Wallis Island."
+        },
+        {
+          "name": "Talietumu",
+          "description": "The archaeological remains of a Tongan fortified settlement on Wallis."
+        },
+        {
+          "name": "Matâ’Utu Cathedral",
+          "description": "A twin-towered stone cathedral that is the main landmark of the capital."
+        }
       ]
     },
     {
@@ -4127,7 +5233,21 @@
         "2023": 2430,
         "2024": 2523,
         "2025": 2632
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "The Pitons",
+          "description": "Two dramatic volcanic peaks rising above the Caribbean Sea, forming one of the island’s most recognizable landscapes."
+        },
+        {
+          "name": "Sulphur Springs, Soufrière",
+          "description": "A geothermal area with steaming vents and mud baths, often described as a drive-in volcano."
+        },
+        {
+          "name": "Pigeon Island National Landmark",
+          "description": "A historic site with fort ruins, trails and beaches on the north coast."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95c7",
@@ -4185,7 +5305,21 @@
         "2023": 2602,
         "2024": 2831,
         "2025": 2932
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Dzanga-Sangha Protected Areas",
+          "description": "A rainforest conservation area known for forest elephants, lowland gorillas and guided wildlife observation."
+        },
+        {
+          "name": "Boali Falls",
+          "description": "Waterfalls on the Mbali River northwest of Bangui. Check current travel advice before visiting."
+        },
+        {
+          "name": "Manovo-Gounda St Floris National Park",
+          "description": "A UNESCO-listed savanna park with diverse wildlife. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95c8",
@@ -4241,7 +5375,21 @@
         "2023": 11854,
         "2024": 13544,
         "2025": 14836
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Pamir Highway",
+          "description": "A high-altitude route through the Pamir Mountains, offering remote valleys, mountain lakes and spectacular scenery."
+        },
+        {
+          "name": "Iskanderkul",
+          "description": "A turquoise mountain lake in the Fann Mountains with a nearby waterfall."
+        },
+        {
+          "name": "Hisor Fortress",
+          "description": "A restored historic fortress and gateway west of Dushanbe."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95c9",
@@ -4294,7 +5442,21 @@
         "2023": 551554,
         "2024": 577216,
         "2025": 598840
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Cliffs of Moher",
+          "description": "Towering sea cliffs on the Atlantic coast with dramatic views, walking paths and visitor facilities."
+        },
+        {
+          "name": "Trinity College Library and Book of Kells",
+          "description": "A historic Dublin library that displays a celebrated illuminated manuscript."
+        },
+        {
+          "name": "Ring of Kerry",
+          "description": "A scenic circular route through mountains, coastline and villages in the southwest."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95ca",
@@ -4331,6 +5493,20 @@
       "population": 264596,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Isle of Pines",
+          "description": "A tropical island famed for clear lagoons, white-sand beaches and distinctive columnar pines."
+        },
+        {
+          "name": "Lagoons of New Caledonia",
+          "description": "UNESCO-listed lagoons and reefs with rich marine life."
+        },
+        {
+          "name": "Jean-Marie Tjibaou Cultural Centre",
+          "description": "A Nouméa centre dedicated to Kanak culture, designed by architect Renzo Piano."
+        }
       ]
     },
     {
@@ -4380,7 +5556,21 @@
         "2023": 19412,
         "2024": 19101,
         "2025": 17401
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Old City of Sana’a",
+          "description": "A historic city known for its distinctive tower houses and traditional architecture; travel is currently unsafe in many areas, so follow government advisories."
+        },
+        {
+          "name": "Socotra",
+          "description": "A UNESCO-listed island known for dragon’s blood trees and unique wildlife. Check current travel advice before visiting."
+        },
+        {
+          "name": "Shibam",
+          "description": "A UNESCO-listed walled city of tall mud-brick tower houses. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95cc",
@@ -4426,6 +5616,20 @@
       "population": 54885,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Múlafossur Waterfall",
+          "description": "A dramatic waterfall drops from a green cliff into the ocean beside the village of Gásadalur."
+        },
+        {
+          "name": "Sørvágsvatn",
+          "description": "A clifftop lake that appears to hang above the ocean when seen from certain viewpoints."
+        },
+        {
+          "name": "Tinganes, Tórshavn",
+          "description": "The capital’s old quarter, with turf-roofed red wooden buildings."
+        }
       ]
     },
     {
@@ -4467,6 +5671,20 @@
       "population": 9748007,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Old Havana",
+          "description": "A UNESCO-listed historic district filled with colonial plazas, colorful streets and important cultural landmarks."
+        },
+        {
+          "name": "Viñales Valley",
+          "description": "A UNESCO-listed landscape of limestone hills and traditional tobacco farms."
+        },
+        {
+          "name": "Trinidad",
+          "description": "A well-preserved colonial town with cobbled streets and pastel houses."
+        }
       ]
     },
     {
@@ -4520,7 +5738,21 @@
         "2023": 72428,
         "2024": 74316,
         "2025": 78870
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Icherisheher, Baku",
+          "description": "Baku’s walled Old City contains historic lanes, the Maiden Tower and the Palace of the Shirvanshahs."
+        },
+        {
+          "name": "Gobustan Rock Art",
+          "description": "A UNESCO-listed landscape with thousands of prehistoric rock engravings."
+        },
+        {
+          "name": "Sheki Khan’s Palace",
+          "description": "An 18th-century palace known for its painted interiors and stained-glass windows."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95cf",
@@ -4566,7 +5798,21 @@
         "2023": 1661,
         "2024": 1777,
         "2025": 1898
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Marovo Lagoon",
+          "description": "A vast tropical lagoon with coral reefs, forested islands and opportunities for diving and community-based tourism."
+        },
+        {
+          "name": "East Rennell",
+          "description": "A UNESCO-listed area of forest and a large lake on a raised coral atoll."
+        },
+        {
+          "name": "Bonegi Beach",
+          "description": "A Guadalcanal beach where Second World War wrecks lie close to shore."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95d0",
@@ -4617,7 +5863,21 @@
         "2023": 19315,
         "2024": 20069,
         "2025": 21411
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Dunn’s River Falls",
+          "description": "A famous stepped waterfall near Ocho Rios where visitors can climb the cascades with a guide."
+        },
+        {
+          "name": "Blue Mountains",
+          "description": "A misty mountain range known for coffee farms and hiking to Blue Mountain Peak."
+        },
+        {
+          "name": "Seven Mile Beach, Negril",
+          "description": "A long sandy beach with calm water and sunset views."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95d1",
@@ -4672,7 +5932,21 @@
         "2023": 144438,
         "2024": 155350,
         "2025": 165835
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Jemaa el-Fnaa, Marrakesh",
+          "description": "A lively historic square known for food stalls, performers, markets and access to the medina."
+        },
+        {
+          "name": "Chefchaouen",
+          "description": "A Rif Mountains town known for its blue-painted streets."
+        },
+        {
+          "name": "Aït Benhaddou",
+          "description": "A UNESCO-listed fortified village of earthen buildings near Ouarzazate."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95d2",
@@ -4718,7 +5992,21 @@
         "2023": 25489,
         "2024": 25524,
         "2025": 26467
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Pigeon Point Heritage Park",
+          "description": "A popular Tobago beach with calm turquoise water, white sand and a distinctive thatched jetty."
+        },
+        {
+          "name": "Maracas Beach",
+          "description": "A popular bay on Trinidad’s north coast, backed by forested hills."
+        },
+        {
+          "name": "Caroni Bird Sanctuary",
+          "description": "A mangrove wetland where scarlet ibis gather at sunset."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95d3",
@@ -4755,6 +6043,20 @@
       "population": 320901,
       "continents": [
         "Africa"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Saziley Marine Park",
+          "description": "A protected coastal and marine area with beaches, coral reefs and important sea-turtle habitats."
+        },
+        {
+          "name": "Mount Choungui",
+          "description": "A distinctive peak in the south with a steep hike and wide lagoon views."
+        },
+        {
+          "name": "Mayotte Lagoon",
+          "description": "A large lagoon enclosed by coral reef, known for turtles, dolphins and seasonal whales."
+        }
       ]
     },
     {
@@ -4797,6 +6099,20 @@
       "population": 1681,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Avaiki Cave",
+          "description": "A striking sea cave with a natural pool and limestone formations, visited when sea conditions are safe."
+        },
+        {
+          "name": "Togo Chasm",
+          "description": "A coastal chasm among sharp limestone pinnacles, with a small sandy floor and palms."
+        },
+        {
+          "name": "Limu Pools",
+          "description": "Sheltered rock pools with clear water, popular for snorkeling."
+        }
       ]
     },
     {
@@ -4856,7 +6172,21 @@
         "2023": 3067,
         "2024": 3427,
         "2025": 3611
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Great Blue Hole",
+          "description": "A giant marine sinkhole within the Belize Barrier Reef Reserve System, famous for diving and aerial views."
+        },
+        {
+          "name": "Caracol",
+          "description": "A major Maya archaeological site set in the forest of the Cayo District."
+        },
+        {
+          "name": "Ambergris Caye",
+          "description": "The country’s largest island and a base for diving on the barrier reef."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95d6",
@@ -4919,7 +6249,21 @@
         "2023": 18270351,
         "2024": 18748009,
         "2025": 19231705
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Great Wall of China",
+          "description": "A vast historic fortification crossing mountains and valleys, with restored sections open to visitors."
+        },
+        {
+          "name": "Forbidden City, Beijing",
+          "description": "The former imperial palace, with grand halls, courtyards and museum collections."
+        },
+        {
+          "name": "Terracotta Army, Xi’an",
+          "description": "Thousands of life-size clay soldiers buried near the tomb of China’s first emperor."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95d7",
@@ -4970,7 +6314,21 @@
         "2023": 938,
         "2024": 1068,
         "2025": 1160
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "To Sua Ocean Trench",
+          "description": "A spectacular natural swimming hole surrounded by tropical gardens and reached by a ladder."
+        },
+        {
+          "name": "Lalomanu Beach",
+          "description": "A white-sand beach on Upolu with traditional beach huts and a clear lagoon."
+        },
+        {
+          "name": "Robert Louis Stevenson Museum",
+          "description": "The author’s restored former home near Apia, set in gardens below Mount Vaea."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95d8",
@@ -5007,6 +6365,20 @@
       "population": 39471,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "The Baths, Virgin Gorda",
+          "description": "A beach landscape of enormous granite boulders, hidden pools and narrow seaside passages."
+        },
+        {
+          "name": "White Bay, Jost Van Dyke",
+          "description": "A white-sand beach popular with sailors and day visitors."
+        },
+        {
+          "name": "RMS Rhone Marine Park",
+          "description": "A protected area around the wreck of a 19th-century steamship, popular with divers."
+        }
       ]
     },
     {
@@ -5066,7 +6438,21 @@
         "2023": 36998,
         "2024": 28270,
         "2025": 31506
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Meroë Pyramids",
+          "description": "A field of ancient Nubian pyramids marking the royal cemetery of the Kingdom of Kush; check current travel advice."
+        },
+        {
+          "name": "Jebel Barkal",
+          "description": "A UNESCO-listed sandstone hill with ancient temples and pyramids nearby. Check current travel advice before visiting."
+        },
+        {
+          "name": "Sanganeb Marine National Park",
+          "description": "A Red Sea reef with rich marine life. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95da",
@@ -5108,6 +6494,20 @@
       "population": 2188,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Kingston and Arthur’s Vale Historic Area",
+          "description": "A UNESCO-listed settlement with convict-era ruins, historic buildings and coastal scenery."
+        },
+        {
+          "name": "Emily Bay",
+          "description": "A sheltered lagoon beach suited to swimming and snorkeling."
+        },
+        {
+          "name": "Norfolk Island National Park",
+          "description": "A forested park with native pines, walking tracks and views from Mount Pitt."
+        }
       ]
     },
     {
@@ -5160,7 +6560,21 @@
         "2023": 132947,
         "2024": 140636,
         "2025": 147031
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Spiš Castle",
+          "description": "One of Central Europe’s largest castle complexes, dramatically set on a hill above the surrounding countryside."
+        },
+        {
+          "name": "High Tatras",
+          "description": "The country’s highest mountains, with glacial lakes, hiking and skiing."
+        },
+        {
+          "name": "Bratislava Castle",
+          "description": "A landmark castle above the Danube with views over the capital."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95dc",
@@ -5215,7 +6629,21 @@
         "2023": 4246,
         "2024": 4743,
         "2025": 6745
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Lake Tanganyika",
+          "description": "One of the world’s deepest lakes, offering scenic shores, boat trips and freshwater biodiversity."
+        },
+        {
+          "name": "Rusizi National Park",
+          "description": "A wetland and river delta park near Bujumbura known for hippos and birds."
+        },
+        {
+          "name": "Karera Falls",
+          "description": "A group of waterfalls set in green countryside in the southeast."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95dd",
@@ -5266,7 +6694,21 @@
         "2023": 259,
         "2024": 280,
         "2025": 297
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Bikini Atoll",
+          "description": "A remote lagoon known for its history and underwater wrecks; visits require specialist arrangements and strict safety guidance."
+        },
+        {
+          "name": "Arno Atoll",
+          "description": "An atoll near Majuro known for quiet beaches and fishing."
+        },
+        {
+          "name": "Alele Museum, Majuro",
+          "description": "A museum that preserves Marshallese culture, including traditional navigation charts."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95de",
@@ -5321,7 +6763,21 @@
         "2023": 512509,
         "2024": 521269,
         "2025": 534301
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Schönbrunn Palace",
+          "description": "A former imperial summer residence in Vienna, known for ornate rooms, gardens and historic architecture."
+        },
+        {
+          "name": "Hallstatt",
+          "description": "A lakeside village in the Alps with a long history of salt mining."
+        },
+        {
+          "name": "Hohensalzburg Fortress",
+          "description": "A large medieval fortress overlooking the old town of Salzburg."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95df",
@@ -5374,7 +6830,21 @@
         "2023": 20954,
         "2024": 21944,
         "2025": 23771
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Bazaruto Archipelago",
+          "description": "A chain of tropical islands with dunes, coral reefs, clear water and rich marine life."
+        },
+        {
+          "name": "Island of Mozambique",
+          "description": "A UNESCO-listed island town with colonial and Swahili heritage."
+        },
+        {
+          "name": "Gorongosa National Park",
+          "description": "A restored wildlife park with savanna, wetlands and guided safaris."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e0",
@@ -5420,7 +6890,21 @@
         "2023": 1071,
         "2024": 1162,
         "2025": 1242
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Tobago Cays",
+          "description": "A cluster of small islands surrounded by turquoise water and coral reefs, ideal for sailing and snorkeling."
+        },
+        {
+          "name": "La Soufrière",
+          "description": "An active volcano on Saint Vincent with a hiking trail to the crater when conditions allow."
+        },
+        {
+          "name": "Bequia",
+          "description": "A small Grenadine island known for its harbour, beaches and boatbuilding."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e1",
@@ -5478,7 +6962,21 @@
         "2023": 30729,
         "2024": 31654,
         "2025": 32835
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Kokoda Track",
+          "description": "A challenging historic trail through rainforest and mountain terrain, usually undertaken with experienced local guides."
+        },
+        {
+          "name": "Kuk Early Agricultural Site",
+          "description": "A UNESCO-listed highland site with evidence of very early farming."
+        },
+        {
+          "name": "Sepik River",
+          "description": "A major river region known for its villages, spirit houses and wood carving."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e2",
@@ -5534,7 +7032,21 @@
         "2023": 1130062,
         "2024": 1322405,
         "2025": 1437406
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Cappadocia",
+          "description": "A distinctive landscape of fairy chimneys, cave dwellings and underground cities, often explored by foot or balloon."
+        },
+        {
+          "name": "Hagia Sophia, Istanbul",
+          "description": "A monumental domed building that has served as a church, mosque and museum, and is now a mosque."
+        },
+        {
+          "name": "Ephesus",
+          "description": "The extensive ruins of an ancient Greek and Roman city, including the Library of Celsus."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e3",
@@ -5590,7 +7102,21 @@
         "2023": 10470,
         "2024": 11151,
         "2025": 11274
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Prizren Old Town",
+          "description": "A historic riverside town with Ottoman-era architecture, stone bridges and a hilltop fortress."
+        },
+        {
+          "name": "Visoki Dečani Monastery",
+          "description": "A UNESCO-listed medieval Serbian Orthodox monastery known for its frescoes."
+        },
+        {
+          "name": "Rugova Canyon",
+          "description": "A deep mountain canyon near Peja popular for hiking and climbing."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e4",
@@ -5636,7 +7162,21 @@
         "2023": 1325,
         "2024": 1392,
         "2025": 1464
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Grand Anse Beach",
+          "description": "A long crescent of soft sand and calm Caribbean water close to restaurants and local services."
+        },
+        {
+          "name": "Underwater Sculpture Park, Molinere Bay",
+          "description": "A collection of submerged sculptures that can be seen by snorkeling or diving."
+        },
+        {
+          "name": "Grand Etang National Park",
+          "description": "A rainforest reserve with a crater lake and hiking trails."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e5",
@@ -5690,7 +7230,21 @@
         "2023": 43304,
         "2024": 47328,
         "2025": 49799
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Angkor Wat",
+          "description": "A monumental temple complex and one of Southeast Asia’s most important archaeological sites."
+        },
+        {
+          "name": "Bayon Temple",
+          "description": "A temple in Angkor Thom known for its many large carved stone faces."
+        },
+        {
+          "name": "Royal Palace, Phnom Penh",
+          "description": "The royal residence complex, which includes the Silver Pagoda."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e6",
@@ -5738,7 +7292,21 @@
         "2023": 289781,
         "2024": 308590,
         "2025": 321440
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Belém Tower",
+          "description": "A landmark in Lisbon built during Portugal’s Age of Discoveries, overlooking the Tagus River."
+        },
+        {
+          "name": "Pena Palace, Sintra",
+          "description": "A colourful Romanticist palace on a forested hilltop."
+        },
+        {
+          "name": "Ribeira, Porto",
+          "description": "A historic riverside district of colourful houses beside the Douro."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e7",
@@ -5786,7 +7354,21 @@
         "2023": 3371118,
         "2024": 3644636,
         "2025": 3839180
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Tower of London",
+          "description": "A historic fortress on the River Thames, known for royal history, the Crown Jewels and medieval architecture."
+        },
+        {
+          "name": "Stonehenge",
+          "description": "A prehistoric stone circle on Salisbury Plain in England."
+        },
+        {
+          "name": "Edinburgh Castle",
+          "description": "A historic fortress overlooking the Scottish capital."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e8",
@@ -5837,7 +7419,21 @@
         "2023": 363816,
         "2024": 187640,
         "2025": 188271
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Olumo Rock",
+          "description": "A dramatic granite outcrop in Abeokuta with historic caves, viewpoints and cultural significance."
+        },
+        {
+          "name": "Zuma Rock",
+          "description": "A massive rock monolith near Abuja that is a well-known national landmark."
+        },
+        {
+          "name": "Osun-Osogbo Sacred Grove",
+          "description": "A UNESCO-listed forest with shrines and sculptures dedicated to the goddess Osun."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95e9",
@@ -5874,6 +7470,20 @@
       "population": 16010,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Shoal Bay East",
+          "description": "A renowned white-sand beach with clear water, coral reefs and a relaxed island atmosphere."
+        },
+        {
+          "name": "Rendezvous Bay",
+          "description": "A long curving beach on the south coast with views toward Saint Martin."
+        },
+        {
+          "name": "Sandy Ground",
+          "description": "A lively bay with beach bars, a pier and a historic salt pond."
+        }
       ]
     },
     {
@@ -5921,6 +7531,20 @@
       "population": 47329,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "The Grotto, Saipan",
+          "description": "A limestone cavern filled with seawater and connected to the ocean, popular with experienced divers."
+        },
+        {
+          "name": "Managaha Island",
+          "description": "A small island in Saipan’s lagoon popular for beaches and snorkeling."
+        },
+        {
+          "name": "House of Taga, Tinian",
+          "description": "The remains of a large prehistoric latte stone structure."
+        }
       ]
     },
     {
@@ -5978,7 +7602,21 @@
         "2023": 512185,
         "2024": 540381,
         "2025": 583361
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Masada",
+          "description": "An ancient fortress on a plateau above the Dead Sea, known for archaeological remains and sweeping desert views."
+        },
+        {
+          "name": "Old City of Jerusalem",
+          "description": "A walled historic city with sites sacred to Judaism, Christianity and Islam."
+        },
+        {
+          "name": "Bahá’í Gardens, Haifa",
+          "description": "Terraced gardens on Mount Carmel surrounding the golden-domed Shrine of the Báb."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95ec",
@@ -6018,6 +7656,20 @@
       "population": 292354,
       "continents": [
         "South America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Guiana Space Centre",
+          "description": "A major spaceport near Kourou with visitor experiences that explain satellite launches and space exploration."
+        },
+        {
+          "name": "Salvation’s Islands (Îles du Salut)",
+          "description": "A group of islands known for the remains of a former penal colony."
+        },
+        {
+          "name": "Kaw-Roura Marshland Nature Reserve",
+          "description": "A large wetland known for caimans and birdlife."
+        }
       ]
     },
     {
@@ -6071,7 +7723,21 @@
         "2022": 24748,
         "2023": 23607,
         "2024": 28280
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Baalbek",
+          "description": "A monumental Roman temple complex featuring some of the largest surviving ancient stone structures."
+        },
+        {
+          "name": "Byblos",
+          "description": "One of the world’s oldest continuously inhabited cities, with ruins and an old harbour."
+        },
+        {
+          "name": "Jeita Grotto",
+          "description": "A system of limestone caves with large chambers and an underground river."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95ee",
@@ -6117,7 +7783,21 @@
         "2023": 4213167,
         "2024": 4026211,
         "2025": 4186431
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Mount Fuji",
+          "description": "Japan’s iconic volcanic peak, admired from surrounding lakes and climbed during the official season."
+        },
+        {
+          "name": "Fushimi Inari Taisha, Kyoto",
+          "description": "A Shinto shrine known for paths lined with thousands of red torii gates."
+        },
+        {
+          "name": "Hiroshima Peace Memorial",
+          "description": "The preserved ruins of a building that survived the 1945 atomic bombing."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95ef",
@@ -6165,7 +7845,21 @@
         "2023": 2345,
         "2024": 2558,
         "2025": 2771
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Kunta Kinteh Island",
+          "description": "A historic island in the Gambia River associated with the Atlantic slave trade and a UNESCO World Heritage site."
+        },
+        {
+          "name": "Abuko Nature Reserve",
+          "description": "A small forest reserve near the coast with monkeys, crocodiles and many birds."
+        },
+        {
+          "name": "Wassu Stone Circles",
+          "description": "Part of the UNESCO-listed Senegambian group of ancient megalithic circles."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95f0",
@@ -6204,6 +7898,20 @@
       "population": 31496,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Orient Bay",
+          "description": "A popular beach area known for pale sand, restaurants and water activities."
+        },
+        {
+          "name": "Fort Louis, Marigot",
+          "description": "The remains of an 18th-century fort with views over the bay."
+        },
+        {
+          "name": "Pinel Island",
+          "description": "A small islet with beaches and snorkeling, reached by a short boat ride."
+        }
       ]
     },
     {
@@ -6258,7 +7966,21 @@
         "2023": 2005,
         "2024": 2184,
         "2025": 2274
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Bijagós Archipelago",
+          "description": "A biodiverse group of islands with mangroves, beaches and important nesting areas for sea turtles."
+        },
+        {
+          "name": "Orango National Park",
+          "description": "An island park in the Bijagós known for its saltwater hippos."
+        },
+        {
+          "name": "Cacheu Fort",
+          "description": "A small historic Portuguese fort in a former slave-trading port."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95f2",
@@ -6310,7 +8032,21 @@
         "2023": 14978,
         "2024": 15879,
         "2025": 16322
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Kuang Si Falls",
+          "description": "A series of turquoise cascades and pools set in tropical forest near Luang Prabang."
+        },
+        {
+          "name": "Luang Prabang",
+          "description": "A UNESCO-listed town of temples and traditional houses beside the Mekong."
+        },
+        {
+          "name": "Plain of Jars",
+          "description": "A UNESCO-listed landscape scattered with large ancient stone jars."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95f3",
@@ -6362,7 +8098,21 @@
         "2023": 15772,
         "2024": 16679,
         "2025": 17885
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Lake Ohrid",
+          "description": "A clear ancient lake bordered by historic churches, monasteries and the picturesque town of Ohrid."
+        },
+        {
+          "name": "Matka Canyon",
+          "description": "A canyon near Skopje with boat trips, caves and medieval monasteries."
+        },
+        {
+          "name": "Skopje Old Bazaar",
+          "description": "A historic market district with Ottoman-era mosques, inns and workshops."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95f4",
@@ -6410,7 +8160,21 @@
         "2023": 213003,
         "2024": 221452,
         "2025": 222776
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Museum of Islamic Art",
+          "description": "A landmark Doha museum displaying Islamic art and artifacts in a striking waterfront building."
+        },
+        {
+          "name": "Souq Waqif",
+          "description": "A traditional-style market in Doha with shops, cafés and spices."
+        },
+        {
+          "name": "Al Zubarah",
+          "description": "A UNESCO-listed archaeological site of a former pearling and trading town."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95f5",
@@ -6465,7 +8229,21 @@
         "2023": 27578,
         "2024": 26326,
         "2025": 28910
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Victoria Falls",
+          "description": "A vast waterfall on the Zambezi River, known locally as Mosi-oa-Tunya, with spectacular viewpoints."
+        },
+        {
+          "name": "South Luangwa National Park",
+          "description": "A wildlife park known for walking safaris, leopards and river scenery."
+        },
+        {
+          "name": "Lower Zambezi National Park",
+          "description": "A riverside park offering canoe safaris and sightings of elephants and hippos."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95f6",
@@ -6511,7 +8289,21 @@
         "2023": 6721,
         "2024": 7167,
         "2025": 7552
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Bathsheba",
+          "description": "A scenic Atlantic coast village known for rugged rock formations, surf and dramatic shoreline views."
+        },
+        {
+          "name": "Harrison’s Cave",
+          "description": "A limestone cave system with streams and formations, explored by tram."
+        },
+        {
+          "name": "Historic Bridgetown and its Garrison",
+          "description": "A UNESCO-listed area of colonial-era streets and military buildings."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95f7",
@@ -6555,6 +8347,20 @@
       "population": 882,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "St. Peter’s Basilica",
+          "description": "A major Renaissance and Baroque church featuring remarkable architecture, art and the vast St. Peter’s Square."
+        },
+        {
+          "name": "Sistine Chapel",
+          "description": "A chapel known for Michelangelo’s ceiling frescoes and The Last Judgment."
+        },
+        {
+          "name": "Vatican Museums",
+          "description": "An extensive group of museums with classical sculpture and Renaissance art."
+        }
       ]
     },
     {
@@ -6609,7 +8415,21 @@
         "2023": 2305271,
         "2024": 2372059,
         "2025": 2422855
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Colosseum",
+          "description": "An iconic ancient Roman amphitheater that reveals the scale and engineering of imperial Rome."
+        },
+        {
+          "name": "Venice and its Lagoon",
+          "description": "A UNESCO-listed city built on islands and linked by canals and bridges."
+        },
+        {
+          "name": "Pompeii",
+          "description": "The remains of a Roman city buried by the eruption of Mount Vesuvius in AD 79."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95f9",
@@ -6665,7 +8485,21 @@
         "2023": 1335,
         "2024": 1456,
         "2025": 1548
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Mount Karthala",
+          "description": "An active volcano on Grande Comore with a vast crater and challenging guided hiking routes."
+        },
+        {
+          "name": "Mohéli National Park",
+          "description": "A protected area known for nesting sea turtles, coral reefs and forest."
+        },
+        {
+          "name": "Old Medina of Moroni",
+          "description": "A historic quarter of narrow lanes around the seafront Friday mosque."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95fa",
@@ -6716,7 +8550,21 @@
         "2023": 23388,
         "2024": 27259,
         "2025": 28372
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Berat Historic Centre",
+          "description": "A UNESCO-listed town known for white Ottoman-era houses climbing the hillside beneath its castle."
+        },
+        {
+          "name": "Butrint National Park",
+          "description": "A UNESCO-listed site with Greek, Roman and Venetian remains in a wetland setting."
+        },
+        {
+          "name": "Gjirokastër",
+          "description": "A UNESCO-listed hillside town of stone houses beneath a large castle."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95fb",
@@ -6755,6 +8603,20 @@
       "population": 38000,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Rock of Gibraltar",
+          "description": "A dramatic limestone promontory with panoramic views, caves and the famous Barbary macaques."
+        },
+        {
+          "name": "St. Michael’s Cave",
+          "description": "A limestone cave with impressive formations, also used as a concert venue."
+        },
+        {
+          "name": "Europa Point",
+          "description": "The southern tip of Gibraltar, with a lighthouse and views toward Africa."
+        }
       ]
     },
     {
@@ -6804,7 +8666,21 @@
         "2023": 20315,
         "2024": 23586,
         "2025": 25804
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Gobi Desert",
+          "description": "A vast region of dunes, dramatic cliffs and fossil sites, offering camel journeys and nomadic cultural experiences."
+        },
+        {
+          "name": "Khövsgöl Lake",
+          "description": "A deep, clear freshwater lake near the Russian border, surrounded by mountains and forest."
+        },
+        {
+          "name": "Erdene Zuu Monastery, Kharkhorin",
+          "description": "A historic Buddhist monastery beside the site of the Mongol Empire’s former capital, Karakorum."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95fd",
@@ -6855,7 +8731,21 @@
         "2023": 512,
         "2024": 539,
         "2025": 568
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Mapu’a ‘a Vaea Blowholes",
+          "description": "Coastal rock formations send sea water high into the air, creating an impressive natural spectacle."
+        },
+        {
+          "name": "Vavaʻu Islands",
+          "description": "An island group known for sailing and seasonal humpback whale encounters."
+        },
+        {
+          "name": "Haʻamonga ʻa Maui",
+          "description": "A large ancient coral-stone trilithon on Tongatapu."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95fe",
@@ -6906,7 +8796,21 @@
         "2023": 15870,
         "2024": 17420,
         "2025": 18708
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Avenue of the Baobabs",
+          "description": "A striking dirt road lined with ancient baobab trees, especially beautiful around sunrise and sunset."
+        },
+        {
+          "name": "Tsingy de Bemaraha",
+          "description": "A UNESCO-listed landscape of sharp limestone pinnacles and canyons."
+        },
+        {
+          "name": "Andasibe-Mantadia National Park",
+          "description": "A rainforest park known for the calls of the indri, the largest living lemur."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca95ff",
@@ -6943,6 +8847,20 @@
       "population": 5819,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Saint-Pierre Waterfront",
+          "description": "A colorful harbor district with French-influenced architecture, cafés and maritime history."
+        },
+        {
+          "name": "Île aux Marins",
+          "description": "A former fishing island with preserved houses, a church and a museum."
+        },
+        {
+          "name": "Miquelon-Langlade Isthmus",
+          "description": "A long sandy strip with dunes, a lagoon, seals and seabirds."
+        }
       ]
     },
     {
@@ -6984,6 +8902,20 @@
       "population": 5651,
       "continents": [
         "Africa"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Diana’s Peak National Park",
+          "description": "A protected highland area on Saint Helena with endemic plants, cloud forest and scenic walking trails."
+        },
+        {
+          "name": "Longwood House",
+          "description": "The house on Saint Helena where Napoleon spent his final years in exile."
+        },
+        {
+          "name": "Jacob’s Ladder, Jamestown",
+          "description": "A steep staircase of 699 steps climbing from the town to Ladder Hill."
+        }
       ]
     },
     {
@@ -7023,6 +8955,20 @@
       "population": 38423,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Prince’s Palace of Monaco",
+          "description": "The historic residence of Monaco’s ruling family, with ceremonial spaces and views over the harbor."
+        },
+        {
+          "name": "Monte Carlo Casino",
+          "description": "A Belle Époque casino building and one of the principality’s best-known landmarks."
+        },
+        {
+          "name": "Oceanographic Museum",
+          "description": "A cliffside marine science museum with aquariums and historic collections."
+        }
       ]
     },
     {
@@ -7080,7 +9026,21 @@
         "2023": 2191137,
         "2024": 2171337,
         "2025": 2125958
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Christ the Redeemer",
+          "description": "The famous statue atop Corcovado Mountain overlooks Rio de Janeiro and its dramatic coastline."
+        },
+        {
+          "name": "Iguaçu National Park",
+          "description": "A UNESCO-listed park protecting the Brazilian side of the Iguaçu Falls."
+        },
+        {
+          "name": "Lençóis Maranhenses National Park",
+          "description": "A landscape of white dunes with seasonal freshwater lagoons."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9603",
@@ -7126,7 +9086,21 @@
         "2023": 1742461,
         "2024": 1796805,
         "2025": 1771681
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Great Barrier Reef",
+          "description": "The world’s largest coral reef system, known for marine biodiversity, snorkeling and diving."
+        },
+        {
+          "name": "Sydney Opera House",
+          "description": "A UNESCO-listed performing arts centre with distinctive shell-shaped roofs."
+        },
+        {
+          "name": "Uluṟu-Kata Tjuṯa National Park",
+          "description": "A desert park with the sandstone monolith Uluṟu, sacred to the Aṉangu people."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9604",
@@ -7176,7 +9150,21 @@
         "2023": 16919,
         "2024": 24659,
         "2025": 25822
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Kaieteur Falls",
+          "description": "A powerful single-drop waterfall in a remote rainforest setting, surrounded by exceptional biodiversity."
+        },
+        {
+          "name": "Iwokrama Forest",
+          "description": "A protected rainforest with a canopy walkway and rich wildlife."
+        },
+        {
+          "name": "St. George’s Cathedral, Georgetown",
+          "description": "A tall wooden Anglican cathedral in the centre of the capital."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9605",
@@ -7227,7 +9215,21 @@
         "2023": 69168,
         "2024": 72463,
         "2025": 75224
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Lake Bled",
+          "description": "A picturesque alpine lake with an island church, castle views and mountain scenery."
+        },
+        {
+          "name": "Postojna Cave",
+          "description": "A large karst cave system visited partly by underground train."
+        },
+        {
+          "name": "Triglav National Park",
+          "description": "An Alpine park around the country’s highest peak, with lakes, valleys and trails."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9606",
@@ -7275,7 +9277,21 @@
         "2023": 2003,
         "2024": 2063,
         "2025": 2047
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Guaita Tower",
+          "description": "A medieval fortress tower on Mount Titano with panoramic views across San Marino and the surrounding countryside."
+        },
+        {
+          "name": "Palazzo Pubblico",
+          "description": "The government building on the main square, known for its changing of the guard."
+        },
+        {
+          "name": "Cesta Tower",
+          "description": "The second of the three towers on Mount Titano, with a museum of historic weapons."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9607",
@@ -7322,6 +9338,20 @@
       "population": 2608,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Atafu Atoll",
+          "description": "A remote coral atoll with traditional villages, lagoon scenery and a quiet island environment; travel access is limited."
+        },
+        {
+          "name": "Fakaofo Atoll",
+          "description": "A coral atoll with a compact village and a traditional meeting house."
+        },
+        {
+          "name": "Nukunonu Atoll",
+          "description": "The largest of Tokelau’s atolls by land area, with a broad lagoon."
+        }
       ]
     },
     {
@@ -7379,7 +9409,21 @@
         "2021": 18109,
         "2022": 19166,
         "2023": 17848
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Church of the Nativity, Bethlehem",
+          "description": "A historic church traditionally associated with the birthplace of Jesus and an important pilgrimage site."
+        },
+        {
+          "name": "Hisham’s Palace, Jericho",
+          "description": "The remains of an early Islamic palace known for its fine mosaics."
+        },
+        {
+          "name": "Old City of Hebron",
+          "description": "A UNESCO-listed historic town centred on the Ibrahimi Mosque, also known as the Cave of the Patriarchs."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9609",
@@ -7432,7 +9476,21 @@
         "2023": 2923,
         "2024": 3092,
         "2025": 3422
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Paro Taktsang (Tiger’s Nest)",
+          "description": "A spectacular monastery clinging to a cliff above the Paro Valley, reached by a mountain hike."
+        },
+        {
+          "name": "Punakha Dzong",
+          "description": "A fortress-monastery at the meeting point of two rivers."
+        },
+        {
+          "name": "Dochula Pass",
+          "description": "A mountain pass with 108 memorial chortens and Himalayan views on clear days."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca960a",
@@ -7481,6 +9539,20 @@
       "population": 41349,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Maho Beach",
+          "description": "A famous beach beside the airport runway where visitors can watch aircraft arrivals from a designated public beach."
+        },
+        {
+          "name": "Philipsburg",
+          "description": "The capital, with a beachfront boardwalk and shopping streets."
+        },
+        {
+          "name": "Fort Amsterdam",
+          "description": "The remains of a 17th-century Dutch fort overlooking Great Bay."
+        }
       ]
     },
     {
@@ -7532,7 +9604,21 @@
         "2023": 437055,
         "2024": 461617,
         "2025": 497495
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "El Nido",
+          "description": "A coastal destination known for limestone cliffs, hidden lagoons, white-sand beaches and island-hopping tours."
+        },
+        {
+          "name": "Chocolate Hills, Bohol",
+          "description": "Hundreds of cone-shaped hills that turn brown in the dry season."
+        },
+        {
+          "name": "Banaue Rice Terraces",
+          "description": "Hand-built mountain rice terraces created by the Ifugao people."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca960c",
@@ -7582,7 +9668,21 @@
         "2023": 335627,
         "2024": 330210,
         "2025": 343823
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Torres del Paine National Park",
+          "description": "A Patagonian park with granite peaks, glaciers, lakes and world-renowned trekking routes."
+        },
+        {
+          "name": "Easter Island (Rapa Nui)",
+          "description": "A remote Pacific island known for its monumental moai statues."
+        },
+        {
+          "name": "San Pedro de Atacama",
+          "description": "A desert town used as a base for visiting salt flats, geysers and valleys."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca960d",
@@ -7619,6 +9719,20 @@
       "population": 349925,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Mount Pelée",
+          "description": "A volcanic mountain with hiking trails and views across northern Martinique."
+        },
+        {
+          "name": "Les Salines Beach",
+          "description": "A long, palm-lined beach near Sainte-Anne in the south."
+        },
+        {
+          "name": "Balata Garden",
+          "description": "A botanical garden near Fort-de-France with tropical plants and rope bridges."
+        }
       ]
     },
     {
@@ -7672,7 +9786,21 @@
         "2023": 19603,
         "2024": 26229,
         "2025": 33548
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Citadelle Laferrière",
+          "description": "A monumental mountaintop fortress built after independence, surrounded by dramatic northern mountain scenery."
+        },
+        {
+          "name": "Sans-Souci Palace",
+          "description": "The UNESCO-listed ruins of King Henri Christophe’s royal residence. Check current travel advice before visiting."
+        },
+        {
+          "name": "Bassin Bleu",
+          "description": "A series of blue pools and waterfalls near Jacmel. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca960f",
@@ -7702,6 +9830,20 @@
       "population": 0,
       "continents": [
         "Antarctica"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Heard Island",
+          "description": "A remote, uninhabited subantarctic wilderness dominated by an active volcano; access is extremely restricted."
+        },
+        {
+          "name": "Big Ben and Mawson Peak",
+          "description": "An active, glacier-covered volcano on Heard Island whose summit is Mawson Peak."
+        },
+        {
+          "name": "McDonald Islands",
+          "description": "Small, uninhabited volcanic islands with important seabird and penguin habitat; access is strictly controlled."
+        }
       ]
     },
     {
@@ -7725,6 +9867,20 @@
       "population": 1300,
       "continents": [
         "Antarctica"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Antarctic Peninsula",
+          "description": "A remote polar region visited on regulated expedition cruises, known for icebergs, penguins and dramatic mountain scenery."
+        },
+        {
+          "name": "Ross Ice Shelf",
+          "description": "The world’s largest ice shelf, ending in steep ice cliffs above the Ross Sea."
+        },
+        {
+          "name": "Deception Island",
+          "description": "A volcanic island with a flooded caldera, visited by many expedition ships."
+        }
       ]
     },
     {
@@ -7771,7 +9927,21 @@
         "2023": 684,
         "2024": 796,
         "2025": 864
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Pico Cão Grande",
+          "description": "A dramatic needle-shaped volcanic plug rising above dense rainforest on São Tomé."
+        },
+        {
+          "name": "Obô Natural Park",
+          "description": "A protected rainforest with endemic birds and plants."
+        },
+        {
+          "name": "Banana Beach",
+          "description": "A small golden beach on Príncipe backed by tropical forest."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9612",
@@ -7822,7 +9992,21 @@
         "2023": 45802,
         "2024": 50182,
         "2025": 53354
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Ruins of St. Paul’s",
+          "description": "The surviving stone façade of a historic church, forming one of Macau’s best-known heritage landmarks."
+        },
+        {
+          "name": "Senado Square",
+          "description": "A historic square with wave-patterned paving and pastel colonial buildings."
+        },
+        {
+          "name": "A-Ma Temple",
+          "description": "A centuries-old temple dedicated to the sea goddess Mazu."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9613",
@@ -7878,7 +10062,21 @@
         "2023": 14101,
         "2024": 14953,
         "2025": 15495
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Le Morne Brabant",
+          "description": "A dramatic coastal mountain and UNESCO-listed landscape with hiking routes and sweeping lagoon views."
+        },
+        {
+          "name": "Chamarel Seven Coloured Earth",
+          "description": "A small area of dunes with naturally multicoloured volcanic soil."
+        },
+        {
+          "name": "Black River Gorges National Park",
+          "description": "A forested park with hiking trails, waterfalls and endemic birds."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9614",
@@ -7924,7 +10122,21 @@
         "2023": 46192,
         "2024": 46943,
         "2025": 47829
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Bahrain Fort",
+          "description": "An archaeological site on the coast with remains from the ancient Dilmun civilization."
+        },
+        {
+          "name": "Al Fateh Grand Mosque",
+          "description": "A large mosque in Manama that welcomes visitors on guided tours."
+        },
+        {
+          "name": "Tree of Life",
+          "description": "A solitary old mesquite tree growing in the desert."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9615",
@@ -7974,7 +10186,21 @@
         "2023": 1793799,
         "2024": 1852723,
         "2025": 1692640
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Chichén Itzá",
+          "description": "A major Maya archaeological city featuring the famous pyramid of Kukulcán and other ceremonial structures."
+        },
+        {
+          "name": "Teotihuacan",
+          "description": "An ancient city near Mexico City known for its Pyramids of the Sun and Moon."
+        },
+        {
+          "name": "Tulum",
+          "description": "A Maya archaeological site on a cliff above the Caribbean Sea."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9616",
@@ -8011,6 +10237,20 @@
       "population": 35,
       "continents": [
         "Oceania"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Bounty Bay",
+          "description": "A historic landing area associated with the HMS Bounty mutineers; the remote island has very limited visitor access."
+        },
+        {
+          "name": "Henderson Island",
+          "description": "A UNESCO-listed raised coral atoll with endemic birds and little human disturbance."
+        },
+        {
+          "name": "Christian’s Cave",
+          "description": "A hillside cave on Pitcairn associated with the Bounty mutineer Fletcher Christian."
+        }
       ]
     },
     {
@@ -8068,7 +10308,21 @@
         "2023": 645511,
         "2024": 632145,
         "2025": 683533
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Iguazú Falls",
+          "description": "A spectacular system of waterfalls on the border with Brazil, surrounded by subtropical rainforest."
+        },
+        {
+          "name": "Perito Moreno Glacier",
+          "description": "A vast Patagonian glacier known for ice falling into Lago Argentino."
+        },
+        {
+          "name": "La Boca, Buenos Aires",
+          "description": "A colourful neighbourhood known for Caminito street and its football heritage."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9618",
@@ -8117,7 +10371,21 @@
         "2023": 40907,
         "2024": 43419,
         "2025": 46080
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Everest Base Camp region",
+          "description": "A celebrated Himalayan trekking area with mountain villages, glaciers and views of the world’s highest peak."
+        },
+        {
+          "name": "Kathmandu Durbar Square",
+          "description": "A historic palace square with temples and traditional Newar architecture."
+        },
+        {
+          "name": "Chitwan National Park",
+          "description": "A lowland park known for one-horned rhinoceroses and guided wildlife tours."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9619",
@@ -8166,7 +10434,21 @@
         "2023": 585490,
         "2024": 610118,
         "2025": 620297
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Gamla Stan, Stockholm",
+          "description": "The capital’s historic old town features cobbled lanes, colorful buildings and the Royal Palace."
+        },
+        {
+          "name": "Vasa Museum, Stockholm",
+          "description": "A museum displaying a remarkably preserved 17th-century warship."
+        },
+        {
+          "name": "Abisko National Park",
+          "description": "An Arctic park known for hiking and viewing the northern lights."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca961a",
@@ -8215,7 +10497,21 @@
         "2023": 6397,
         "2024": 7653,
         "2025": 8386
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Tiwai Island Wildlife Sanctuary",
+          "description": "A forested island reserve known for primates, birds and guided river-based nature tours."
+        },
+        {
+          "name": "Bunce Island",
+          "description": "An island with the ruins of a fort used in the Atlantic slave trade."
+        },
+        {
+          "name": "River Number 2 Beach",
+          "description": "A white-sand beach near Freetown backed by green hills."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca961b",
@@ -8273,7 +10569,21 @@
         "2023": 4858,
         "2024": 5199,
         "2025": 5483
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Mlilwane Wildlife Sanctuary",
+          "description": "A scenic conservation area where visitors can hike, cycle and observe wildlife in a peaceful setting."
+        },
+        {
+          "name": "Hlane Royal National Park",
+          "description": "The country’s largest protected area, with lions, elephants and rhinos."
+        },
+        {
+          "name": "Sibebe Rock",
+          "description": "A huge granite dome near Mbabane that is popular with hikers."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca961c",
@@ -8328,7 +10638,21 @@
         "2023": 1620558,
         "2024": 1722227,
         "2025": 1799511
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Sagrada Família",
+          "description": "Antoni Gaudí’s extraordinary basilica in Barcelona, famous for its intricate façades and expressive architecture."
+        },
+        {
+          "name": "Alhambra, Granada",
+          "description": "A Moorish palace and fortress complex with ornate halls and gardens."
+        },
+        {
+          "name": "Great Mosque-Cathedral of Córdoba",
+          "description": "A historic monument known for its forest of columns and striped arches."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca961d",
@@ -8380,7 +10704,21 @@
         "2023": 366292,
         "2024": 418542,
         "2025": 427766
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Cartagena’s Walled City",
+          "description": "A colorful colonial district with plazas, balconies and historic fortifications beside the Caribbean Sea."
+        },
+        {
+          "name": "Tayrona National Park",
+          "description": "A Caribbean coastal park with beaches, forest and archaeological remains."
+        },
+        {
+          "name": "Salt Cathedral of Zipaquirá",
+          "description": "An underground church built within the tunnels of a salt mine."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca961e",
@@ -8417,6 +10755,20 @@
       "population": 50828,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Grace Bay Beach",
+          "description": "A celebrated beach with soft white sand, clear turquoise water and a protected reef nearby."
+        },
+        {
+          "name": "Chalk Sound National Park",
+          "description": "A shallow turquoise lagoon dotted with small rocky islets."
+        },
+        {
+          "name": "Grand Turk Lighthouse",
+          "description": "A 19th-century lighthouse on the northern tip of Grand Turk."
+        }
       ]
     },
     {
@@ -8472,7 +10824,21 @@
         "2023": 3917,
         "2024": 4257,
         "2025": 4587
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Lake Assal",
+          "description": "A striking salt lake in a volcanic depression, known for its intensely blue water and white salt shores."
+        },
+        {
+          "name": "Lake Abbe",
+          "description": "A salt lake landscape with steaming limestone chimneys."
+        },
+        {
+          "name": "Moucha Island",
+          "description": "A small coral island in the Gulf of Tadjoura popular for snorkeling and diving."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9620",
@@ -8523,7 +10889,21 @@
         "2023": 152,
         "2024": 161,
         "2025": 169
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Anibare Bay",
+          "description": "A scenic coastline with a broad beach, turquoise water and dramatic limestone formations."
+        },
+        {
+          "name": "Buada Lagoon",
+          "description": "A small inland lagoon surrounded by palms and other vegetation."
+        },
+        {
+          "name": "Command Ridge",
+          "description": "The island’s highest point, with rusting Second World War Japanese guns."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9621",
@@ -8572,7 +10952,21 @@
         "2023": 34016,
         "2024": 35337,
         "2025": 36749
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Santa Ana Volcano",
+          "description": "A popular hiking destination with a turquoise crater lake and broad views over the surrounding landscape."
+        },
+        {
+          "name": "Joya de Cerén",
+          "description": "A UNESCO-listed Maya farming village preserved under volcanic ash."
+        },
+        {
+          "name": "El Tunco Beach",
+          "description": "A black-sand surf beach known for its large offshore rock."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9622",
@@ -8609,6 +11003,20 @@
       "population": 30654,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Kastelholm Castle",
+          "description": "A medieval castle set among islands and coastal countryside, offering insight into Åland’s history."
+        },
+        {
+          "name": "Bomarsund Fortress",
+          "description": "The ruins of a 19th-century Russian fortress destroyed during the Crimean War."
+        },
+        {
+          "name": "Åland Maritime Museum, Mariehamn",
+          "description": "A seafaring museum beside the historic sailing ship Pommern."
+        }
       ]
     },
     {
@@ -8646,6 +11054,20 @@
       "population": 378561,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "La Soufrière",
+          "description": "An active volcano on Basse-Terre with rainforest trails and panoramic views on clear days."
+        },
+        {
+          "name": "Carbet Falls",
+          "description": "A series of waterfalls on the rainforest slopes of La Soufrière."
+        },
+        {
+          "name": "Pointe des Châteaux",
+          "description": "A rocky headland at the eastern tip of Grande-Terre with ocean views."
+        }
       ]
     },
     {
@@ -8696,7 +11118,21 @@
         "2023": 34229,
         "2024": 36965,
         "2025": 38172
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Copán Ruins",
+          "description": "A major Maya archaeological site known for carved stelae, hieroglyphic stairways and elaborate sculpture."
+        },
+        {
+          "name": "Roatán",
+          "description": "A Caribbean island known for beaches and diving on the Mesoamerican Reef."
+        },
+        {
+          "name": "Pico Bonito National Park",
+          "description": "A mountainous rainforest park with rivers, waterfalls and rich birdlife."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9625",
@@ -8753,7 +11189,21 @@
         "2023": 108747,
         "2024": 120899,
         "2025": 131673
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Maasai Mara National Reserve",
+          "description": "A celebrated savanna reserve known for big cats, elephants and seasonal wildebeest migration."
+        },
+        {
+          "name": "Amboseli National Park",
+          "description": "A park known for elephant herds and views of Mount Kilimanjaro."
+        },
+        {
+          "name": "Lamu Old Town",
+          "description": "A UNESCO-listed Swahili town of narrow lanes and carved wooden doors."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9626",
@@ -8804,7 +11254,21 @@
         "2023": 22217,
         "2024": 24315,
         "2025": 25750
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Valletta",
+          "description": "A fortified capital with Baroque architecture, historic churches, museums and harbor views."
+        },
+        {
+          "name": "Ħal Saflieni Hypogeum",
+          "description": "A UNESCO-listed prehistoric underground burial complex; tickets should be booked in advance."
+        },
+        {
+          "name": "Mdina",
+          "description": "A quiet walled city that once served as the island’s capital."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9627",
@@ -8855,7 +11319,21 @@
         "2023": 42584,
         "2024": 43508,
         "2025": 45535
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Riga Old Town",
+          "description": "A historic center with medieval streets, Art Nouveau architecture and lively squares."
+        },
+        {
+          "name": "Gauja National Park",
+          "description": "A forested river valley with sandstone cliffs, trails and Turaida Castle."
+        },
+        {
+          "name": "Jūrmala",
+          "description": "A seaside resort town with a long sandy beach and wooden villas."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9628",
@@ -8905,7 +11383,21 @@
         "2023": 20059,
         "2024": 20774,
         "2025": 20391
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Loango National Park",
+          "description": "A remarkable coastal wilderness where rainforest, lagoon and beach habitats support elephants, hippos and other wildlife."
+        },
+        {
+          "name": "Ivindo National Park",
+          "description": "A UNESCO-listed rainforest park with the Kongou Falls and Langoué Baï, a clearing visited by forest elephants and gorillas."
+        },
+        {
+          "name": "Lopé National Park",
+          "description": "A UNESCO-listed mix of savanna and rainforest known for mandrills and ancient rock engravings."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9629",
@@ -8958,7 +11450,21 @@
         "2023": 381066,
         "2024": 407107,
         "2025": 423999
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Victoria Peak",
+          "description": "A famous lookout offering sweeping views over the city skyline, Victoria Harbour and surrounding islands."
+        },
+        {
+          "name": "Tian Tan Buddha",
+          "description": "A large bronze Buddha statue on Lantau Island beside Po Lin Monastery."
+        },
+        {
+          "name": "Star Ferry",
+          "description": "A historic ferry service across Victoria Harbour with skyline views."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca962a",
@@ -8995,6 +11501,20 @@
       "population": 2530,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Longyearbyen",
+          "description": "A small Arctic settlement and base for guided experiences among glaciers, mountains and polar landscapes."
+        },
+        {
+          "name": "Pyramiden",
+          "description": "An abandoned Soviet-era mining settlement visited by boat or snowmobile."
+        },
+        {
+          "name": "Beerenberg",
+          "description": "A glacier-covered active volcano that dominates the island of Jan Mayen."
+        }
       ]
     },
     {
@@ -9050,7 +11570,21 @@
         "2023": 63,
         "2024": 65,
         "2025": 65
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Funafuti Conservation Area",
+          "description": "A protected marine area with coral reefs, small islets and important seabird and marine habitats."
+        },
+        {
+          "name": "Nanumea Atoll",
+          "description": "A remote northern atoll with a landmark church and Second World War relics."
+        },
+        {
+          "name": "Tuvalu Philatelic Bureau",
+          "description": "A Funafuti office known to collectors for the country’s postage stamps."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca962c",
@@ -9103,7 +11637,21 @@
         "2023": 2080,
         "2024": 2015,
         "2025": 2115
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Atauro Island",
+          "description": "An island known for clear waters, coral reefs, diving and traditional coastal communities."
+        },
+        {
+          "name": "Cristo Rei of Dili",
+          "description": "A large statue of Christ on a headland overlooking the capital’s coast."
+        },
+        {
+          "name": "Jaco Island",
+          "description": "An uninhabited island with white beaches and clear water near the eastern tip of Timor."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca962d",
@@ -9162,6 +11710,20 @@
       "population": 600904,
       "continents": [
         "Africa"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Dakhla Lagoon",
+          "description": "A scenic Atlantic lagoon known for desert coastline and water sports; check current travel advice and access conditions."
+        },
+        {
+          "name": "White Dune, Dakhla",
+          "description": "A pale sand dune beside the lagoon that is reached by boat or 4x4."
+        },
+        {
+          "name": "Smara",
+          "description": "An inland town founded in the 19th century, with the remains of a historic stone complex."
+        }
       ]
     },
     {
@@ -9219,7 +11781,21 @@
         "2023": 2213,
         "2024": 2309,
         "2025": 2404
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Maletsunyane Falls",
+          "description": "A spectacular waterfall dropping into a deep gorge near Semonkong, surrounded by highland scenery."
+        },
+        {
+          "name": "Sani Pass",
+          "description": "A steep mountain road linking Lesotho with South Africa through the Drakensberg."
+        },
+        {
+          "name": "Thaba Bosiu",
+          "description": "A sandstone plateau that was the stronghold of King Moshoeshoe I."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca962f",
@@ -9268,7 +11844,21 @@
         "2023": 27720725,
         "2024": 29184900,
         "2025": 30507217
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Grand Canyon National Park",
+          "description": "A vast canyon carved by the Colorado River, with dramatic viewpoints, trails and geological layers."
+        },
+        {
+          "name": "Statue of Liberty",
+          "description": "An iconic monument in New York Harbor, given by the people of France."
+        },
+        {
+          "name": "Yellowstone National Park",
+          "description": "A national park known for geysers, hot springs, bison and bears."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9630",
@@ -9319,7 +11909,21 @@
         "2023": 515906,
         "2024": 526411,
         "2025": 546224
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Grand Palace, Bangkok",
+          "description": "A landmark royal complex with ornate halls, temples and the revered Temple of the Emerald Buddha."
+        },
+        {
+          "name": "Ayutthaya Historical Park",
+          "description": "The UNESCO-listed ruins of a former Siamese capital."
+        },
+        {
+          "name": "Phi Phi Islands",
+          "description": "A group of islands in the Andaman Sea known for limestone cliffs and beaches."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9631",
@@ -9356,6 +11960,20 @@
       "population": 0,
       "continents": [
         "Asia"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Chagos Archipelago",
+          "description": "A remote coral atoll system with exceptional marine ecosystems; civilian tourism is not generally permitted."
+        },
+        {
+          "name": "Diego Garcia",
+          "description": "The territory’s largest island, a military base that is closed to ordinary tourism."
+        },
+        {
+          "name": "Salomon Atoll",
+          "description": "A small atoll with a sheltered lagoon and coral reefs; visits require authorisation."
+        }
       ]
     },
     {
@@ -9419,7 +12037,21 @@
         "2023": 3638490,
         "2024": 3909097,
         "2025": 4187017
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Taj Mahal",
+          "description": "A white-marble mausoleum in Agra, celebrated for its symmetry, craftsmanship and Mughal architecture."
+        },
+        {
+          "name": "Amber Fort, Jaipur",
+          "description": "A hilltop fort-palace with courtyards, mirrored halls and lake views."
+        },
+        {
+          "name": "Varanasi Ghats",
+          "description": "Riverfront steps along the Ganges used for bathing, prayer and evening ceremonies."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9633",
@@ -9470,7 +12102,21 @@
         "2023": 79824,
         "2024": 84847,
         "2025": 89192
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Vilnius Old Town",
+          "description": "A UNESCO-listed historic center with Baroque churches, cobbled lanes and a distinctive cityscape."
+        },
+        {
+          "name": "Trakai Island Castle",
+          "description": "A restored medieval castle on an island in Lake Galvė."
+        },
+        {
+          "name": "Curonian Spit",
+          "description": "A UNESCO-listed sand-dune peninsula between the Baltic Sea and a lagoon."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9634",
@@ -9507,6 +12153,20 @@
       "population": 4386,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Soufrière Hills Volcano",
+          "description": "An active volcanic area whose eruptions reshaped the island; access to exclusion zones is restricted."
+        },
+        {
+          "name": "Montserrat Volcano Observatory",
+          "description": "A monitoring centre with exhibits and views toward the Soufrière Hills volcano."
+        },
+        {
+          "name": "Rendezvous Bay",
+          "description": "The island’s only white-sand beach, reached by boat or a hiking trail."
+        }
       ]
     },
     {
@@ -9628,7 +12288,21 @@
         "2023": 35144,
         "2024": 35224,
         "2025": 38172
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Victoria Falls",
+          "description": "A spectacular waterfall on the Zambezi River, with rainforest paths and viewpoints along the gorge."
+        },
+        {
+          "name": "Great Zimbabwe",
+          "description": "The UNESCO-listed stone ruins of a powerful medieval African city."
+        },
+        {
+          "name": "Hwange National Park",
+          "description": "The country’s largest park, known for its big elephant population."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9636",
@@ -9665,6 +12339,20 @@
       "population": 3662,
       "continents": [
         "South America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Volunteer Point",
+          "description": "A wildlife site known for large king penguin colonies and other seabirds, reached by guided excursions."
+        },
+        {
+          "name": "Sea Lion Island",
+          "description": "A small island known for penguins, elephant seals and sea lions."
+        },
+        {
+          "name": "Christ Church Cathedral, Stanley",
+          "description": "A small Anglican cathedral with a landmark arch made of whale jawbones."
+        }
       ]
     },
     {
@@ -9711,7 +12399,21 @@
         "2023": 6581,
         "2024": 7019,
         "2025": 7480
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Baa Atoll",
+          "description": "A UNESCO Biosphere Reserve with coral reefs, clear lagoons and seasonal gatherings of manta rays."
+        },
+        {
+          "name": "Malé Friday Mosque",
+          "description": "A 17th-century coral-stone mosque with detailed carving."
+        },
+        {
+          "name": "Maafushi",
+          "description": "An inhabited island with guesthouses, a beach and snorkeling excursions."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9638",
@@ -9760,7 +12462,21 @@
         "2023": 48541,
         "2024": 53063,
         "2025": 56291
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Amphitheatre of El Jem",
+          "description": "A remarkably preserved Roman amphitheater that illustrates the scale of ancient North African cities."
+        },
+        {
+          "name": "Archaeological Site of Carthage",
+          "description": "The UNESCO-listed remains of the ancient Punic and Roman city near Tunis."
+        },
+        {
+          "name": "Sidi Bou Said",
+          "description": "A clifftop village known for its blue-and-white houses and sea views."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9639",
@@ -9809,7 +12525,21 @@
         "2023": 41303,
         "2024": 42752,
         "2025": 45004
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Tallinn Old Town",
+          "description": "A well-preserved medieval center with towers, cobbled streets and historic merchant buildings."
+        },
+        {
+          "name": "Lahemaa National Park",
+          "description": "A coastal park with forests, bogs and historic manor houses."
+        },
+        {
+          "name": "Saaremaa",
+          "description": "The country’s largest island, known for windmills, a medieval castle and the Kaali crater."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca963a",
@@ -9858,7 +12588,21 @@
         "2023": 451534,
         "2024": 451096,
         "2025": 467218
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Sundarbans",
+          "description": "The world’s largest mangrove forest, known for tidal waterways, rich wildlife and the Bengal tiger."
+        },
+        {
+          "name": "Cox’s Bazar",
+          "description": "A very long natural sandy beach on the Bay of Bengal."
+        },
+        {
+          "name": "Sixty Dome Mosque, Bagerhat",
+          "description": "A UNESCO-listed 15th-century brick mosque with many small domes."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca963b",
@@ -9915,7 +12659,21 @@
         "2023": 102634,
         "2024": 114962,
         "2025": 132484
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Registan, Samarkand",
+          "description": "A magnificent ensemble of Islamic schools decorated with intricate tilework in the heart of the Silk Road city."
+        },
+        {
+          "name": "Itchan Kala, Khiva",
+          "description": "A UNESCO-listed walled inner city of mosques, minarets and madrasas."
+        },
+        {
+          "name": "Historic Centre of Bukhara",
+          "description": "A UNESCO-listed Silk Road city with monuments such as the Kalyan Minaret."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca963c",
@@ -9965,7 +12723,21 @@
         "2023": 80547,
         "2024": 82825,
         "2025": 88332
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Cape Coast Castle",
+          "description": "A coastal fort and museum that documents the history of the Atlantic slave trade."
+        },
+        {
+          "name": "Kakum National Park",
+          "description": "A rainforest park known for its suspended canopy walkway."
+        },
+        {
+          "name": "Mole National Park",
+          "description": "A savanna park where visitors can see elephants and antelopes."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca963d",
@@ -10025,7 +12797,21 @@
         "2023": 482950,
         "2024": 483727,
         "2025": 504276
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Geirangerfjord",
+          "description": "A dramatic fjord framed by steep mountains and waterfalls, explored by boat and scenic roads."
+        },
+        {
+          "name": "Bryggen, Bergen",
+          "description": "A UNESCO-listed row of historic wooden trading buildings on the harbour."
+        },
+        {
+          "name": "Lofoten Islands",
+          "description": "An Arctic archipelago of steep peaks, fishing villages and beaches."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca963e",
@@ -10080,7 +12866,21 @@
         "2023": 10969,
         "2024": 12134,
         "2025": 12994
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Laas Geel",
+          "description": "A remarkable collection of prehistoric rock paintings in a striking rocky landscape; check current travel advisories."
+        },
+        {
+          "name": "Liido Beach, Mogadishu",
+          "description": "A popular city beach on the Indian Ocean. Check current travel advice before visiting."
+        },
+        {
+          "name": "Berbera",
+          "description": "A historic port city with Ottoman-era buildings and beaches. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca963f",
@@ -10130,7 +12930,21 @@
         "2023": 14338,
         "2024": 14761,
         "2025": 15178
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Exuma Cays",
+          "description": "A chain of beautiful islands with clear shallow water, sandbars and rich marine life."
+        },
+        {
+          "name": "Pink Sands Beach, Harbour Island",
+          "description": "A beach known for the pale pink tint of its sand."
+        },
+        {
+          "name": "Dean’s Blue Hole, Long Island",
+          "description": "One of the world’s deepest known blue holes, popular with free divers."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9640",
@@ -10180,7 +12994,21 @@
         "2023": 105896,
         "2024": 106943,
         "2025": 104351
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Wadi Shab",
+          "description": "A scenic canyon with turquoise pools, palm groves and walking routes through rugged mountains."
+        },
+        {
+          "name": "Sultan Qaboos Grand Mosque",
+          "description": "A grand mosque in Muscat known for its vast carpet and chandelier."
+        },
+        {
+          "name": "Nizwa Fort",
+          "description": "A historic fort with a massive round tower beside a traditional market."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9641",
@@ -10240,7 +13068,21 @@
         "2023": 87599,
         "2024": 93169,
         "2025": 96613
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Old Quarter of Luxembourg City",
+          "description": "A historic district of fortified walls, stone bridges and dramatic valley views."
+        },
+        {
+          "name": "Vianden Castle",
+          "description": "A restored hilltop castle overlooking the Our valley."
+        },
+        {
+          "name": "Mullerthal Region",
+          "description": "A forested area of rock formations and hiking trails, known as Little Switzerland."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9642",
@@ -10303,7 +13145,21 @@
         "2023": 270799,
         "2024": 277478,
         "2025": 258020
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Ziggurat of Ur",
+          "description": "An impressive ancient Mesopotamian temple platform near Nasiriyah; check current travel advice."
+        },
+        {
+          "name": "Babylon",
+          "description": "The UNESCO-listed remains of one of the great cities of ancient Mesopotamia."
+        },
+        {
+          "name": "Erbil Citadel",
+          "description": "A UNESCO-listed settlement mound in the Kurdistan Region with a very long history of habitation."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9643",
@@ -10340,6 +13196,20 @@
       "population": 87146,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Trunk Bay",
+          "description": "A beautiful beach in Virgin Islands National Park, known for clear water and an underwater snorkeling trail."
+        },
+        {
+          "name": "Magens Bay",
+          "description": "A sheltered, heart-shaped bay with a popular beach on Saint Thomas."
+        },
+        {
+          "name": "Buck Island Reef National Monument",
+          "description": "A protected island and coral reef off Saint Croix with a snorkeling trail."
+        }
       ]
     },
     {
@@ -10391,7 +13261,21 @@
         "2023": 10649,
         "2024": 10697,
         "2025": 11470
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Banc d’Arguin National Park",
+          "description": "A coastal reserve of sand dunes, tidal flats and islands that support huge numbers of migratory birds."
+        },
+        {
+          "name": "Chinguetti",
+          "description": "A UNESCO-listed desert town known for its old mosque and manuscript libraries."
+        },
+        {
+          "name": "Richat Structure",
+          "description": "A vast circular geological formation in the Sahara, also called the Eye of the Sahara."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9645",
@@ -10444,7 +13328,21 @@
         "2023": 2173340,
         "2024": 2241253,
         "2025": 2225341
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Banff National Park",
+          "description": "A Rocky Mountain park famous for turquoise lakes, alpine peaks, wildlife and extensive hiking trails."
+        },
+        {
+          "name": "Niagara Falls",
+          "description": "A famous group of waterfalls on the border between Ontario and New York State."
+        },
+        {
+          "name": "Old Québec",
+          "description": "A UNESCO-listed walled historic district with French colonial architecture."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9646",
@@ -10496,7 +13394,21 @@
         "2023": 61466,
         "2024": 61176,
         "2025": 64944
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Bagan Archaeological Zone",
+          "description": "A vast plain dotted with ancient Buddhist temples and pagodas; check current travel advisories before planning a visit."
+        },
+        {
+          "name": "Shwedagon Pagoda, Yangon",
+          "description": "A gilded stupa and the country’s most revered Buddhist site."
+        },
+        {
+          "name": "Inle Lake",
+          "description": "A highland lake known for stilt villages, floating gardens and leg-rowing fishers."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9647",
@@ -10551,7 +13463,21 @@
         "2023": 399705,
         "2024": 419617,
         "2025": 444984
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Petronas Twin Towers",
+          "description": "Kuala Lumpur’s landmark twin skyscrapers feature a skybridge and observation deck above the city."
+        },
+        {
+          "name": "George Town, Penang",
+          "description": "A UNESCO-listed city centre with temples, shophouses and street art."
+        },
+        {
+          "name": "Kinabalu Park",
+          "description": "A UNESCO-listed park in Sabah around Mount Kinabalu, known for rich plant life."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9648",
@@ -10588,6 +13514,20 @@
       "population": 593,
       "continents": [
         "Asia"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Direction Island",
+          "description": "A quiet tropical island with a beautiful lagoon, white sand and excellent snorkeling."
+        },
+        {
+          "name": "Pulu Keeling National Park",
+          "description": "A remote atoll park with important seabird colonies; access is by permit."
+        },
+        {
+          "name": "Home Island",
+          "description": "The home of the Cocos Malay community, with a museum and local culture."
+        }
       ]
     },
     {
@@ -10631,6 +13571,20 @@
       "population": 31980,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Washington Slagbaai National Park",
+          "description": "A protected landscape on Bonaire with cactus-covered hills, salt ponds, beaches and wildlife."
+        },
+        {
+          "name": "Bonaire National Marine Park",
+          "description": "A protected reef surrounding Bonaire that is known for shore diving."
+        },
+        {
+          "name": "Mount Scenery, Saba",
+          "description": "A steep volcano with a stairway trail through cloud forest."
+        }
       ]
     },
     {
@@ -10688,7 +13642,21 @@
         "2023": 51934,
         "2024": 56453,
         "2025": 64277
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Bwindi Impenetrable National Park",
+          "description": "A dense montane forest famous for carefully regulated mountain-gorilla trekking."
+        },
+        {
+          "name": "Murchison Falls National Park",
+          "description": "A park where the Nile is forced through a narrow gorge, with abundant wildlife."
+        },
+        {
+          "name": "Queen Elizabeth National Park",
+          "description": "A park with savanna, crater lakes and boat trips on the Kazinga Channel."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca964b",
@@ -10742,7 +13710,21 @@
         "2023": 372820,
         "2024": 401357,
         "2025": 341013
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Persepolis",
+          "description": "The monumental ceremonial capital of the Achaemenid Empire, with impressive stone gateways and reliefs."
+        },
+        {
+          "name": "Naqsh-e Jahan Square, Isfahan",
+          "description": "A vast UNESCO-listed square surrounded by mosques, a palace and a bazaar."
+        },
+        {
+          "name": "Golestan Palace, Tehran",
+          "description": "A UNESCO-listed Qajar-era palace with mirrored halls and gardens."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca964c",
@@ -10789,6 +13771,20 @@
       "population": 156115,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Willemstad Historic Centre",
+          "description": "A colorful waterfront city with Dutch colonial architecture, historic bridges and lively neighborhoods."
+        },
+        {
+          "name": "Shete Boka National Park",
+          "description": "A rugged coastal park with inlets where waves crash against the rocks."
+        },
+        {
+          "name": "Grote Knip (Kenepa Grandi)",
+          "description": "A popular beach with bright blue water framed by low cliffs."
+        }
       ]
     },
     {
@@ -10841,7 +13837,21 @@
         "2023": 350847,
         "2024": 384148,
         "2025": 403395
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Bran Castle",
+          "description": "A dramatic medieval castle set in the Carpathian Mountains, associated with regional legends and history."
+        },
+        {
+          "name": "Peleș Castle",
+          "description": "A richly decorated Neo-Renaissance castle in the Carpathian town of Sinaia."
+        },
+        {
+          "name": "Danube Delta",
+          "description": "A UNESCO-listed wetland of channels and lakes with exceptional birdlife."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca964e",
@@ -10888,7 +13898,21 @@
       "updatedAt": "2026-04-02T17:30:02.195Z",
       "yearlyData": {
         "2020": 60043
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Ancient City of Damascus",
+          "description": "A historic urban center with traditional markets, religious monuments and layers of cultural heritage; check current travel advisories."
+        },
+        {
+          "name": "Palmyra",
+          "description": "A UNESCO-listed ancient desert city, damaged during the civil war. Check current travel advice before visiting."
+        },
+        {
+          "name": "Krak des Chevaliers",
+          "description": "A UNESCO-listed Crusader castle on a hilltop. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca964f",
@@ -10944,7 +13968,21 @@
         "2023": 5442,
         "2024": 5949,
         "2025": 6257
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Mamanuca Islands",
+          "description": "A group of tropical islands with coral reefs, beaches and clear water for snorkeling and diving."
+        },
+        {
+          "name": "Yasawa Islands",
+          "description": "A chain of volcanic islands with beaches, lagoons and small resorts."
+        },
+        {
+          "name": "Garden of the Sleeping Giant",
+          "description": "A garden near Nadi known for its orchids and forest walkways."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9650",
@@ -10995,7 +14033,21 @@
         "2023": 3649,
         "2024": 3952,
         "2025": 4100
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Eagle Beach",
+          "description": "A wide white-sand beach known for calm turquoise water and iconic divi-divi trees."
+        },
+        {
+          "name": "Arikok National Park",
+          "description": "A desert-like park with caves, rock drawings and rugged coastline."
+        },
+        {
+          "name": "California Lighthouse",
+          "description": "A historic lighthouse near the island’s northwest tip with coastal views."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9651",
@@ -11044,7 +14096,21 @@
         "2023": 1154694,
         "2024": 1227174,
         "2025": 1272011
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Keukenhof Gardens",
+          "description": "A seasonal spring garden famous for colorful tulip displays and landscaped flower beds."
+        },
+        {
+          "name": "Rijksmuseum, Amsterdam",
+          "description": "The national museum, known for Dutch masters including Rembrandt’s The Night Watch."
+        },
+        {
+          "name": "Kinderdijk Windmills",
+          "description": "A UNESCO-listed group of historic windmills built to drain low-lying land."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9652",
@@ -11106,7 +14172,21 @@
         "2023": 267482,
         "2024": 289070,
         "2025": 303293
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Machu Picchu",
+          "description": "An Inca citadel set high in the Andes, renowned for stone architecture and dramatic mountain surroundings."
+        },
+        {
+          "name": "Historic Centre of Cusco",
+          "description": "A UNESCO-listed former Inca capital with Inca walls and colonial churches."
+        },
+        {
+          "name": "Nazca Lines",
+          "description": "Huge ancient designs etched into the desert, best seen from the air."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9653",
@@ -11143,6 +14223,20 @@
       "population": 896175,
       "continents": [
         "Africa"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Piton de la Fournaise",
+          "description": "One of the world’s most active volcanoes, surrounded by rugged lava fields and hiking routes."
+        },
+        {
+          "name": "Cirque de Mafate",
+          "description": "A remote volcanic amphitheatre with villages reached mainly on foot or by helicopter."
+        },
+        {
+          "name": "Piton des Neiges",
+          "description": "The island’s highest peak, a dormant volcano popular for sunrise hikes."
+        }
       ]
     },
     {
@@ -11199,7 +14293,21 @@
         "2023": 19411,
         "2024": 19356,
         "2025": 19400
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Okavango Delta",
+          "description": "A vast inland wetland with winding waterways and exceptional wildlife, explored by mokoro and safari."
+        },
+        {
+          "name": "Chobe National Park",
+          "description": "A park known for its large elephant population and river safaris."
+        },
+        {
+          "name": "Makgadikgadi Pans",
+          "description": "Vast salt pans that attract zebras and flamingos after the rains."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9655",
@@ -11260,7 +14368,21 @@
         "2021": 14278,
         "2022": 14501,
         "2023": 17248
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Band-e Amir National Park",
+          "description": "A series of striking deep-blue lakes separated by natural travertine dams; check current travel advisories."
+        },
+        {
+          "name": "Bamiyan Valley",
+          "description": "A UNESCO-listed valley with cliff monasteries and the niches of the destroyed Buddhas. Check current travel advice before visiting."
+        },
+        {
+          "name": "Blue Mosque, Mazar-i-Sharif",
+          "description": "A shrine known for its blue tilework. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9656",
@@ -11315,7 +14437,21 @@
         "2023": 81343,
         "2024": 89074,
         "2025": 92549
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Belgrade Fortress",
+          "description": "A historic fortification overlooking the meeting of the Sava and Danube rivers, with parks and city views."
+        },
+        {
+          "name": "Studenica Monastery",
+          "description": "A UNESCO-listed medieval monastery known for its marble churches and frescoes."
+        },
+        {
+          "name": "Đerdap National Park",
+          "description": "A park along the Danube’s Iron Gates gorge, with viewpoints and historic sites."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9657",
@@ -11362,6 +14498,20 @@
       "population": 10882341,
       "continents": [
         "Europe"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Prague Castle",
+          "description": "A vast historic castle complex overlooking Prague, with churches, palaces and scenic courtyards."
+        },
+        {
+          "name": "Charles Bridge, Prague",
+          "description": "A medieval stone bridge over the Vltava lined with statues."
+        },
+        {
+          "name": "Český Krumlov",
+          "description": "A UNESCO-listed town with a castle above a bend in the Vltava."
+        }
       ]
     },
     {
@@ -11408,7 +14558,21 @@
         "2023": 654,
         "2024": 697,
         "2025": 742
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Boiling Lake",
+          "description": "A geothermal lake in Morne Trois Pitons National Park, reached by a challenging guided hike."
+        },
+        {
+          "name": "Trafalgar Falls",
+          "description": "Twin waterfalls in the rainforest near Roseau."
+        },
+        {
+          "name": "Champagne Reef",
+          "description": "A dive and snorkel site where volcanic gases release streams of bubbles."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9659",
@@ -11462,7 +14626,21 @@
         "2023": 809706,
         "2024": 908583,
         "2025": 979960
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Wawel Castle",
+          "description": "A historic royal complex in Kraków with impressive architecture, museums and views over the Vistula River."
+        },
+        {
+          "name": "Auschwitz-Birkenau Memorial and Museum",
+          "description": "A memorial at the former Nazi German concentration and extermination camp."
+        },
+        {
+          "name": "Wieliczka Salt Mine",
+          "description": "A UNESCO-listed mine with underground chambers, lakes and salt carvings."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca965a",
@@ -11513,7 +14691,21 @@
         "2023": 19679,
         "2024": 21249,
         "2025": 22236
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Royal Palaces of Abomey",
+          "description": "A UNESCO-listed complex that preserves the history and culture of the Kingdom of Dahomey."
+        },
+        {
+          "name": "Ganvié",
+          "description": "A large village of stilt houses on Lake Nokoué, visited by boat."
+        },
+        {
+          "name": "Pendjari National Park",
+          "description": "A savanna park with lions, elephants and antelopes. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca965b",
@@ -11562,7 +14754,21 @@
         "2023": 16751,
         "2024": 18126,
         "2025": 19462
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Cricova Winery Cellars",
+          "description": "A vast underground wine cellar network with long galleries and guided tours."
+        },
+        {
+          "name": "Orheiul Vechi",
+          "description": "An archaeological landscape with a cave monastery above the Răut River."
+        },
+        {
+          "name": "Soroca Fortress",
+          "description": "A round medieval fortress beside the Dniester River."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca965c",
@@ -11624,7 +14830,21 @@
         "2023": 2059762,
         "2024": 2161205,
         "2025": 2076396
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Red Square and the Kremlin",
+          "description": "Moscow’s historic heart, surrounded by major landmarks and centuries of Russian political and cultural history."
+        },
+        {
+          "name": "State Hermitage Museum, Saint Petersburg",
+          "description": "A major art museum partly housed in the Winter Palace."
+        },
+        {
+          "name": "Lake Baikal",
+          "description": "The world’s deepest lake, a UNESCO-listed site in southern Siberia."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca965d",
@@ -11661,6 +14881,20 @@
       "population": 10562,
       "continents": [
         "North America"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Gustavia Harbor",
+          "description": "A picturesque harbor lined with restaurants, boutiques and historic buildings overlooking the Caribbean."
+        },
+        {
+          "name": "Saline Beach",
+          "description": "An undeveloped white-sand beach reached by a short walk over the dunes."
+        },
+        {
+          "name": "Colombier Beach",
+          "description": "A secluded bay reached by boat or a coastal footpath."
+        }
       ]
     },
     {
@@ -11711,7 +14945,21 @@
         "2023": 1371169,
         "2024": 1396300,
         "2025": 1429743
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Borobudur Temple",
+          "description": "A monumental Buddhist temple in Java, decorated with reliefs and crowned by bell-shaped stupas."
+        },
+        {
+          "name": "Komodo National Park",
+          "description": "A UNESCO-listed island park that is home to the Komodo dragon."
+        },
+        {
+          "name": "Uluwatu Temple, Bali",
+          "description": "A clifftop Hindu temple known for ocean views and sunset dance performances."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca965f",
@@ -11760,7 +15008,21 @@
         "2023": 17820,
         "2024": 19710,
         "2025": 21155
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Ometepe Island",
+          "description": "An island in Lake Nicaragua formed by two volcanoes, with trails, beaches and rural communities."
+        },
+        {
+          "name": "Granada",
+          "description": "A colonial city on Lake Nicaragua with colourful streets and churches."
+        },
+        {
+          "name": "Masaya Volcano National Park",
+          "description": "A park around an active volcano with an accessible crater viewpoint when conditions allow."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9660",
@@ -11811,7 +15073,21 @@
         "2023": 24086,
         "2024": 25533,
         "2025": 26258
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Geghard Monastery",
+          "description": "A medieval monastery partly carved into rock and set in a dramatic mountain gorge."
+        },
+        {
+          "name": "Garni Temple",
+          "description": "A Greco-Roman style colonnaded temple overlooking a gorge."
+        },
+        {
+          "name": "Lake Sevan",
+          "description": "A large high-altitude lake with the Sevanavank monastery on its shore."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9661",
@@ -11868,7 +15144,21 @@
         "2023": 71792,
         "2024": 71180,
         "2025": 71561
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Mir Castle",
+          "description": "A striking fortified castle combining Gothic, Renaissance and Baroque architectural elements."
+        },
+        {
+          "name": "Nesvizh Castle",
+          "description": "A UNESCO-listed palace complex of the Radziwiłł family set in landscaped parks."
+        },
+        {
+          "name": "Belovezhskaya Pushcha National Park",
+          "description": "A UNESCO-listed ancient forest known for its European bison."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9662",
@@ -11921,7 +15211,21 @@
         "2023": 159761,
         "2024": 143123,
         "2025": 117457
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Lalibela Rock-Hewn Churches",
+          "description": "A remarkable group of medieval churches carved directly into volcanic rock and still used for worship."
+        },
+        {
+          "name": "Simien Mountains National Park",
+          "description": "A UNESCO-listed highland park with dramatic escarpments and gelada monkeys."
+        },
+        {
+          "name": "Danakil Depression",
+          "description": "A very hot, low-lying area with salt flats, colourful springs and volcanic activity."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9663",
@@ -11970,7 +15274,21 @@
         "2023": 86509,
         "2024": 95365,
         "2025": 102591
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Arenal Volcano National Park",
+          "description": "A forest and volcanic landscape with trails, hot springs nearby and views of the iconic cone."
+        },
+        {
+          "name": "Manuel Antonio National Park",
+          "description": "A coastal park combining beaches, rainforest and wildlife such as monkeys and sloths."
+        },
+        {
+          "name": "Monteverde Cloud Forest Reserve",
+          "description": "A misty forest reserve with hanging bridges nearby and rich birdlife."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9664",
@@ -12022,7 +15340,21 @@
         "2023": 51161,
         "2024": 53428,
         "2025": 56102
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Petra",
+          "description": "An ancient Nabataean city carved into rose-colored sandstone cliffs, entered through the narrow Siq gorge."
+        },
+        {
+          "name": "Wadi Rum",
+          "description": "A UNESCO-listed desert of sandstone mountains, rock inscriptions and Bedouin camps."
+        },
+        {
+          "name": "Jerash",
+          "description": "A well-preserved Roman city with colonnaded streets, theatres and temples."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9665",
@@ -12078,7 +15410,21 @@
         "2023": 4527009,
         "2024": 4658526,
         "2025": 4744804
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Brandenburg Gate",
+          "description": "A neoclassical monument in Berlin that has become a symbol of German history and reunification."
+        },
+        {
+          "name": "Neuschwanstein Castle",
+          "description": "A 19th-century hilltop palace in Bavaria built for King Ludwig II."
+        },
+        {
+          "name": "Cologne Cathedral",
+          "description": "A UNESCO-listed Gothic cathedral with twin spires beside the Rhine."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9666",
@@ -12127,7 +15473,21 @@
         "2023": 121147,
         "2024": 121728,
         "2025": 125677
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Galápagos Islands",
+          "description": "A unique volcanic archipelago famed for wildlife found nowhere else and carefully managed nature visits."
+        },
+        {
+          "name": "Historic Centre of Quito",
+          "description": "A UNESCO-listed old city with colonial churches, plazas and monasteries."
+        },
+        {
+          "name": "Cotopaxi National Park",
+          "description": "A highland park around one of the world’s highest active volcanoes."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9667",
@@ -12168,6 +15528,20 @@
       "population": 25950000,
       "continents": [
         "Asia"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Mount Kumgang",
+          "description": "A scenic mountain region known for dramatic peaks and valleys; tourism is highly restricted and subject to official rules."
+        },
+        {
+          "name": "Kumsusan Palace of the Sun",
+          "description": "A Pyongyang mausoleum visited only on organised tours. Check current entry rules before planning travel."
+        },
+        {
+          "name": "Historic Monuments in Kaesong",
+          "description": "A UNESCO-listed group of sites from the Koryo dynasty. Check current entry rules before planning travel."
+        }
       ]
     },
     {
@@ -12214,7 +15588,21 @@
         "2023": 31452,
         "2024": 33463,
         "2025": 35309
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Jökulsárlón Glacier Lagoon",
+          "description": "A glacial lake filled with floating icebergs near the Atlantic coast, with nearby black-sand beaches."
+        },
+        {
+          "name": "Þingvellir National Park",
+          "description": "A UNESCO-listed rift valley where the historic Icelandic parliament was founded."
+        },
+        {
+          "name": "Gullfoss",
+          "description": "A powerful two-tiered waterfall on the Golden Circle route."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9669",
@@ -12267,7 +15655,21 @@
         "2023": 7186,
         "2024": 5423,
         "2025": 3998
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Boma National Park",
+          "description": "A vast protected savanna landscape known for seasonal wildlife movements; tourism infrastructure and access are limited."
+        },
+        {
+          "name": "Nimule National Park",
+          "description": "A park beside the White Nile with elephants, hippos and river scenery. Check current travel advice before visiting."
+        },
+        {
+          "name": "Sudd Wetland",
+          "description": "One of the world’s largest wetlands, important for birds and other wildlife. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca966a",
@@ -12322,7 +15724,21 @@
         "2023": 13439,
         "2024": 11797,
         "2025": 13959
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Lake Malawi National Park",
+          "description": "A freshwater lake landscape with clear water, sandy beaches and remarkable fish diversity."
+        },
+        {
+          "name": "Mount Mulanje",
+          "description": "A large granite massif with hiking trails, forests and mountain huts."
+        },
+        {
+          "name": "Liwonde National Park",
+          "description": "A wildlife park on the Shire River known for elephants, hippos and boat safaris."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca966b",
@@ -12375,7 +15791,21 @@
         "2023": 21181,
         "2024": 23975,
         "2025": 27056
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Sindou Peaks",
+          "description": "A striking landscape of weathered sandstone spires and rock formations in the country’s southwest; check travel advice."
+        },
+        {
+          "name": "Ruins of Loropéni",
+          "description": "A UNESCO-listed set of stone fortress walls linked to the gold trade. Check current travel advice before visiting."
+        },
+        {
+          "name": "Karfiguéla Waterfalls",
+          "description": "Waterfalls near Banfora, close to the Domes of Fabedougou. Check current travel advice before visiting."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca966c",
@@ -12442,6 +15872,20 @@
       "population": 112832000,
       "continents": [
         "Africa"
+      ],
+      "touristDestinations": [
+        {
+          "name": "Virunga National Park",
+          "description": "A biologically rich park of volcanoes, forests and lakes; access and safety conditions require careful official checks."
+        },
+        {
+          "name": "Kahuzi-Biéga National Park",
+          "description": "A UNESCO-listed park that protects eastern lowland gorillas. Check current travel advice before visiting."
+        },
+        {
+          "name": "Lola ya Bonobo",
+          "description": "A sanctuary near Kinshasa that cares for orphaned bonobos."
+        }
       ]
     },
     {
@@ -12492,7 +15936,21 @@
         "2023": 102377,
         "2024": 119808,
         "2025": 108511
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Angel Falls",
+          "description": "The world’s highest uninterrupted waterfall drops from a remote tabletop mountain in Canaima National Park."
+        },
+        {
+          "name": "Los Roques Archipelago",
+          "description": "A Caribbean island group and national park with coral reefs and white beaches."
+        },
+        {
+          "name": "Mount Roraima",
+          "description": "A flat-topped mountain on the border with Brazil and Guyana, known for multi-day treks."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca966e",
@@ -12544,7 +16002,21 @@
         "2023": 15095,
         "2024": 15463,
         "2025": 16007
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Kampong Ayer",
+          "description": "A historic water village of stilt houses and walkways on the Brunei River, with cultural attractions and boat tours."
+        },
+        {
+          "name": "Omar Ali Saifuddien Mosque",
+          "description": "A landmark golden-domed mosque beside a lagoon in the capital."
+        },
+        {
+          "name": "Ulu Temburong National Park",
+          "description": "A pristine rainforest park with a high canopy walkway, reached by longboat."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca966f",
@@ -12599,7 +16071,21 @@
         "2023": 43118,
         "2024": 43989,
         "2025": 45465
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Jesuit Missions of La Santísima Trinidad de Paraná",
+          "description": "Impressive mission ruins that reveal the region’s Jesuit and Guaraní history."
+        },
+        {
+          "name": "Itaipú Dam",
+          "description": "A huge hydroelectric dam on the Paraná River that offers guided tours."
+        },
+        {
+          "name": "Casa de la Independencia, Asunción",
+          "description": "A colonial house museum where the country’s independence was planned."
+        }
+      ]
     },
     {
       "_id": "69cea34923564d6578ca9670",
@@ -12651,7 +16137,21 @@
         "2023": 102434,
         "2024": 112232,
         "2025": 117007
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Rila Monastery",
+          "description": "A richly decorated Orthodox monastery set in forested mountains, known for frescoes and traditional architecture."
+        },
+        {
+          "name": "Alexander Nevsky Cathedral, Sofia",
+          "description": "A large domed Orthodox cathedral and landmark of the capital."
+        },
+        {
+          "name": "Ancient Theatre of Philippopolis, Plovdiv",
+          "description": "A restored Roman theatre that still hosts performances."
+        }
+      ]
     },
     {
       "_id": "69cea79a229202d2e6db55b4",
@@ -12678,7 +16178,21 @@
         "2023": 64402,
         "2024": 71011,
         "2025": 79119
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Virunga National Park",
+          "description": "A biologically rich park of volcanoes, forests and lakes; access and safety conditions require careful official checks."
+        },
+        {
+          "name": "Kahuzi-Biéga National Park",
+          "description": "A UNESCO-listed park that protects eastern lowland gorillas. Check current travel advice before visiting."
+        },
+        {
+          "name": "Lola ya Bonobo",
+          "description": "A sanctuary near Kinshasa that cares for orphaned bonobos."
+        }
+      ]
     },
     {
       "_id": "69cea79a229202d2e6db55b5",
@@ -12705,7 +16219,21 @@
         "2023": 343207,
         "2024": 344931,
         "2025": 360244
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Prague Castle",
+          "description": "A vast historic castle complex overlooking Prague, with churches, palaces and scenic courtyards."
+        },
+        {
+          "name": "Charles Bridge, Prague",
+          "description": "A medieval stone bridge over the Vltava lined with statues."
+        },
+        {
+          "name": "Český Krumlov",
+          "description": "A UNESCO-listed town with a castle above a bend in the Vltava."
+        }
+      ]
     },
     {
       "_id": "69cea79a229202d2e6db55b6",
@@ -12732,7 +16260,21 @@
         "2023": 444,
         "2024": 471,
         "2025": 500
-      }
+      },
+      "touristDestinations": [
+        {
+          "name": "Nan Madol",
+          "description": "A remarkable archaeological complex of artificial islets and stone structures built across a tidal lagoon."
+        },
+        {
+          "name": "Chuuk Lagoon",
+          "description": "A large lagoon known among divers for its many Second World War shipwrecks."
+        },
+        {
+          "name": "Yap Stone Money Banks",
+          "description": "Village sites displaying the large carved stone discs traditionally used as money on Yap."
+        }
+      ]
     }
   ]
 }

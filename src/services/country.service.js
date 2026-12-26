@@ -157,6 +157,7 @@ export async function replaceCountry(id, data, userId) {
     continents: [],
     borders: [],
     nativeNames: [],
+    touristDestinations: [],
     ...data,
     flag: country.flag,
     images: country.images,
