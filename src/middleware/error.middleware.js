@@ -39,6 +39,11 @@ function normalizeError(err) {
     return ApiError.badRequest(`Invalid value for ${err.path}`, [{ field: err.path, message: 'Invalid identifier' }]);
   }
 
+  // Two requests changed the same document at once (e.g. a double click on "Add to Cart").
+  if (err instanceof mongoose.Error.VersionError) {
+    return ApiError.conflict('This was just changed by another request. Please try again');
+  }
+
   // MongoDB duplicate key error on a unique index.
   if (err?.code === 11000) {
     // Names of the fields that collided.

@@ -1,31 +1,7 @@
 import { config } from '../config/environment.js';
 import { CONTINENTS, REGIONS, ROLE_VALUES } from '../constants/index.js';
-
-const ref = (name) => ({ $ref: `#/components/schemas/${name}` });
-const json = (schema, example) => ({ 'application/json': { schema, ...(example && { example }) } });
-
-/** Wraps a data schema in the standard success envelope. */
-const success = (description, dataSchema = { nullable: true }, { paginated = false } = {}) => ({
-  description,
-  content: json({
-    type: 'object',
-    properties: {
-      success: { type: 'boolean', example: true },
-      message: { type: 'string' },
-      data: dataSchema,
-      pagination: paginated ? ref('Pagination') : { nullable: true, example: null },
-    },
-  }),
-});
-
-const errorResponse = (name) => ({ $ref: `#/components/responses/${name}` });
-const secured = [{ bearerAuth: [] }];
-const idParam = { name: 'id', in: 'path', required: true, schema: { type: 'string', example: '6650f1c2a1b2c3d4e5f60718' } };
-const pageParams = [
-  { name: 'page', in: 'query', schema: { type: 'integer', minimum: 1, default: 1 } },
-  { name: 'limit', in: 'query', schema: { type: 'integer', minimum: 1, maximum: 100, default: 20 } },
-  { name: 'search', in: 'query', schema: { type: 'string' } },
-];
+import { errorResponse, idParam, json, pageParams, ref, secured, success } from './helpers.js';
+import { storePaths, storeSchemas, storeTags } from './store.openapi.js';
 
 const authData = {
   type: 'object',
@@ -67,7 +43,7 @@ export const openApiSpec = {
     title: 'Country REST API',
     version: '1.0.0',
     description:
-      'REST API for managing countries, with JWT authentication (access + rotating refresh tokens), role-based access control (admin, manager, user) and image uploads.\n\n' +
+      'REST API for country data and an electronics store, with JWT authentication (access + rotating refresh tokens), role-based access control (admin, manager, user) and image uploads.\n\n' +
       'All responses use the envelope `{ success, message, data, pagination }` on success and `{ success, message, errors }` on failure.',
   },
   servers: [{ url: `${config.publicUrl}${config.apiPrefix}` }],
@@ -75,6 +51,7 @@ export const openApiSpec = {
     { name: 'Auth', description: 'Registration, login, tokens and the current user profile' },
     { name: 'Users', description: 'User management (admin; managers can read)' },
     { name: 'Countries', description: 'Country CRUD, search, filtering and images' },
+    ...storeTags,
     { name: 'System' },
   ],
   components: {
@@ -82,6 +59,7 @@ export const openApiSpec = {
       bearerAuth: { type: 'http', scheme: 'bearer', bearerFormat: 'JWT' },
     },
     schemas: {
+      ...storeSchemas,
       Image: {
         type: 'object',
         properties: { _id: { type: 'string' }, url: { type: 'string', format: 'uri' }, publicId: { type: 'string' } },
@@ -222,6 +200,7 @@ export const openApiSpec = {
     },
   },
   paths: {
+    ...storePaths,
     '/health': {
       get: { tags: ['System'], summary: 'Health check', responses: { 200: success('Service healthy'), 503: { description: 'Database unavailable' } } },
     },

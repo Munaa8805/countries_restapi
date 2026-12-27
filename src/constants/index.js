@@ -50,3 +50,43 @@ export const HTTP_STATUS = Object.freeze({
   TOO_MANY_REQUESTS: 429,
   INTERNAL_SERVER_ERROR: 500,
 });
+
+/** Allowed values for a product's `category` field. */
+export const PRODUCT_CATEGORIES = Object.freeze([
+  'Audio',
+  'Phones',
+  'Laptops',
+  'Tablets',
+  'Wearables',
+  'Cameras',
+  'Gaming',
+  'Smart Home',
+  'Accessories',
+]);
+
+/** Currency of every store price (ISO 4217). */
+export const STORE_CURRENCY = 'USD';
+
+/** Largest quantity of one product allowed in a cart. */
+export const MAX_CART_QUANTITY = 99;
+
+/** Order lifecycle states. */
+export const ORDER_STATUS = Object.freeze({
+  PENDING: 'pending',
+  CONFIRMED: 'confirmed',
+  SHIPPED: 'shipped',
+  DELIVERED: 'delivered',
+  CANCELLED: 'cancelled',
+});
+
+/** All order status values as an array, for schema enums. */
+export const ORDER_STATUS_VALUES = Object.freeze(Object.values(ORDER_STATUS));
+
+/** Statuses each order status may move to. */
+export const ORDER_TRANSITIONS = Object.freeze({
+  pending: ['confirmed', 'cancelled'],
+  confirmed: ['shipped', 'cancelled'],
+  shipped: ['delivered'],
+  delivered: [],
+  cancelled: [],
+});

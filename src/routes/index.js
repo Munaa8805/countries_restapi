@@ -1,7 +1,11 @@
 import { Router } from 'express';
 import mongoose from 'mongoose';
 import authRoutes from './auth.routes.js';
+import cartRoutes from './cart.routes.js';
 import countryRoutes from './country.routes.js';
+import favoriteRoutes from './favorite.routes.js';
+import orderRoutes from './order.routes.js';
+import productRoutes from './product.routes.js';
 import userRoutes from './user.routes.js';
 
 // Root API router, mounted at config.apiPrefix (e.g. /api/v1).
@@ -23,5 +27,9 @@ router.get('/health', (_req, res) => {
 router.use('/auth', authRoutes);
 router.use('/users', userRoutes);
 router.use('/countries', countryRoutes);
+router.use('/products', productRoutes);
+router.use('/cart', cartRoutes);
+router.use('/favorites', favoriteRoutes);
+router.use('/orders', orderRoutes);
 
 export default router;

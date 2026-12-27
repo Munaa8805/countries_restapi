@@ -219,6 +219,8 @@
         <li><a href="#start">Getting started</a></li>
         <li><a href="#auth-flow">Signing in</a></li>
         <li><a href="#countries">Countries</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#shopping">Cart, favorites and orders</a></li>
         <li><a href="#account">Your account</a></li>
         <li><a href="#users">Users</a></li>
         <li><a href="#responses">Responses and errors</a></li>
@@ -246,9 +248,9 @@
         <p>Each refresh token works once. Using an old one again signs out every session that came from the same login, so a stolen token stops working.</p>
 
         <div class="roles">
-          <div class="panel"><h3>User</h3><p>Reads countries and manages their own profile.</p></div>
-          <div class="panel"><h3>Manager</h3><p>Also creates and edits countries and their images, and can view users.</p></div>
-          <div class="panel"><h3>Admin</h3><p>Everything, including deleting countries and managing users.</p></div>
+          <div class="panel"><h3>User</h3><p>Reads countries, shops in the store and manages their own profile.</p></div>
+          <div class="panel"><h3>Manager</h3><p>Also creates and edits countries and products, handles orders, and can view users.</p></div>
+          <div class="panel"><h3>Admin</h3><p>Everything, including deleting countries and products, and managing users.</p></div>
         </div>
       </section>
 
@@ -311,6 +313,78 @@
         </ul>
       </section>
 
+      <section id="products" aria-labelledby="products-title">
+        <h2 class="section-title" id="products-title">Products</h2>
+        <p class="intro">Browse the electronics store without an account. Prices are in US dollars.</p>
+        <ul class="endpoints">
+          <li>
+            <details>
+              <summary><span class="method get">GET</span><span class="path">/products</span><span class="what">List, search and filter products</span><span class="who">Anyone</span></summary>
+              <div class="detail"><p>Filter with <code>category</code>, <code>brand</code>, <code>priceMin</code>, <code>priceMax</code>, <code>ratingMin</code>, <code>inStock</code> and <code>onSale</code>. Also takes <code>search</code>, <code>sort</code>, <code>fields</code>, <code>page</code> and <code>limit</code>.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/products/{id}</span><span class="what">Get a product with images, specifications, stock and rating</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/products/{id}/reviews</span><span class="what">List reviews, newest first</span><span class="who">Anyone</span></div></li>
+          <li>
+            <details>
+              <summary><span class="method post">POST</span><span class="path">/products/{id}/reviews</span><span class="what">Review a product, once per user</span><span class="who">Signed in</span></summary>
+              <div class="detail"><p>Send <code>rating</code> (1 to 5) and an optional <code>comment</code>.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/products/{id}/reviews/{reviewId}</span><span class="what">Delete your review (staff can delete any)</span><span class="who">Signed in</span></div></li>
+          <li>
+            <details>
+              <summary><span class="method post">POST</span><span class="path">/products</span><span class="what">Add a product</span><span class="who">Manager, admin</span></summary>
+              <div class="detail"><p>Required: <code>name</code>, <code>sku</code>, <code>category</code> and <code>price</code>. Optional: <code>brand</code>, <code>description</code>, <code>compareAtPrice</code> (the old price), <code>stock</code>, <code>shipsToday</code> and <code>specifications</code> as a list of <code>label</code> and <code>value</code>.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/products/{id}</span><span class="what">Change only the fields you send</span><span class="who">Manager, admin</span></div></li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/products/{id}</span><span class="what">Delete a product, its images and reviews</span><span class="who">Admin</span></div></li>
+          <li>
+            <details>
+              <summary><span class="method post">POST</span><span class="path">/products/{id}/images</span><span class="what">Add gallery images</span><span class="who">Manager, admin</span></summary>
+              <div class="detail"><p>Send up to 5 files in a field named <code>images</code>. A product can have at most 10. The first is the main image.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/products/{id}/images/{imageId}</span><span class="what">Remove one gallery image</span><span class="who">Manager, admin</span></div></li>
+        </ul>
+      </section>
+
+      <section id="shopping" aria-labelledby="shopping-title">
+        <h2 class="section-title" id="shopping-title">Cart, favorites and orders</h2>
+        <p class="intro">These always act on the account you are signed in with.</p>
+        <ul class="endpoints">
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/cart</span><span class="what">Get your cart with current prices</span><span class="who">Signed in</span></div></li>
+          <li>
+            <details>
+              <summary><span class="method post">POST</span><span class="path">/cart/items</span><span class="what">Add a product to your cart</span><span class="who">Signed in</span></summary>
+              <div class="detail"><p>Send <code>productId</code> and <code>quantity</code> (default 1). Adding a product again increases its quantity.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/cart/items/{productId}</span><span class="what">Set the quantity</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/cart/items/{productId}</span><span class="what">Remove a product from your cart</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/cart</span><span class="what">Empty your cart</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/favorites</span><span class="what">List your favorite products</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method put">PUT</span><span class="path">/favorites/{productId}</span><span class="what">Add a favorite</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/favorites/{productId}</span><span class="what">Remove a favorite</span><span class="who">Signed in</span></div></li>
+          <li>
+            <details>
+              <summary><span class="method post">POST</span><span class="path">/orders</span><span class="what">Order everything in your cart</span><span class="who">Signed in</span></summary>
+              <div class="detail"><p>Send <code>shippingAddress</code> with <code>fullName</code>, <code>phone</code>, <code>line1</code>, <code>city</code> and <code>country</code> (two-letter code); <code>line2</code> and <code>postalCode</code> are optional. If a product is short of stock, nothing is ordered and your cart is kept.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/orders</span><span class="what">List your orders (staff see all)</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/orders/{id}</span><span class="what">Get an order</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/orders/{id}/cancel</span><span class="what">Cancel an order that has not shipped</span><span class="who">Signed in</span></div></li>
+          <li>
+            <details>
+              <summary><span class="method patch">PATCH</span><span class="path">/orders/{id}/status</span><span class="what">Move an order to its next status</span><span class="who">Manager, admin</span></summary>
+              <div class="detail"><p>Orders go from pending to confirmed, shipped and delivered. Pending and confirmed orders can also be cancelled.</p></div>
+            </details>
+          </li>
+        </ul>
+      </section>
+
       <section id="account" aria-labelledby="account-title">
         <h2 class="section-title" id="account-title">Your account</h2>
         <p class="intro">Create an account, sign in and out, and manage your own profile.</p>
@@ -368,8 +442,8 @@
             <tr><td><code>400</code></td><td>The request is malformed, for example invalid JSON or an unsupported file</td></tr>
             <tr><td><code>401</code></td><td>The token is missing, expired or invalid. Refresh it or sign in again</td></tr>
             <tr><td><code>403</code></td><td>Your role isn't allowed to do this</td></tr>
-            <tr><td><code>404</code></td><td>The country, user or route doesn't exist</td></tr>
-            <tr><td><code>409</code></td><td>A name, code or email is already taken</td></tr>
+            <tr><td><code>404</code></td><td>The country, product, order, user or route doesn't exist</td></tr>
+            <tr><td><code>409</code></td><td>A name, code, SKU or email is already taken, or there isn't enough stock</td></tr>
             <tr><td><code>413</code></td><td>The file or body is too large</td></tr>
             <tr><td><code>422</code></td><td>One or more fields failed validation; see <code>errors</code></td></tr>
             <tr><td><code>429</code></td><td>Too many requests. Wait and try again</td></tr>

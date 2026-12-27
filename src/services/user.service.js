@@ -1,3 +1,5 @@
+import { Cart } from '../models/cart.model.js';
+import { Favorite } from '../models/favorite.model.js';
 import { User } from '../models/user.model.js';
 import { ApiError } from '../utils/ApiError.js';
 import { containsRegex, paginate, parseSort } from '../utils/query.js';
@@ -76,7 +78,8 @@ export async function updateUser(id, updates, actor) {
 }
 
 /**
- * Deletes a user, their sessions and their avatar. Admins cannot delete themselves.
+ * Deletes a user, their sessions, cart, favorites and avatar. Orders and reviews are kept.
+ * Admins cannot delete themselves.
  * @param {string} id - Id of the user to delete.
  * @param {object} actor - The admin performing the deletion.
  */
@@ -87,5 +90,6 @@ export async function deleteUser(id, actor) {
   const user = await getUserById(id);
   await user.deleteOne();
   await revokeAllUserTokens(user._id);
+  await Promise.all([Cart.deleteOne({ user: user._id }), Favorite.deleteMany({ user: user._id })]);
   if (user.avatar) await removeImage(user.avatar);
 }
