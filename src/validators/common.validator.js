@@ -32,6 +32,24 @@ export const password = z
 /** A person's display name (2-80 characters). */
 export const personName = z.string().trim().min(2).max(80);
 
+/** Phone number: optional leading +, 7-15 digits, with spaces, dots, dashes or brackets allowed between them. */
+export const phone = z
+  .string()
+  .trim()
+  .max(30)
+  .regex(/^\+?[\d\s().-]+$/, 'Phone number is invalid')
+  .refine((value) => /^\d{7,15}$/.test(value.replace(/\D/g, '')), 'Phone number must have 7 to 15 digits');
+
+/** Postal address. State and zip code are optional because not every country uses them. */
+export const address = z.object({
+  streetAddress: z.string().trim().min(3).max(200),
+  aptSuite: z.string().trim().max(50).optional(),
+  city: z.string().trim().min(1).max(100),
+  state: z.string().trim().max(100).optional(),
+  zipCode: z.string().trim().max(20).optional(),
+  country: z.string().trim().toUpperCase().regex(/^[A-Z]{2}$/, 'country must be an ISO 3166-1 alpha-2 code'),
+});
+
 /**
  * Wraps an object schema so that an empty object is rejected (for PATCH bodies).
  * @param {import('zod').ZodObject} schema - Object schema to wrap.

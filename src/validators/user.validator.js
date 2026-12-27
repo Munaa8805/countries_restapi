@@ -1,6 +1,16 @@
 import { z } from 'zod';
 import { ROLE_VALUES } from '../constants/index.js';
-import { booleanQuery, email, idParamSchema, nonEmpty, paginationQuery, password, personName } from './common.validator.js';
+import {
+  address,
+  booleanQuery,
+  email,
+  idParamSchema,
+  nonEmpty,
+  paginationQuery,
+  password,
+  personName,
+  phone,
+} from './common.validator.js';
 
 /** GET /users: pagination plus role and active-status filters. */
 export const listUsersSchema = {
@@ -20,19 +30,23 @@ export const createUserSchema = {
     name: personName,
     email,
     password,
+    phone: phone.nullable().optional(),
+    address: address.nullable().optional(),
     role: z.enum(ROLE_VALUES).optional(),
     isActive: z.boolean().optional(),
     isEmailVerified: z.boolean().optional(),
   }),
 };
 
-/** PATCH /users/:id (admin): update any subset of account fields (at least one). */
+/** PATCH /users/:id (admin): update any subset of account fields (at least one). A new address replaces the old one; null removes a phone or address. */
 export const updateUserSchema = {
   params: idParamSchema,
   body: nonEmpty(
     z.object({
       name: personName.optional(),
       email: email.optional(),
+      phone: phone.nullable().optional(),
+      address: address.nullable().optional(),
       role: z.enum(ROLE_VALUES).optional(),
       isActive: z.boolean().optional(),
       isEmailVerified: z.boolean().optional(),

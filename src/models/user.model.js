@@ -2,6 +2,7 @@ import bcrypt from 'bcrypt';
 import mongoose from 'mongoose';
 import { config } from '../config/environment.js';
 import { ROLE_VALUES, ROLES } from '../constants/index.js';
+import { addressSchema } from './address.schema.js';
 import { imageSchema } from './image.schema.js';
 
 // Fields that must never appear in JSON responses.
@@ -35,6 +36,10 @@ const userSchema = new mongoose.Schema(
     role: { type: String, enum: ROLE_VALUES, default: ROLES.USER, index: true },
     // Profile picture.
     avatar: { type: imageSchema, default: null },
+    // Contact phone number; null until the user adds one.
+    phone: { type: String, trim: true, maxlength: 30, default: null },
+    // Postal address; null until the user adds one.
+    address: { type: addressSchema, default: null },
     // Disabled accounts cannot log in.
     isActive: { type: Boolean, default: true },
     // Whether the email address has been confirmed.

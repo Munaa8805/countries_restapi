@@ -284,6 +284,64 @@ describe('PATCH /auth/me', () => {
   });
 });
 
+describe('phone on PATCH /auth/me', () => {
+  it('is null at first, then saves and removes the phone number', async () => {
+    const { accessToken } = await loginAs(app);
+    const patch = (phone) => request(app).patch(`${api}/me`).set(bearer(accessToken)).send({ phone });
+    const saved = async () => (await request(app).get(`${api}/me`).set(bearer(accessToken))).body.data.user.phone;
+    expect(await saved()).toBeNull();
+
+    expect((await patch(' +976 9911-2233 ')).status).toBe(200);
+    expect(await saved()).toBe('+976 9911-2233');
+
+    for (const bad of ['', '12345', 'call me', '1234567890123456', 99112233]) {
+      const res = await patch(bad);
+      expect(res.status).toBe(422);
+      expect(res.body.errors[0].field).toBe('body.phone');
+    }
+    expect(await saved()).toBe('+976 9911-2233');
+
+    expect((await patch(null)).status).toBe(200);
+    expect(await saved()).toBeNull();
+  });
+});
+
+describe('address on PATCH /auth/me', () => {
+  const address = { streetAddress: '1 Main Street', aptSuite: 'Apt 4B', city: 'Boston', state: 'MA', zipCode: '02108', country: 'us' };
+
+  it('is null at first, then saves, replaces and removes the address', async () => {
+    const { accessToken } = await loginAs(app);
+    const patch = (body) => request(app).patch(`${api}/me`).set(bearer(accessToken)).send(body);
+    const saved = async () => (await request(app).get(`${api}/me`).set(bearer(accessToken))).body.data.user.address;
+    expect(await saved()).toBeNull();
+
+    expect((await patch({ address })).status).toBe(200);
+    expect(await saved()).toEqual({ ...address, country: 'US' });
+
+    // Changing another field leaves the address alone.
+    await patch({ name: 'Renamed User' });
+    expect(await saved()).toEqual({ ...address, country: 'US' });
+
+    // A new address must not keep the old apartment, state or zip code.
+    const moved = { streetAddress: '5 Peace Avenue', city: 'Ulaanbaatar', country: 'MN' };
+    expect((await patch({ address: moved })).status).toBe(200);
+    expect(await saved()).toEqual(moved);
+
+    expect((await patch({ address: null })).status).toBe(200);
+    expect(await saved()).toBeNull();
+  });
+
+  it('rejects an incomplete address or a bad country code', async () => {
+    const { accessToken } = await loginAs(app);
+    const res = await request(app)
+      .patch(`${api}/me`)
+      .set(bearer(accessToken))
+      .send({ address: { streetAddress: '1 Main Street', country: 'USA' } });
+    expect(res.status).toBe(422);
+    expect(res.body.errors.map((e) => e.field).sort()).toEqual(['body.address.city', 'body.address.country']);
+  });
+});
+
 describe('refresh token source precedence', () => {
   it('prefers a token in the body over a stale cookie', async () => {
     const agent = request.agent(app);

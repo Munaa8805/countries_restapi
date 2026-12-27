@@ -55,6 +55,39 @@ describe('admin user management', () => {
     expect(res.body.data.password).toBeUndefined();
   });
 
+  it('sets a phone number when creating and updating a user', async () => {
+    const created = await request(app)
+      .post(api)
+      .set(bearer(admin.accessToken))
+      .send({ name: 'Pat Phone', email: 'pat@example.com', password: 'Password1', phone: '(555) 010-0199' });
+    expect(created.status).toBe(201);
+    expect(created.body.data.phone).toBe('(555) 010-0199');
+
+    const updated = await request(app)
+      .patch(`${api}/${created.body.data._id}`)
+      .set(bearer(admin.accessToken))
+      .send({ phone: '+15550100123' });
+    expect(updated.status).toBe(200);
+    expect(updated.body.data.phone).toBe('+15550100123');
+  });
+
+  it('sets an address when creating and updating a user', async () => {
+    const address = { streetAddress: '1 Main Street', city: 'Boston', state: 'MA', zipCode: '02108', country: 'US' };
+    const created = await request(app)
+      .post(api)
+      .set(bearer(admin.accessToken))
+      .send({ name: 'Ann Address', email: 'ann@example.com', password: 'Password1', address });
+    expect(created.status).toBe(201);
+    expect(created.body.data.address).toEqual(address);
+
+    const updated = await request(app)
+      .patch(`${api}/${created.body.data._id}`)
+      .set(bearer(admin.accessToken))
+      .send({ address: { ...address, aptSuite: 'Suite 9' } });
+    expect(updated.status).toBe(200);
+    expect(updated.body.data.address).toEqual({ ...address, aptSuite: 'Suite 9' });
+  });
+
   it('rejects a duplicate email', async () => {
     const existing = await createUser();
     const res = await request(app)

@@ -64,6 +64,18 @@ export const openApiSpec = {
         type: 'object',
         properties: { _id: { type: 'string' }, url: { type: 'string', format: 'uri' }, publicId: { type: 'string' } },
       },
+      Address: {
+        type: 'object',
+        required: ['streetAddress', 'city', 'country'],
+        properties: {
+          streetAddress: { type: 'string', minLength: 3, maxLength: 200, example: '1 Main Street' },
+          aptSuite: { type: 'string', maxLength: 50, example: 'Apt 4B' },
+          city: { type: 'string', maxLength: 100, example: 'Springfield' },
+          state: { type: 'string', maxLength: 100, example: 'IL' },
+          zipCode: { type: 'string', maxLength: 20, example: '62701' },
+          country: { type: 'string', pattern: '^[A-Z]{2}$', description: 'ISO 3166-1 alpha-2', example: 'US' },
+        },
+      },
       User: {
         type: 'object',
         properties: {
@@ -72,6 +84,8 @@ export const openApiSpec = {
           email: { type: 'string', format: 'email', example: 'jane@example.com' },
           role: { type: 'string', enum: ROLE_VALUES },
           avatar: { allOf: [ref('Image')], nullable: true },
+          phone: { type: 'string', nullable: true, example: '+1 555 010 0199' },
+          address: { allOf: [ref('Address')], nullable: true },
           isActive: { type: 'boolean' },
           isEmailVerified: { type: 'boolean' },
           lastLoginAt: { type: 'string', format: 'date-time' },
@@ -317,8 +331,9 @@ export const openApiSpec = {
       patch: {
         tags: ['Auth'],
         summary: 'Update the authenticated user profile',
+        description: 'A new address replaces the old one completely. Send null to remove the phone or address.',
         security: secured,
-        requestBody: { required: true, content: json({ type: 'object', properties: { name: { type: 'string' } } }) },
+        requestBody: { required: true, content: json({ type: 'object', properties: { name: { type: 'string' }, phone: { type: 'string', nullable: true, example: '+1 555 010 0199' }, address: { allOf: [ref('Address')], nullable: true } } }) },
         responses: {
           200: success('Profile updated', { type: 'object', properties: { user: ref('User') } }),
           401: errorResponse('Unauthorized'),
@@ -396,6 +411,8 @@ export const openApiSpec = {
                 name: { type: 'string' },
                 email: { type: 'string' },
                 password: { type: 'string' },
+                phone: { type: 'string', nullable: true, example: '+1 555 010 0199' },
+                address: { allOf: [ref('Address')], nullable: true },
                 role: { type: 'string', enum: ROLE_VALUES },
                 isActive: { type: 'boolean' },
                 isEmailVerified: { type: 'boolean' },
@@ -431,6 +448,8 @@ export const openApiSpec = {
             properties: {
               name: { type: 'string' },
               email: { type: 'string' },
+              phone: { type: 'string', nullable: true, example: '+1 555 010 0199' },
+              address: { allOf: [ref('Address')], nullable: true },
               role: { type: 'string', enum: ROLE_VALUES },
               isActive: { type: 'boolean' },
               isEmailVerified: { type: 'boolean' },

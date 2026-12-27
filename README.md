@@ -220,7 +220,7 @@ Base URL: `/api/v1`. 🔒 means `Authorization: Bearer <accessToken>` is require
 | POST | `/auth/verify-email` | `{ token }` |
 | POST | `/auth/resend-verification` | `{ email }` |
 | GET 🔒 | `/auth/me` | Current user |
-| PATCH 🔒 | `/auth/me` | Update profile (`name`) |
+| PATCH 🔒 | `/auth/me` | Update profile (`name`, `phone`, `address`) |
 | PATCH 🔒 | `/auth/me/avatar` | multipart `avatar` (replaces the old one) |
 | PATCH 🔒 | `/auth/change-password` | `{ currentPassword, newPassword }` |
 
@@ -231,8 +231,12 @@ Base URL: `/api/v1`. 🔒 means `Authorization: Bearer <accessToken>` is require
 | GET | `/users` | admin, manager | `page`, `limit`, `sort`, `search`, `role`, `isActive` |
 | GET | `/users/:id` | admin, manager | |
 | POST | `/users` | admin | Create a user with any role |
-| PATCH | `/users/:id` | admin | `name`, `email`, `role`, `isActive`, `isEmailVerified` |
+| PATCH | `/users/:id` | admin | `name`, `email`, `phone`, `address`, `role`, `isActive`, `isEmailVerified` |
 | DELETE | `/users/:id` | admin | 204 |
+
+`phone` is 7 to 15 digits with an optional leading `+`; spaces, dots, dashes and brackets are allowed. `null` removes it.
+
+`address` is `{ streetAddress, aptSuite, city, state, zipCode, country }`. `streetAddress`, `city` and `country` (two-letter code, e.g. `US`) are required; the rest are optional. Updating it replaces the whole address, and `null` removes it.
 
 ### Countries
 
