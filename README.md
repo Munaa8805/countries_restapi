@@ -12,7 +12,7 @@ It is designed to be consumed by web (React) and mobile (React Native) clients.
 - **Auth:** register, login, logout, refresh-token rotation with reuse detection, forgot/reset password, email verification, profile, avatar upload, change password
 - **RBAC:** `admin`, `manager`, `user`
 - **Countries:** full CRUD (`PUT` replace and `PATCH` update), search, filtering, sorting, field selection and pagination, lookup by ISO code, flag and gallery images
-- **Electronics store:** products with specs, sale prices, stock and image galleries, reviews, favorites, cart, and orders with stock control
+- **Electronics store:** products with specs, sale prices, stock and image galleries, reviews, favorites, cart, saved cards (display details only), and orders with stock control
 - **Users:** admin management, with read access for managers
 - **Security:** Helmet, CORS allow-list, rate limiting (global plus stricter on auth), body size limits, NoSQL-injection protection, bcrypt, hashed reset/verification/refresh tokens, magic-byte image validation, httpOnly refresh cookie
 - **Consistent responses:** `{ success, message, data, pagination }` / `{ success, message, errors }`
@@ -194,7 +194,7 @@ tests/               Jest + Supertest integration tests
 | Create / update countries, manage images | | | ✅ | ✅ |
 | Delete countries | | | | ✅ |
 | Read products and reviews | ✅ | ✅ | ✅ | ✅ |
-| Cart, favorites, own orders, write reviews | | ✅ | ✅ | ✅ |
+| Cart, favorites, own saved cards, own orders, write reviews | | ✅ | ✅ | ✅ |
 | Create / update products, see all orders, change order status | | | ✅ | ✅ |
 | Delete products | | | | ✅ |
 | Own profile (`/auth/me`) | | ✅ | ✅ | ✅ |
@@ -288,10 +288,16 @@ Base URL: `/api/v1`. 🔒 means `Authorization: Bearer <accessToken>` is require
 | PATCH, DELETE 🔒 | `/cart/items/:productId` | any | `{ quantity }` / remove |
 | GET 🔒 | `/favorites` | any | |
 | PUT, DELETE 🔒 | `/favorites/:productId` | any | Safe to repeat |
+| GET 🔒 | `/cards`, `/cards/:id` | any | Own saved cards, default first |
+| POST 🔒 | `/cards` | any | `{ cardholderName, brand, last4, expMonth, expYear, isDefault? }`, at most 10 |
+| PATCH 🔒 | `/cards/:id` | any | `cardholderName`, `expMonth`, `expYear`, `isDefault: true` |
+| DELETE 🔒 | `/cards/:id` | any | The newest remaining card becomes the default |
 | POST 🔒 | `/orders` | any | `{ shippingAddress }`; orders the whole cart |
 | GET 🔒 | `/orders`, `/orders/:id` | any | Own orders; staff see all |
 | POST 🔒 | `/orders/:id/cancel` | owner, admin, manager | Before shipping; restocks |
 | PATCH 🔒 | `/orders/:id/status` | admin, manager | `pending → confirmed → shipped → delivered`, or `cancelled` |
+
+Saved cards are for display only and cannot be charged. The full card number and CVV are never stored, and requests that contain them are refused. `brand` is `visa`, `mastercard`, `amex` or `discover`.
 
 Prices are in USD. Orders do not take payment, and totals do not include tax or shipping fees.
 
@@ -350,7 +356,7 @@ Status codes: 200, 201, 204, 400 (bad input or malformed JSON or file), 401, 403
 - Configure Cloudinary. Local disk storage does not survive across multiple instances or ephemeral filesystems.
 - Configure SMTP if password reset or verification is needed
 - Change the seed admin password
-- Indexes are created automatically only outside production. Create them once with `Model.syncIndexes()` or through Atlas. `npm run seed:products` creates the store's indexes, including the unique ones for SKUs, carts, reviews and favorites.
+- Indexes are created automatically only outside production. Create them once with `Model.syncIndexes()` or through Atlas. `npm run seed:products` creates the store's indexes, including the unique ones for SKUs, carts, reviews, favorites and saved cards.
 
 ## License
 

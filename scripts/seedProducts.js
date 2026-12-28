@@ -7,6 +7,7 @@
  */
 import fs from 'node:fs/promises';
 import { connectDatabase, disconnectDatabase } from '../src/config/database.js';
+import { Card } from '../src/models/card.model.js';
 import { Cart } from '../src/models/cart.model.js';
 import { Favorite } from '../src/models/favorite.model.js';
 import { Order } from '../src/models/order.model.js';
@@ -17,7 +18,7 @@ import { logger } from '../src/utils/logger.js';
 /** Connects, creates indexes (not automatic in production), then adds missing products. */
 async function seed() {
   await connectDatabase();
-  await Promise.all([Product, Review, Favorite, Cart, Order].map((model) => model.createIndexes()));
+  await Promise.all([Product, Review, Favorite, Cart, Card, Order].map((model) => model.createIndexes()));
 
   // Sample products from the data file.
   const products = JSON.parse(await fs.readFile(new URL('../data/products.json', import.meta.url), 'utf8'));

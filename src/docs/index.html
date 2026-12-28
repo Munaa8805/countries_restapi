@@ -220,7 +220,10 @@
         <li><a href="#auth-flow">Signing in</a></li>
         <li><a href="#countries">Countries</a></li>
         <li><a href="#products">Products</a></li>
-        <li><a href="#shopping">Cart, favorites and orders</a></li>
+        <li><a href="#cart">Cart</a></li>
+        <li><a href="#favorites">Favorites</a></li>
+        <li><a href="#cards">Cards</a></li>
+        <li><a href="#orders">Orders</a></li>
         <li><a href="#account">Your account</a></li>
         <li><a href="#users">Users</a></li>
         <li><a href="#responses">Responses and errors</a></li>
@@ -350,9 +353,9 @@
         </ul>
       </section>
 
-      <section id="shopping" aria-labelledby="shopping-title">
-        <h2 class="section-title" id="shopping-title">Cart, favorites and orders</h2>
-        <p class="intro">These always act on the account you are signed in with.</p>
+      <section id="cart" aria-labelledby="cart-title">
+        <h2 class="section-title" id="cart-title">Cart</h2>
+        <p class="intro">The products you are about to order, with current prices.</p>
         <ul class="endpoints">
           <li><div class="endpoint"><span class="method get">GET</span><span class="path">/cart</span><span class="what">Get your cart with current prices</span><span class="who">Signed in</span></div></li>
           <li>
@@ -364,9 +367,40 @@
           <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/cart/items/{productId}</span><span class="what">Set the quantity</span><span class="who">Signed in</span></div></li>
           <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/cart/items/{productId}</span><span class="what">Remove a product from your cart</span><span class="who">Signed in</span></div></li>
           <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/cart</span><span class="what">Empty your cart</span><span class="who">Signed in</span></div></li>
+        </ul>
+      </section>
+
+      <section id="favorites" aria-labelledby="favorites-title">
+        <h2 class="section-title" id="favorites-title">Favorites</h2>
+        <p class="intro">Products you have marked with the heart button.</p>
+        <ul class="endpoints">
           <li><div class="endpoint"><span class="method get">GET</span><span class="path">/favorites</span><span class="what">List your favorite products</span><span class="who">Signed in</span></div></li>
           <li><div class="endpoint"><span class="method put">PUT</span><span class="path">/favorites/{productId}</span><span class="what">Add a favorite</span><span class="who">Signed in</span></div></li>
           <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/favorites/{productId}</span><span class="what">Remove a favorite</span><span class="who">Signed in</span></div></li>
+        </ul>
+      </section>
+
+      <section id="cards" aria-labelledby="cards-title">
+        <h2 class="section-title" id="cards-title">Cards</h2>
+        <p class="intro">Your saved cards. They are for display only and cannot be charged.</p>
+        <ul class="endpoints">
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/cards</span><span class="what">List your saved cards</span><span class="who">Signed in</span></div></li>
+          <li>
+            <details>
+              <summary><span class="method post">POST</span><span class="path">/cards</span><span class="what">Save a card</span><span class="who">Signed in</span></summary>
+              <div class="detail"><p>Send <code>cardholderName</code>, <code>brand</code> (such as <code>visa</code>), <code>last4</code>, <code>expMonth</code> and <code>expYear</code>. Never send the full card number or CVV; they are refused. Saved cards are for display and cannot be charged.</p></div>
+            </details>
+          </li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/cards/{id}</span><span class="what">Get a saved card</span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/cards/{id}</span><span class="what">Change the name or expiry date, or set <code>isDefault: true</code></span><span class="who">Signed in</span></div></li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/cards/{id}</span><span class="what">Delete a saved card</span><span class="who">Signed in</span></div></li>
+        </ul>
+      </section>
+
+      <section id="orders" aria-labelledby="orders-title">
+        <h2 class="section-title" id="orders-title">Orders</h2>
+        <p class="intro">Order what is in your cart, then follow the order until it is delivered.</p>
+        <ul class="endpoints">
           <li>
             <details>
               <summary><span class="method post">POST</span><span class="path">/orders</span><span class="what">Order everything in your cart</span><span class="who">Signed in</span></summary>

@@ -1,4 +1,4 @@
-import { ORDER_STATUS_VALUES, PRODUCT_CATEGORIES } from '../constants/index.js';
+import { CARD_BRANDS, ORDER_STATUS_VALUES, PRODUCT_CATEGORIES } from '../constants/index.js';
 import { errorResponse, idParam, json, pageParams, ref, secured, success } from './helpers.js';
 
 const string = { type: 'string' };
@@ -31,14 +31,46 @@ const productExample = {
 
 const addressExample = { fullName: 'Jane Doe', phone: '+1 555 0100', line1: '1 Main Street', city: 'Springfield', postalCode: '12345', country: 'US' };
 
+const cardExample = { cardholderName: 'Jane Doe', brand: 'visa', last4: '4242', expMonth: 12, expYear: 2030 };
+const editableCardFields = {
+  cardholderName: string,
+  expMonth: { type: 'integer', minimum: 1, maximum: 12 },
+  expYear: integer,
+  isDefault: { type: 'boolean', enum: [true], description: 'Make this the default card' },
+};
+
 export const storeTags = [
   { name: 'Products', description: 'Electronics catalogue, images and reviews' },
   { name: 'Cart', description: "The signed-in user's cart" },
   { name: 'Favorites', description: "The signed-in user's favorite products" },
+  { name: 'Cards', description: "The signed-in user's saved cards, for display only. Never send the full card number or CVV" },
   { name: 'Orders', description: 'Checkout and order tracking' },
 ];
 
 export const storeSchemas = {
+  CardInput: {
+    type: 'object',
+    additionalProperties: false,
+    required: ['cardholderName', 'brand', 'last4', 'expMonth', 'expYear'],
+    properties: { ...editableCardFields, brand: { type: 'string', enum: CARD_BRANDS }, last4: { type: 'string', pattern: '^\\d{4}$' } },
+    example: cardExample,
+  },
+  Card: {
+    type: 'object',
+    properties: {
+      _id: string,
+      user: string,
+      cardholderName: string,
+      brand: { type: 'string', enum: CARD_BRANDS },
+      last4: string,
+      expMonth: integer,
+      expYear: integer,
+      isDefault: { type: 'boolean' },
+      isExpired: { type: 'boolean' },
+      createdAt: dateTime,
+      updatedAt: dateTime,
+    },
+  },
   ProductInput: {
     type: 'object',
     required: ['name', 'sku', 'category', 'price'],
@@ -269,6 +301,29 @@ export const storePaths = {
     parameters: [productIdParam],
     put: { tags: ['Favorites'], summary: 'Add a favorite', security: secured, responses: { 204: noContent, ...authErrors, 404: errorResponse('NotFound') } },
     delete: { tags: ['Favorites'], summary: 'Remove a favorite', security: secured, responses: { 204: noContent, ...authErrors } },
+  },
+  '/cards': {
+    get: { tags: ['Cards'], summary: 'List your saved cards, default first', security: secured, responses: { 200: success('Cards', { type: 'array', items: ref('Card') }), 401: errorResponse('Unauthorized') } },
+    post: {
+      tags: ['Cards'],
+      summary: 'Save a card (at most 10)',
+      description: 'Your first card becomes the default. Unknown fields, such as a full card number or CVV, are refused.',
+      security: secured,
+      requestBody: body(ref('CardInput'), cardExample),
+      responses: { 201: success('Card saved', ref('Card')), ...authErrors, 409: errorResponse('Conflict') },
+    },
+  },
+  '/cards/{id}': {
+    parameters: [idParam],
+    get: { tags: ['Cards'], summary: 'Get a saved card', security: secured, responses: { 200: success('Card', ref('Card')), ...authErrors, 404: errorResponse('NotFound') } },
+    patch: {
+      tags: ['Cards'],
+      summary: 'Change the name or expiry date, or make it the default',
+      security: secured,
+      requestBody: body({ type: 'object', additionalProperties: false, properties: editableCardFields }, { isDefault: true }),
+      responses: { 200: success('Card updated', ref('Card')), ...authErrors, 404: errorResponse('NotFound'), 409: errorResponse('Conflict') },
+    },
+    delete: { tags: ['Cards'], summary: 'Delete a saved card', security: secured, responses: { 204: noContent, ...authErrors, 404: errorResponse('NotFound') } },
   },
   '/orders': {
     get: {

@@ -90,3 +90,9 @@ export const ORDER_TRANSITIONS = Object.freeze({
   delivered: [],
   cancelled: [],
 });
+
+/** Allowed values for a saved card's `brand` field. */
+export const CARD_BRANDS = Object.freeze(['visa', 'mastercard', 'amex', 'discover']);
+
+/** Most cards one user can save. */
+export const MAX_SAVED_CARDS = 10;

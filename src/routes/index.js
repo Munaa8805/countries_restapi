@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import mongoose from 'mongoose';
 import authRoutes from './auth.routes.js';
+import cardRoutes from './card.routes.js';
 import cartRoutes from './cart.routes.js';
 import countryRoutes from './country.routes.js';
 import favoriteRoutes from './favorite.routes.js';
@@ -29,6 +30,7 @@ router.use('/users', userRoutes);
 router.use('/countries', countryRoutes);
 router.use('/products', productRoutes);
 router.use('/cart', cartRoutes);
+router.use('/cards', cardRoutes);
 router.use('/favorites', favoriteRoutes);
 router.use('/orders', orderRoutes);
 
