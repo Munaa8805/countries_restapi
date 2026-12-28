@@ -1,4 +1,4 @@
-import { CARD_BRANDS, ORDER_STATUS_VALUES, PRODUCT_CATEGORIES } from '../constants/index.js';
+import { CARD_BRANDS, ORDER_STATUS_VALUES } from '../constants/index.js';
 import { errorResponse, idParam, json, pageParams, ref, secured, success } from './helpers.js';
 
 const string = { type: 'string' };
@@ -40,6 +40,7 @@ const editableCardFields = {
 };
 
 export const storeTags = [
+  { name: 'Categories', description: 'Product categories' },
   { name: 'Products', description: 'Electronics catalogue, images and reviews' },
   { name: 'Cart', description: "The signed-in user's cart" },
   { name: 'Favorites', description: "The signed-in user's favorite products" },
@@ -47,7 +48,19 @@ export const storeTags = [
   { name: 'Orders', description: 'Checkout and order tracking' },
 ];
 
+const categoryExample = { name: 'Drones', description: 'Camera drones and accessories' };
+
 export const storeSchemas = {
+  CategoryInput: {
+    type: 'object',
+    required: ['name'],
+    properties: { name: { type: 'string', minLength: 2, maxLength: 50, description: 'Unique, ignoring case' }, description: { type: 'string', maxLength: 500 } },
+    example: categoryExample,
+  },
+  Category: {
+    type: 'object',
+    properties: { _id: string, name: string, description: string, productCount: integer, createdAt: dateTime, updatedAt: dateTime },
+  },
   CardInput: {
     type: 'object',
     additionalProperties: false,
@@ -73,12 +86,13 @@ export const storeSchemas = {
   },
   ProductInput: {
     type: 'object',
-    required: ['name', 'sku', 'category', 'price'],
+    required: ['name', 'sku', 'price'],
     properties: {
       name: string,
       sku: { type: 'string', pattern: '^[A-Z0-9-]{3,40}$', description: 'Unique stock keeping unit' },
       brand: string,
-      category: { type: 'string', enum: PRODUCT_CATEGORIES },
+      category: { type: 'string', description: 'Name of an existing category (see GET /categories). Send category or categoryId' },
+      categoryId: { type: 'string', description: 'Id of an existing category. The API fills in whichever of the two you leave out' },
       description: string,
       price: { type: 'number', minimum: 0, description: 'At most 2 decimals' },
       compareAtPrice: { type: 'number', nullable: true, description: 'Old price; must be greater than price' },
@@ -164,6 +178,33 @@ export const storeSchemas = {
 };
 
 export const storePaths = {
+  '/categories': {
+    get: { tags: ['Categories'], summary: 'List all categories with their number of products', responses: { 200: success('Categories', { type: 'array', items: ref('Category') }) } },
+    post: {
+      tags: ['Categories'],
+      summary: 'Create a category (admin, manager)',
+      security: secured,
+      requestBody: body(ref('CategoryInput'), categoryExample),
+      responses: { 201: success('Category created', ref('Category')), ...staffErrors, 409: errorResponse('Conflict') },
+    },
+  },
+  '/categories/{id}': {
+    parameters: [idParam],
+    get: { tags: ['Categories'], summary: 'Get a category', responses: { 200: success('Category', ref('Category')), 404: errorResponse('NotFound'), 422: errorResponse('ValidationError') } },
+    patch: {
+      tags: ['Categories'],
+      summary: 'Update a category; renaming it also updates its products (admin, manager)',
+      security: secured,
+      requestBody: body({ type: 'object', description: 'Any subset of CategoryInput' }, { name: 'Camera drones' }),
+      responses: { 200: success('Category updated', ref('Category')), ...staffErrors, 404: errorResponse('NotFound'), 409: errorResponse('Conflict') },
+    },
+    delete: {
+      tags: ['Categories'],
+      summary: 'Delete a category that has no products (admin)',
+      security: secured,
+      responses: { 204: noContent, ...staffErrors, 404: errorResponse('NotFound'), 409: errorResponse('Conflict') },
+    },
+  },
   '/products': {
     get: {
       tags: ['Products'],
@@ -172,7 +213,9 @@ export const storePaths = {
         ...pageParams,
         { name: 'sort', in: 'query', schema: { type: 'string', example: '-ratingAverage,price' }, description: 'name, price, stock, ratingAverage, ratingCount, createdAt, updatedAt' },
         { name: 'fields', in: 'query', schema: { type: 'string', example: 'name,price,images' } },
-        { name: 'category', in: 'query', schema: { type: 'string', enum: PRODUCT_CATEGORIES } },
+        { name: 'category', in: 'query', schema: { type: 'string', example: 'Audio' }, description: 'Category name' },
+        { name: 'categoryId', in: 'query', schema: { type: 'string' }, description: 'Category id. Use only one of category, categoryId and sameCategoryAs' },
+        { name: 'sameCategoryAs', in: 'query', schema: { type: 'string' }, description: 'Product id: lists the other products in its category' },
         { name: 'brand', in: 'query', schema: string },
         { name: 'priceMin', in: 'query', schema: number },
         { name: 'priceMax', in: 'query', schema: number },
@@ -180,7 +223,7 @@ export const storePaths = {
         { name: 'inStock', in: 'query', schema: { type: 'boolean' } },
         { name: 'onSale', in: 'query', schema: { type: 'boolean' } },
       ],
-      responses: { 200: success('Products', { type: 'array', items: ref('Product') }, { paginated: true }), 422: errorResponse('ValidationError') },
+      responses: { 200: success('Products', { type: 'array', items: ref('Product') }, { paginated: true }), 404: errorResponse('NotFound'), 422: errorResponse('ValidationError') },
     },
     post: {
       tags: ['Products'],

@@ -2,6 +2,7 @@ import request from 'supertest';
 import { createApp } from '../src/app.js';
 import { ROLES } from '../src/constants/index.js';
 import { Cart } from '../src/models/cart.model.js';
+import { Category } from '../src/models/category.model.js';
 import { Order } from '../src/models/order.model.js';
 import { Product } from '../src/models/product.model.js';
 import { clearTestDatabase, setupTestDatabase, teardownTestDatabase } from './helpers/db.js';
@@ -11,6 +12,7 @@ const app = createApp();
 const api = '/api/v1';
 
 beforeAll(setupTestDatabase);
+beforeEach(() => Category.create([{ name: 'Audio' }, { name: 'Accessories' }]));
 afterEach(clearTestDatabase);
 afterAll(teardownTestDatabase);
 
@@ -68,10 +70,30 @@ describe('Products', () => {
     expect(await skus('onSale=true')).toEqual(['AUD-PULSE-ANC']);
     expect(await skus('onSale=false&sort=price')).toEqual(['PHN-OLD', 'ACC-TRIO']);
     expect(await skus('search=trio')).toEqual(['ACC-TRIO']);
-    expect((await send('get', '/products?category=Food')).status).toBe(422);
+    expect(await skus('category=Food')).toEqual([]);
 
     const [picked] = (await send('get', '/products?fields=name&category=Audio')).body.data;
     expect(picked).toEqual({ _id: expect.any(String), name: 'Pulse ANC Headphones', currency: 'USD' });
+  });
+
+  it('lists the other products in the same category', async () => {
+    const [current] = await Product.create([
+      headphones(),
+      headphones({ name: 'Buds', sku: 'AUD-BUDS', price: 99 }),
+      headphones({ name: 'Speaker', sku: 'AUD-SPEAKER', price: 149, stock: 0 }),
+      stand(),
+    ]);
+    const list = (query) => send('get', `/products?sameCategoryAs=${query}`);
+    const skus = async (query) => (await list(query)).body.data.map((p) => p.sku);
+
+    expect(await skus(`${current._id}&sort=price`)).toEqual(['AUD-BUDS', 'AUD-SPEAKER']);
+    expect(await skus(`${current._id}&inStock=true`)).toEqual(['AUD-BUDS']);
+    const page = await list(`${current._id}&limit=1`);
+    expect(page.body.pagination).toMatchObject({ total: 2, totalPages: 2 });
+
+    expect((await list('6650f1c2a1b2c3d4e5f60718')).status).toBe(404);
+    expect((await list('not-an-id')).status).toBe(422);
+    expect((await list(`${current._id}&category=Audio`)).status).toBe(422);
   });
 
   it('lets managers create and edit, and only admins delete', async () => {

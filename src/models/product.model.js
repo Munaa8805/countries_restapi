@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import { PRODUCT_CATEGORIES, STORE_CURRENCY } from '../constants/index.js';
+import { STORE_CURRENCY } from '../constants/index.js';
 import { imageSchema } from './image.schema.js';
 
 /** One row of the specifications table, e.g. { label: 'Weight', value: '254 g' }. */
@@ -20,8 +20,10 @@ const productSchema = new mongoose.Schema(
     sku: { type: String, required: true, unique: true, uppercase: true, trim: true, match: /^[A-Z0-9-]{3,40}$/ },
     // Manufacturer or brand name.
     brand: { type: String, trim: true, maxlength: 80 },
-    // Store category, one of PRODUCT_CATEGORIES.
-    category: { type: String, required: true, enum: PRODUCT_CATEGORIES },
+    // Name of a Category; checked by the product service.
+    category: { type: String, required: true, trim: true, maxlength: 50 },
+    // Id of the same Category.
+    categoryId: { type: mongoose.Schema.Types.ObjectId, ref: 'Category', index: true },
     // Overview text on the product page.
     description: { type: String, trim: true, maxlength: 5000 },
     // Current selling price.

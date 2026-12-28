@@ -6,6 +6,7 @@ import { Review } from '../models/review.model.js';
 import { ApiError } from '../utils/ApiError.js';
 import { containsRegex, paginate, parseFields, parseSort } from '../utils/query.js';
 import { SELECTABLE_PRODUCT_FIELDS, SORTABLE_PRODUCT_FIELDS } from '../validators/product.validator.js';
+import { resolveCategory } from './category.service.js';
 import { removeImage, removeImages, uploadImages } from './storage/index.js';
 
 /** Maximum number of gallery images per product. */
@@ -21,6 +22,7 @@ function buildFilter(query) {
   // Filter accumulated from the provided query params.
   const filter = {};
   if (query.category) filter.category = query.category;
+  if (query.categoryId) filter.categoryId = query.categoryId;
   if (query.brand) filter.brand = containsRegex(query.brand);
   if (query.ratingMin !== undefined) filter.ratingAverage = mongoose.trusted({ $gte: query.ratingMin });
   if (query.inStock !== undefined) filter.stock = query.inStock ? mongoose.trusted({ $gt: 0 }) : 0;
@@ -44,11 +46,19 @@ function buildFilter(query) {
 
 /**
  * Lists products with filtering, sorting, field selection and pagination.
+ * `sameCategoryAs` lists the other products in that product's category (404 if it does not exist).
  * @param {object} query - Validated query params.
  * @returns {Promise<{items: object[], pagination: object}>}
  */
 export async function listProducts(query) {
-  return paginate(Product, buildFilter(query), {
+  const filter = buildFilter(query);
+  if (query.sameCategoryAs) {
+    // The product being viewed, left out of its own results.
+    const product = await getProductById(query.sameCategoryAs);
+    filter.category = product.category;
+    filter._id = mongoose.trusted({ $ne: product._id });
+  }
+  return paginate(Product, filter, {
     page: query.page,
     limit: query.limit,
     sort: parseSort(query.sort, SORTABLE_PRODUCT_FIELDS, { createdAt: -1, _id: 1 }),
@@ -74,7 +84,7 @@ export async function getProductById(id) {
  * @returns {Promise<object>} The new product.
  */
 export async function createProduct(data) {
-  return Product.create(data);
+  return Product.create({ ...data, ...(await resolveCategory(data)) });
 }
 
 /**
@@ -87,6 +97,7 @@ export async function updateProduct(id, data) {
   // Existing product (throws 404 if missing).
   const product = await getProductById(id);
   product.set(data);
+  if (data.category || data.categoryId) product.set(await resolveCategory(data));
   await product.save();
   return product;
 }

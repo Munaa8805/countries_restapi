@@ -51,19 +51,6 @@ export const HTTP_STATUS = Object.freeze({
   INTERNAL_SERVER_ERROR: 500,
 });
 
-/** Allowed values for a product's `category` field. */
-export const PRODUCT_CATEGORIES = Object.freeze([
-  'Audio',
-  'Phones',
-  'Laptops',
-  'Tablets',
-  'Wearables',
-  'Cameras',
-  'Gaming',
-  'Smart Home',
-  'Accessories',
-]);
-
 /** Currency of every store price (ISO 4217). */
 export const STORE_CURRENCY = 'USD';
 

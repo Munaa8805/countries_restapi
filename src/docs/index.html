@@ -219,6 +219,7 @@
         <li><a href="#start">Getting started</a></li>
         <li><a href="#auth-flow">Signing in</a></li>
         <li><a href="#countries">Countries</a></li>
+        <li><a href="#categories">Categories</a></li>
         <li><a href="#products">Products</a></li>
         <li><a href="#cart">Cart</a></li>
         <li><a href="#favorites">Favorites</a></li>
@@ -316,6 +317,18 @@
         </ul>
       </section>
 
+      <section id="categories" aria-labelledby="categories-title">
+        <h2 class="section-title" id="categories-title">Categories</h2>
+        <p class="intro">The groups that products belong to. A product's <code>category</code> is the category's name.</p>
+        <ul class="endpoints">
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/categories</span><span class="what">List all categories with their number of products</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method get">GET</span><span class="path">/categories/{id}</span><span class="what">Get a category</span><span class="who">Anyone</span></div></li>
+          <li><div class="endpoint"><span class="method post">POST</span><span class="path">/categories</span><span class="what">Add a category with a <code>name</code> and optional <code>description</code></span><span class="who">Manager, admin</span></div></li>
+          <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/categories/{id}</span><span class="what">Change a category; renaming it also updates its products</span><span class="who">Manager, admin</span></div></li>
+          <li><div class="endpoint"><span class="method delete">DELETE</span><span class="path">/categories/{id}</span><span class="what">Delete a category that has no products</span><span class="who">Admin</span></div></li>
+        </ul>
+      </section>
+
       <section id="products" aria-labelledby="products-title">
         <h2 class="section-title" id="products-title">Products</h2>
         <p class="intro">Browse the electronics store without an account. Prices are in US dollars.</p>
@@ -323,7 +336,7 @@
           <li>
             <details>
               <summary><span class="method get">GET</span><span class="path">/products</span><span class="what">List, search and filter products</span><span class="who">Anyone</span></summary>
-              <div class="detail"><p>Filter with <code>category</code>, <code>brand</code>, <code>priceMin</code>, <code>priceMax</code>, <code>ratingMin</code>, <code>inStock</code> and <code>onSale</code>. Also takes <code>search</code>, <code>sort</code>, <code>fields</code>, <code>page</code> and <code>limit</code>.</p></div>
+              <div class="detail"><p>Filter with <code>category</code> (name) or <code>categoryId</code>, <code>sameCategoryAs</code> (a product's id, to list the other products in its category), <code>brand</code>, <code>priceMin</code>, <code>priceMax</code>, <code>ratingMin</code>, <code>inStock</code> and <code>onSale</code>. Also takes <code>search</code>, <code>sort</code>, <code>fields</code>, <code>page</code> and <code>limit</code>.</p></div>
             </details>
           </li>
           <li><div class="endpoint"><span class="method get">GET</span><span class="path">/products/{id}</span><span class="what">Get a product with images, specifications, stock and rating</span><span class="who">Anyone</span></div></li>
@@ -338,7 +351,7 @@
           <li>
             <details>
               <summary><span class="method post">POST</span><span class="path">/products</span><span class="what">Add a product</span><span class="who">Manager, admin</span></summary>
-              <div class="detail"><p>Required: <code>name</code>, <code>sku</code>, <code>category</code> and <code>price</code>. Optional: <code>brand</code>, <code>description</code>, <code>compareAtPrice</code> (the old price), <code>stock</code>, <code>shipsToday</code> and <code>specifications</code> as a list of <code>label</code> and <code>value</code>.</p></div>
+              <div class="detail"><p>Required: <code>name</code>, <code>sku</code>, <code>price</code> and either <code>category</code> (name) or <code>categoryId</code>. Optional: <code>brand</code>, <code>description</code>, <code>compareAtPrice</code> (the old price), <code>stock</code>, <code>shipsToday</code> and <code>specifications</code> as a list of <code>label</code> and <code>value</code>.</p></div>
             </details>
           </li>
           <li><div class="endpoint"><span class="method patch">PATCH</span><span class="path">/products/{id}</span><span class="what">Change only the fields you send</span><span class="who">Manager, admin</span></div></li>

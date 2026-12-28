@@ -7,7 +7,9 @@
     "start": "node src/server.js",
     "dev": "nodemon --watch src src/server.js",
     "seed": "node scripts/seed.js",
+    "seed:categories": "node scripts/seedCategories.js",
     "seed:products": "node scripts/seedProducts.js",
+    "delete:products": "node scripts/deleteProducts.js",
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand",
     "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand --coverage",
     "test:postman": "newman run postman/Country-REST-API.postman_collection.json -e postman/Country-REST-API.local.postman_environment.json --working-dir postman"

@@ -29,6 +29,9 @@ export const password = z
   .regex(/[A-Za-z]/, 'Password must contain a letter')
   .regex(/\d/, 'Password must contain a number');
 
+/** Name of a product category. */
+export const categoryName = z.string().trim().min(2).max(50);
+
 /** A person's display name (2-80 characters). */
 export const personName = z.string().trim().min(2).max(80);
 

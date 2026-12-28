@@ -59,7 +59,9 @@ node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"
 ```bash
 npm run dev      # development with auto-reload (nodemon)
 npm start        # production (set NODE_ENV=production)
-npm run seed:products  # add sample store products (never overwrites existing ones)
+npm run seed:categories  # add store categories from data/categories.json (never changes existing ones)
+npm run seed:products  # add categories and sample store products (never overwrites existing ones)
+npm run delete:products  # show how many products would be deleted; add "-- --yes" to delete them all
 npm run seed     # create an admin user + import data/countries.json (safe to re-run)
 ```
 
@@ -193,10 +195,10 @@ tests/               Jest + Supertest integration tests
 | Read countries | ✅ | ✅ | ✅ | ✅ |
 | Create / update countries, manage images | | | ✅ | ✅ |
 | Delete countries | | | | ✅ |
-| Read products and reviews | ✅ | ✅ | ✅ | ✅ |
+| Read products, categories and reviews | ✅ | ✅ | ✅ | ✅ |
 | Cart, favorites, own saved cards, own orders, write reviews | | ✅ | ✅ | ✅ |
-| Create / update products, see all orders, change order status | | | ✅ | ✅ |
-| Delete products | | | | ✅ |
+| Create / update products and categories, see all orders, change order status | | | ✅ | ✅ |
+| Delete products and categories | | | | ✅ |
 | Own profile (`/auth/me`) | | ✅ | ✅ | ✅ |
 | List / view users | | | ✅ | ✅ |
 | Create / update / delete users | | | | ✅ |
@@ -273,7 +275,11 @@ Base URL: `/api/v1`. 🔒 means `Authorization: Bearer <accessToken>` is require
 
 | Method | Endpoint | Roles | Description |
 | --- | --- | --- | --- |
-| GET | `/products` | public | `search`, `category`, `brand`, `priceMin/Max`, `ratingMin`, `inStock`, `onSale`, `sort`, `fields`, `page`, `limit` |
+| GET | `/categories`, `/categories/:id` | public | Each with its `productCount` |
+| POST 🔒 | `/categories` | admin, manager | `{ name, description? }` |
+| PATCH 🔒 | `/categories/:id` | admin, manager | Renaming also updates its products |
+| DELETE 🔒 | `/categories/:id` | admin | Only when it has no products |
+| GET | `/products` | public | `search`, `category`, `categoryId`, `sameCategoryAs` (product id), `brand`, `priceMin/Max`, `ratingMin`, `inStock`, `onSale`, `sort`, `fields`, `page`, `limit` |
 | GET | `/products/:id` | public | Product details |
 | POST 🔒 | `/products` | admin, manager | Create |
 | PATCH 🔒 | `/products/:id` | admin, manager | Partial update |
@@ -296,6 +302,8 @@ Base URL: `/api/v1`. 🔒 means `Authorization: Bearer <accessToken>` is require
 | GET 🔒 | `/orders`, `/orders/:id` | any | Own orders; staff see all |
 | POST 🔒 | `/orders/:id/cancel` | owner, admin, manager | Before shipping; restocks |
 | PATCH 🔒 | `/orders/:id/status` | admin, manager | `pending → confirmed → shipped → delivered`, or `cancelled` |
+
+A product has both a `category` (name) and a `categoryId`. Send either one and the API fills in the other. Run `npm run seed:categories` once to create the categories in `data/categories.json`; until then new products are refused.
 
 Saved cards are for display only and cannot be charged. The full card number and CVV are never stored, and requests that contain them are refused. `brand` is `visa`, `mastercard`, `amex` or `discover`.
 
@@ -356,7 +364,7 @@ Status codes: 200, 201, 204, 400 (bad input or malformed JSON or file), 401, 403
 - Configure Cloudinary. Local disk storage does not survive across multiple instances or ephemeral filesystems.
 - Configure SMTP if password reset or verification is needed
 - Change the seed admin password
-- Indexes are created automatically only outside production. Create them once with `Model.syncIndexes()` or through Atlas. `npm run seed:products` creates the store's indexes, including the unique ones for SKUs, carts, reviews, favorites and saved cards.
+- Indexes are created automatically only outside production. Create them once with `Model.syncIndexes()` or through Atlas. `npm run seed:products` creates the store's indexes, including the unique ones for categories, SKUs, carts, reviews, favorites and saved cards.
 
 ## License
 

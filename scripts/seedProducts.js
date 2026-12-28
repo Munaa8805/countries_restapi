@@ -1,5 +1,6 @@
 /**
- * Adds the sample products from data/products.json and creates the store's indexes.
+ * Adds the sample products from data/products.json and the categories from
+ * data/categories.json, and creates the store's indexes.
  * Safe to re-run: products whose sku already exists keep their prices, stock and
  * images. Only products without any image get the ones from the file.
  *
@@ -14,8 +15,9 @@ import { Order } from '../src/models/order.model.js';
 import { Product } from '../src/models/product.model.js';
 import { Review } from '../src/models/review.model.js';
 import { logger } from '../src/utils/logger.js';
+import { addCategories } from './lib/addCategories.js';
 
-/** Connects, creates indexes (not automatic in production), then adds missing products. */
+/** Connects, creates indexes (not automatic in production), then adds missing products and categories. */
 async function seed() {
   await connectDatabase();
   await Promise.all([Product, Review, Favorite, Cart, Card, Order].map((model) => model.createIndexes()));
@@ -41,6 +43,8 @@ async function seed() {
     added += 1;
   }
   logger.info(`Products: ${added} added, ${products.length - added} already existed (${illustrated} given images)`);
+
+  await addCategories();
 }
 
 seed()

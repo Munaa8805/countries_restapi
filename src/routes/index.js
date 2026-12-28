@@ -3,6 +3,7 @@ import mongoose from 'mongoose';
 import authRoutes from './auth.routes.js';
 import cardRoutes from './card.routes.js';
 import cartRoutes from './cart.routes.js';
+import categoryRoutes from './category.routes.js';
 import countryRoutes from './country.routes.js';
 import favoriteRoutes from './favorite.routes.js';
 import orderRoutes from './order.routes.js';
@@ -28,6 +29,7 @@ router.get('/health', (_req, res) => {
 router.use('/auth', authRoutes);
 router.use('/users', userRoutes);
 router.use('/countries', countryRoutes);
+router.use('/categories', categoryRoutes);
 router.use('/products', productRoutes);
 router.use('/cart', cartRoutes);
 router.use('/cards', cardRoutes);
